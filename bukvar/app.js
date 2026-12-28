@@ -607,7 +607,6 @@ function paper(){const c=document.documentElement.classList;c.toggle('night',S.p
 /* recordings are fetched quietly, one at a time, so that they work on the metro */
 const PACKS=136;let fetching=false;
 async function allPacks(now_){if(fetching||typeof caches==='undefined')return;fetching=true;try{const c=await caches.open('bukvar-audio-1');for(let i=0;i<PACKS;i++){const u=new URL(packUrl(i),location.href).pathname;if(await c.match(u))continue;while(ses.on&&!now_)await new Promise(r=>setTimeout(r,4000));const r=await fetch(packUrl(i));if(!r.ok)break;if(!(await c.match(u)))await c.put(u,r);if(!now_)await new Promise(r=>setTimeout(r,700))}}catch(e){}fetching=false}
-document.addEventListener('pointerup',unlock,{capture:true});
 document.addEventListener('click',ev=>{unlock();const b=ev.target.closest('[data-a]');if(b){if(b.disabled)return;const w=b.dataset.w;if(w){S.g[w]=(S.g[w]||0)+1;save()}const f=A[b.dataset.a];if(f){ev.preventDefault();f(b.dataset.v,b)}return}
   if(ev.target.closest('.veil')){noSlip();return}if(ev.target.closest('a,input,textarea,label,canvas,.slip,.toast'))return;if(TAP&&!$('.slip'))TAP()});
 document.addEventListener('input',ev=>{if(ev.target.id==='wq'){wf.q=ev.target.value;clearTimeout(wlist.t);wlist.t=setTimeout(wlist,180)}});
