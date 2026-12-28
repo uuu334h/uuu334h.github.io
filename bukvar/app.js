@@ -25,7 +25,7 @@ const loading={};
 function load(n){return loading[n]||(loading[n]=fetch('data/'+n+'.json').then(r=>{if(!r.ok)throw new Error(n);return r.json()}).then(j=>{
   if(n==='units'){U=j;U.forEach(u=>UX[u.id]=u);ORDER.forEach((id,i)=>{if(UX[id])UX[id].no=i+1})}
   if(n==='words'){W=j;W.forEach((w,i)=>{w.o=i;WX[w.i]=w})}
-  if(n==='listen')LC=j.c;
+  if(n==='listen')LC=j.c;if(n==='voice')setVO(j);
   if(n==='texts'){TX=j.texts;DG=j.dialogs}
   if(n==='gym')GY=j;if(n==='guide')GD=j;if(n==='speak')SP=j;loading[n].ok=1;return j}).catch(e=>{delete loading[n];throw e}))}
 const ORDER=('sounds gender casemap v1 v2 eto poss adj plural quest v2mut v1b prep1 prep2 umenya accinan accanim accpron conj1 nums gensg genno adv vrefl past virr vova gdekuda motion1 noone gennum prepadj prepabout accadj acctime instime clock ordnum genprep pastirr uchit budu '+
@@ -58,19 +58,26 @@ function remember(st,g,max=240){const t=now();let s,d,n=1,l=0,x=0;
   const iv=clamp(s*(.95+Math.random()*.1),g===1?.02:.8,max);
   return[+s.toFixed(2),+d.toFixed(2),+t.toFixed(3),+(t+iv).toFixed(3),n,l,x]}
 const strength=st=>!st||!st[0]?0:clamp(Math.log2(1+st[0])/5.2,.06,1)*recall(st[0],now()-st[2]);
-/* ---------- sound: recordings of people first, then the phone's Russian voice ---------- */
+/* ---------- sound: recordings of people first, then the recorded computer voice, then the phone's Russian voice ---------- */
 /* one player for everything, because a phone only lets a player start by itself after a tap has started it once */
 const AU=new Audio(),SIL='data:audio/mpeg;base64,//NExAAAAANIAAAAAExBTUUzLjEwMFVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVTEFNRTMu//NExFMAAANIAAAAADEwMFVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVTEFNRTMu//NExKYAAANIAAAAADEwMFVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVV//NExKwAAANIAAAAAFVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVV//NExKwAAANIAAAAAFVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVV';
 let unlocked=false,cur=null,tok=0,curU=null,ruVoice=null;const packs={};
 function unlock(){if(unlocked)return;unlocked=true;try{AU.src=SIL;const p=AU.play();if(p)p.catch(e=>{if(e&&e.name==='NotAllowedError')unlocked=false})}catch(e){}try{const u=new SpeechSynthesisUtterance(' ');u.volume=0;u.lang='ru-RU';speechSynthesis.speak(u)}catch(e){}}
-const packUrl=n=>'a1/'+String(n).padStart(3,'0')+'.mp3';
-const getPack=n=>packs[n]||(packs[n]=fetch(packUrl(n)).then(r=>{if(!r.ok)throw 0;return r.arrayBuffer()}).catch(e=>{delete packs[n];throw e}));
+const packUrl=(n,d)=>(d||'a1')+'/'+String(n).padStart(3,'0')+'.mp3';
+const getPack=(n,d)=>{const u=packUrl(n,d);return packs[u]||(packs[u]=fetch(u).then(r=>{if(!r.ok)throw 0;return r.arrayBuffer()}).catch(e=>{delete packs[u];throw e}))};
+/* what the computer voice has read: a short sum of the text leads to its pack and its place in it */
+let VO=null;
+const vk=t=>{t=String(t).replace(/[«»]/g,'').trim();let h=2166136261;for(let i=0;i<t.length;i++)h=Math.imul(h^t.charCodeAt(i),16777619);return(h>>>0).toString(36)};
+function setVO(j){VO=new Map();for(const d in j)j[d].forEach((s,p)=>{let o=0;const a=s.split(' ');for(let i=0;i<a.length;i+=2){const l=parseInt(a[i+1],36);VO.set(a[i],[p,o,l,d]);o+=l}})}
+const read=t=>VO&&VO.get(vk(t))||null, canHear=t=>!!(read(t)||ruVoice), ahead=t=>{const v=read(t);if(v)getPack(v[0],v[3]).catch(()=>{})};
 function b64(buf){const u=new Uint8Array(buf);let s='';for(let i=0;i<u.length;i+=8192)s+=String.fromCharCode.apply(null,u.subarray(i,i+8192));return btoa(s)}
 const canSay=()=>typeof speechSynthesis!=='undefined'&&typeof SpeechSynthesisUtterance!=='undefined';
 function voices(){if(!canSay())return null;try{const v=speechSynthesis.getVoices().filter(v=>/^ru/i.test(v.lang)),q=x=>/enhanced|premium|улучш|премиум|mejorad/i.test(x.name)?1:0;v.sort((a,b)=>q(b)-q(a));ruVoice=v[0]||null}catch(e){ruVoice=null}return ruVoice}
 if(canSay()){try{speechSynthesis.onvoiceschanged=voices}catch(e){}voices()}
 function hush(){tok++;try{if(canSay()&&(speechSynthesis.speaking||speechSynthesis.pending))speechSynthesis.cancel()}catch(e){}if(cur){try{cur.pause()}catch(e){}cur=null}$$('.snd.on').forEach(b=>b.classList.remove('on'))}
-function say(t,rate=.88){return new Promise(res=>{hush();if(!canSay())return res(false);const v=voices();
+async function say(t,rate){const v=read(t);if(!v)return speak(t,rate);hush();const k=tok;let buf;try{buf=await getPack(v[0],v[3])}catch(e){return k===tok?speak(t,rate):false}
+  if(k!==tok)return false;return playSrc('data:audio/mpeg;base64,'+b64(buf.slice(v[1],v[1]+v[2])))}
+function speak(t,rate=.88){return new Promise(res=>{hush();if(!canSay())return res(false);const v=voices();
   const u=new SpeechSynthesisUtterance(plain(t).replace(/[«»]/g,''));u.lang='ru-RU';if(v)u.voice=v;u.rate=rate;curU=u;let done=false;const end=ok=>{if(!done){done=true;res(ok)}};u.onend=()=>end(true);u.onerror=()=>end(false);
   try{speechSynthesis.speak(u)}catch(e){end(false)}setTimeout(()=>end(false),2500+plain(t).length*160)})}
 function playSrc(src,rate=1){return new Promise(res=>{const a=AU;cur=a;a.src=src;a.playbackRate=rate;try{a.preservesPitch=true}catch(e){}a.onended=()=>res(true);a.onerror=()=>res(false);const p=a.play();if(p)p.catch(()=>res(false))})}
@@ -204,7 +211,7 @@ function echoClips(n){const L=level(),a=[];LC.forEach((c,i)=>{const k=norm(c[1])
 const R=$('#app'); let TAP=null,timer=null,turnK=0;
 const TRI='<svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1.6.9v8.2L9 5z"/></svg>';
 const CK='<svg viewBox="0 0 12 12" width="13" height="13" role="img" aria-label="done"><path d="M1.5 6.6 4.6 10 10.8 1.6" fill="none" stroke="currentColor" stroke-width="1.1"/></svg>';
-const snd=(o,cls)=>'<button class="snd '+(cls||'')+'" data-a="snd" aria-label="Listen" '+(o.c!=null?'data-c="'+o.c+'"':'data-t="'+H(plain(o.t))+'"')+'>'+TRI+'</button>';
+const snd=(o,cls)=>'<button class="snd '+(cls||'')+'" data-a="snd" aria-label="Listen" '+(o.c!=null?'data-c="'+o.c+'"':'data-t="'+H(o.t)+'"')+'>'+TRI+'</button>';
 /* the interface is in Russian, and each word loses its translation once you have used it a few times */
 const gl=(ru,en)=>en&&S.p.gl&&(S.g[ru]||0)<7?'<small>'+en+'</small>':'';
 const btn=(c,a,ru,en,v,x)=>'<button class="'+c+'" data-a="'+a+'" data-w="'+ru+'"'+(v!=null?' data-v="'+H(v)+'"':'')+(x||'')+'>'+ru+gl(ru,en)+'</button>';
@@ -219,7 +226,7 @@ const later=(fn,ms)=>{clearTimeout(timer);const k=turnK;timer=setTimeout(()=>{if
 let toastT;function toast(m){let t=$('.toast');if(!t){t=document.createElement('div');t.className='toast';t.setAttribute('role','status');R.append(t)}t.textContent=m;clearTimeout(toastT);toastT=setTimeout(()=>{const x=$('.toast');if(x)x.remove()},2800)}
 function slip(h){noSlip();const v=document.createElement('div');v.className='veil';const p=document.createElement('div');p.className='slip';p.innerHTML='<div>'+h+'</div>';R.append(v,p)}
 function noSlip(){$$('.slip,.veil').forEach(e=>e.remove())}
-function soundB(b,rate){const c=b.dataset.c;const was=b.classList.contains('on');hush();if(was)return;const p=c!=null&&c!==''?playClip(+c,rate||1):say(b.dataset.t,rate?rate*.8:.88);b.classList.add('on');p.then(ok=>{b.classList.remove('on');if(!ok&&!voices()&&(c==null||c===''))noVoice()})}
+function soundB(b,rate){const c=b.dataset.c;const was=b.classList.contains('on');hush();if(was)return;const p=c!=null&&c!==''?playClip(+c,rate||1):say(b.dataset.t);b.classList.add('on');p.then(ok=>{b.classList.remove('on');if(!ok&&!voices()&&(c==null||c===''))noVoice()})}
 const noVoice=()=>toast('This phone has no Russian voice yet. See Настройки.');
 /* ---------- a sitting: one run through the steps of the day ---------- */
 const ses={on:false,steps:[],i:0,q:0,r:0,t:0,wrongs:[],free:false};
@@ -264,7 +271,7 @@ function drawKb(){$('#ty').textContent=Q.buf;foot('<div class="kb">'+KB.map((r,i
 function key(c){if(!Q||!Q.type||Q.ok!==null)return;if(c==='<')Q.buf=Q.buf.slice(0,-1);else Q.buf+=c;const t=$('#ty');if(t)t.textContent=Q.buf}
 /* a right answer turns the page by itself, a wrong one waits until you have read it */
 function turnPage(fn,txt,voice){const k=turnK,t0=Date.now(),min=Math.max(1000,plain(txt).length*40);const nextP=()=>{if(k!==turnK)return;hush();fn()};TAP=nextP;
-  const end=()=>{if(k===turnK&&S.p.turn)later(nextP,Math.max(260,min-(Date.now()-t0)))};if(voice&&S.p.voice&&ruVoice)say(txt).then(end);else end();if(!S.p.turn)foot(nxB('tap','Да́льше','next'))}
+  const end=()=>{if(k===turnK&&S.p.turn)later(nextP,Math.max(260,min-(Date.now()-t0)))};if(voice&&S.p.voice&&canHear(txt))say(txt).then(end);else end();if(!S.p.turn)foot(nxB('tap','Да́льше','next'))}
 const nextQ=()=>{Q.i++;showQ()};
 function answer(v){if(!Q||Q.ok!==null)return;const e=Q.list[Q.i],p=Q.p,ok=v!==null&&(Q.type?norm(v)===norm(p.ans):v===p.ans);Q.ok=ok;clock();count(ok);
   const b=Q.by[e.u]||(Q.by[e.u]=[0,0,0]);if(!e.again){b[1]++;if(ok)b[0]++}else if(ok)b[2]++;
@@ -276,7 +283,7 @@ function answer(v){if(!Q||Q.ok!==null)return;const e=Q.list[Q.i],p=Q.p,ok=v!==nu
   if(ok){if(Q.type)foot('');return turnPage(nextQ,full,1)}
   const u=UX[e.u],why=e.it.w||(e.it.cs?CNM[e.it.cs]+': '+p.base.replace(', several','')+' → '+p.ans:u&&u.rule)||'';
   $('#fb').innerHTML=why?'<p class="why">'+(u&&u.no?'<span class="dim">§ '+u.no+'.</span> ':'')+H(why)+'</p>':'';
-  if(S.p.voice&&ruVoice)say(full);foot(nxB('nextq','Да́льше','next'));TAP=()=>A.nextq()}
+  if(S.p.voice&&canHear(full))say(full);foot(nxB('nextq','Да́льше','next'));TAP=()=>A.nextq()}
 const accGrade=(a,n)=>{const x=n?a/n:0;return x>=.75?3:x>=.5?2:1};
 /* ---------- exercises, topics mixed ---------- */
 function runDrill(s){const per=s.us.length===1?8:s.us.length===2?5:4;let L=[];s.us.forEach(id=>{L=L.concat(unitItems(id,per))});
@@ -305,12 +312,14 @@ function wForms(w){const o=[];if(w.k==='v'&&w.f)w.f.filter(Boolean).forEach(f=>o
   if(w.k==='a'&&w.f)o.push(w.f.slice(0,3).join(', ')+(w.f[3]?'; '+w.f[3]:''));return o.filter(Boolean).map(x=>'<p class="dim c"><i>'+H(x)+'</i></p>').join('')}
 function exOf(w,n){const o=[];if(w.c!=null&&LC[w.c])o.push({r:LC[w.c][1],e:LC[w.c][2],c:w.c});(w.x2||[]).forEach(x=>o.push({r:x[0],e:x[1]}));return o.slice(0,n||1)}
 const cd=x=>x.replace(/ – /g,', ');
-function cardH(w,n){return'<div><p class="big'+(w.r.length>13?' m':'')+'">'+H(w.r)+'</p>'+wForms(w)+'</div><div class="rule"></div><p class="mean">'+H(w.e)+'</p>'+(w.g?'<p class="c dim"><i>'+H(w.g)+'</i></p>':'')+(exOf(w).length?'<div style="padding-top:8px">'+exOf(w,n||1).map(x=>exL(x.r,x.e,x.c)).join('')+'</div>':'')}
+/* the word can be heard as often as you like, on both sides of the card */
+const hearW=w=>canHear(cd(w.r))?'<p class="c hw">'+snd({t:cd(w.r)})+'</p>':'';
+function cardH(w,n){return'<div><p class="big'+(w.r.length>13?' m':'')+'">'+H(w.r)+'</p>'+hearW(w)+wForms(w)+'</div><div class="rule"></div><p class="mean">'+H(w.e)+'</p>'+(w.g?'<p class="c dim"><i>'+H(w.g)+'</i></p>':'')+(exOf(w).length?'<div style="padding-top:8px">'+exOf(w,n||1).map(x=>exL(x.r,x.e,x.c)).join('')+'</div>':'')}
 function showW(){const e=WQ.L[WQ.i];if(!e){WQ=null;return nextStep()}prog(WQ.i,WQ.L.length);const w=word(e.id);if(!w){WQ.i++;return showW()}WQ.w=w;const s=S.w[e.id];
   const prod=!e.nw&&!e.again&&s&&s[0]>=7&&w.k!=='o';WQ.prod=prod;const x=exOf(w)[0];head(X(),'');const lab=e.nw?(w.b||w.l==='A1'?tx('по́мнишь?','do you remember it?'):tx('но́вое','new')):prod?tx('как по-ру́сски?','how do you say it in Russian?'):tx('что э́то?','what does it mean?');
-  stage(prod?'<p class="big m">'+H(w.e)+'</p>'+(x?'<p class="c dim">'+H(x.e)+'</p>':''):'<p class="big'+(w.r.length>13?' m':'')+'">'+H(w.r)+'</p>'+(x&&w.k!=='p'?'<p class="c dim">'+H(x.r)+'</p>':''),{mid:1,tap:flip,lab});
-  foot(nxB('flip','Показа́ть','show'));if(!prod&&S.p.voice&&ruVoice)say(cd(w.r))}
-function flip(){const w=WQ&&WQ.w;if(!w)return;hush();stage(cardH(w),{mid:1});if(S.p.voice){const x=exOf(w)[0];if(x&&x.c!=null)playClip(x.c);else if(WQ.prod&&ruVoice)say(cd(w.r))}
+  stage(prod?'<p class="big m">'+H(w.e)+'</p>'+(x?'<p class="c dim">'+H(x.e)+'</p>':''):'<div><p class="big'+(w.r.length>13?' m':'')+'">'+H(w.r)+'</p>'+hearW(w)+'</div>'+(x&&w.k!=='p'?'<p class="c dim">'+H(x.r)+'</p>':''),{mid:1,tap:flip,lab});
+  foot(nxB('flip','Показа́ть','show'));if(!prod&&S.p.voice&&canHear(cd(w.r)))say(cd(w.r));[1,2].forEach(k=>{const n=WQ.L[WQ.i+k],q=n&&word(n.id);if(q)ahead(cd(q.r))})}
+function flip(){const w=WQ&&WQ.w;if(!w)return;hush();stage(cardH(w),{mid:1});if(S.p.voice){const x=exOf(w)[0];if(x&&x.c!=null)playClip(x.c);else if(WQ.prod&&canHear(cd(w.r)))say(cd(w.r))}
   foot('<div class="w3">'+btn('','grade','нет','no',1)+btn('','grade','почти́','almost',2)+btn('','grade','да','yes',3)+'</div>')}
 function grade(g){const e=WQ.L[WQ.i],id=e.id,o=S.w[id];clock();
   if(!e.again){S.w[id]=remember(o,e.nw&&!o&&g===3?4:g);save();if(!e.nw||g===3)count(g>1);if(e.nw)logDay(d=>d.n=(d.n||0)+1);if(g===1&&o)ses.wrongs.push({h:H(WQ.w.r),e:WQ.w.e})}
@@ -368,17 +377,17 @@ function runText(s){const t=TX.find(x=>x.id===s.id);if(!t)return nextStep();RT={
 function textQ(){const t=RT.t,q=t.q[RT.q];hush();if(!q){S.tx[t.id]=+now().toFixed(2);save();RT=null;return nextStep()}prog(RT.q+1,t.q.length+1);head(X(),H(t.ru),btn('','retext','текст','text'));
   stage('<p class="q">'+H(q[0])+'</p>',{mid:1});foot(shuffle(q.slice(1)).map((x,i)=>'<button class="opt" data-a="tans" data-v="'+H(x)+'"><i>'+AB[i]+')</i><span>'+H(x)+'</span></button>').join(''))}
 function textA(v){const q=RT.t.q[RT.q],ok=v===q[1];clock();count(ok);$$('footer .opt').forEach(x=>{x.removeAttribute('data-a');x.classList.add(x.dataset.v===q[1]?'yes':x.dataset.v===v?'no':'dim')});RT.q++;TAP=textQ;later(textQ,ok?800:1700)}
-async function readAll(){const t=RT&&RT.t;if(!t)return;if(RT.play){RT.play=false;hush();$$('.pl').forEach(x=>x.classList.remove('pl'));return}if(!voices())return noVoice();RT.play=true;const me=RT;
-  for(let i=0;i<t.l.length&&RT===me&&me.play;i++){const el=$('.ln[data-l="'+i+'"]');if(!el)break;$$('.pl').forEach(x=>x.classList.remove('pl'));el.classList.add('pl');el.scrollIntoView({block:'nearest',behavior:'smooth'});const ok=await say(t.l[i][t.l[i].length-2],.9);if(!ok)break}if(RT===me)me.play=false;$$('.pl').forEach(x=>x.classList.remove('pl'))}
+async function readAll(){const t=RT&&RT.t;if(!t)return;if(RT.play){RT.play=false;hush();$$('.pl').forEach(x=>x.classList.remove('pl'));return}if(!canHear(t.l[0][t.l[0].length-2])&&!voices())return noVoice();RT.play=true;const me=RT;
+  for(let i=0;i<t.l.length&&RT===me&&me.play;i++){const el=$('.ln[data-l="'+i+'"]');if(!el)break;$$('.pl').forEach(x=>x.classList.remove('pl'));el.classList.add('pl');el.scrollIntoView({block:'nearest',behavior:'smooth'});if(t.l[i+1])ahead(t.l[i+1][t.l[i+1].length-2]);const ok=await say(t.l[i][t.l[i].length-2],.9);if(!ok)break;if(RT===me&&me.play)await new Promise(r=>setTimeout(r,220))}if(RT===me)me.play=false;$$('.pl').forEach(x=>x.classList.remove('pl'))}
 function gloss(k,el){const t=RT&&RT.t,g=t&&(t.g[k]||k.split('-').map(x=>t.g[x]).find(Boolean)),f=$('#fn');$$('.wd.on').forEach(x=>x.classList.remove('on'));if(el)el.classList.add('on');if(!f)return;if(RT)RT.play=false;hush();
   if(!g){f.innerHTML='<p class="dim">'+H(k)+' — no entry</p>';return}
   const w=typeof g==='number'?WX[g]:null,r=w?w.r:g[0],e=w?w.e:g[1],inR=w&&S.w[g]&&S.w[g][0];
-  f.innerHTML='<p>'+snd({t:cd(r)})+H(r)+' — '+H(e)+'</p><p class="dim"><i>'+(inR?'already among your words':'<button class="lk" data-a="'+(w?'addw':'addown')+'" data-v="'+(w?g:H(r))+'" data-e="'+H(e)+'">запо́мнить'+gl('запо́мнить','keep this word')+'</button>')+'</i></p>';if(S.p.voice&&ruVoice)say(cd(r))}
+  f.innerHTML='<p>'+snd({t:cd(r)})+H(r)+' — '+H(e)+'</p><p class="dim"><i>'+(inR?'already among your words':'<button class="lk" data-a="'+(w?'addw':'addown')+'" data-v="'+(w?g:H(r))+'" data-e="'+H(e)+'">запо́мнить'+gl('запо́мнить','keep this word')+'</button>')+'</i></p>';if(S.p.voice&&canHear(cd(r)))say(cd(r))}
 /* ---------- dialogues: read, then take a part ---------- */
 function runDialog(s){const t=DG.find(x=>x.id===s.id);if(!t)return nextStep();RT={t,dlg:1,es:false};prog(0,2);head(X(),t.lv);stage(textHead(t)+linesH(t));
   fnFoot(w3(btn('','readall','слу́шать','listen'),btn('','alles','перево́д','Spanish'),btn('','role','я — A','play A','A'),btn('','role','я — B','play B','B')),'<p class="dim"><i>Read it first. Then take one of the two parts and say its lines.</i></p>')}
 function role(r){const t=RT.t;RT.r=r;RT.es=false;prog(1,2);hush();stage('<div><h1>'+H(t.ru)+'</h1><p class="dim"><i>You are '+r+'. The Spanish tells you what to say.</i></p></div>'+linesH(t,r));fnFoot(nxB('ddone','Гото́во','done'),'<p class="dim"><i>Say your line out loud, then tap it to check.</i></p>')}
-function reveal(i,el){const l=RT.t.l[i],p=el.closest('p');p.innerHTML='<span class="who">'+l[0]+'.</span>'+wspan(l[1]);if(S.p.voice&&ruVoice)say(l[1]);count(true)}
+function reveal(i,el){const l=RT.t.l[i],p=el.closest('p');p.innerHTML='<span class="who">'+l[0]+'.</span>'+wspan(l[1]);if(S.p.voice&&canHear(l[1]))say(l[1]);count(true)}
 /* ---------- telling and writing ---------- */
 let TK=null;
 const DICT='<p class="dim"><i>To speak: tap the lines, switch to the Russian keyboard and use its microphone.</i></p>';
@@ -542,14 +551,14 @@ V.why=()=>view({l:backB(),body:title('Почему́ так','why it works','No 
 V.errata=()=>view({l:backB(),body:title('Попра́вки','errata','Things you were told wrong when you asked before. This is the right version.')+GD.fix.map(f=>'<div class="hr"></div><div><p>'+H(f[0])+'</p><p class="dim">'+H(f[1])+'</p></div>').join('')});
 /* ---------- settings ---------- */
 let packN=null;
-async function countPacks(){try{const c=await caches.open('bukvar-audio-1');packN=(await c.keys()).length}catch(e){packN=null}const el=$('#pk');if(el&&packN!=null)el.textContent=packN+' of '+PACKS+' parts of the recordings are on this phone.'}
+async function countPacks(){try{const c=await caches.open('bukvar-audio-1');const p=new Set(packList().map(packPath));packN=(await c.keys()).filter(r=>p.has(new URL(r.url).pathname)).length}catch(e){packN=null}const el=$('#pk'),all=packList().length;if(el&&packN!=null)el.textContent=packN>=all?'All the recordings are on this phone.':Math.floor(100*packN/all)+'% of the recordings are on this phone. The rest arrives by itself while the app is open.'}
 V.options=()=>{const n=(k,a)=>'<div class="pickr l">'+a.map(m=>'<button data-a="pset" data-k="'+k+'" data-v="'+m+'" aria-pressed="'+(S.p[k]==m)+'">'+m+'</button>').join('')+'</div>',o=(k,t)=>'<p class="row j nw"><span>'+t+'</span><button class="lk" data-a="ptog" data-k="'+k+'" aria-pressed="'+!!S.p[k]+'">'+(S.p[k]?'да':'нет')+'</button></p>';
   view({l:backB(),body:title('Настро́йки','settings')+'<div><p>Minutes on a normal day</p>'+n('min',[5,10,20,40,60])+'<p>Days a week</p>'+n('days',[3,4,5,6,7])+'</div><div><p>Exam weeks until</p><input type="date" id="xu" value="'+H(S.p.xuntil||'')+'" aria-label="Exam weeks end on"><p style="padding-top:12px">Minutes until then</p>'+n('xmin',[5,10,20])+'</div><div class="hr"></div><div>'+o('voice','Read words and answers aloud')+o('turn','Turn the page after a right answer')+o('type','Write the ending once a topic is firm')+o('gl','English under the Russian buttons')+'</div><div><p>Paper</p><div class="row">'+[['white','white'],['night','black'],['auto','like the phone']].map(x=>'<button class="lk" data-a="paper" data-v="'+x[0]+'" aria-pressed="'+(S.p.paper===x[0])+'"'+(S.p.paper===x[0]?'':' style="color:var(--dim)"')+'>'+x[1]+'</button>').join('')+'</div></div><div class="hr"></div>'+
-   '<div><h2>Голос</h2><p>'+snd({t:'Приве́т! Как у тебя́ дела́?'})+' '+(voices()?'Russian voice: '+H(ruVoice.name)+'.':'This phone has no Russian voice yet. In Ajustes, open Accesibilidad and look for the voices of the spoken content, then download a Russian one.')+'</p><p class="dim">Single words use this voice. Sentences with a person’s recording use the recording. No sound? Check the switch on the side of the phone.</p></div>'+
+   '<div><h2>Голос</h2><p>The listening sentences are read by people. '+(PKN.s1?'Words, lessons, texts and dialogues':'Words and phrases')+' are read by a computer voice that is stored in the app.</p><p class="dim">'+(PKN.s1?'Only numbers, the endless sentences and what you write yourself use':'Everything else uses')+' the phone’s own voice. '+(voices()?'Yours is '+H(ruVoice.name)+'.':'This phone has no Russian one yet. In Ajustes, open Accesibilidad and look for the voices of the spoken content, then download a Russian one.')+'</p><p>'+snd({t:'Приве́т! Как у тебя́ дела́?'})+' <span class="dim">Try the phone’s voice. No sound? Check the switch on the side of the phone.</span></p></div>'+
    '<div><h2>Напомина́ния</h2><p class="dim">The reminders are in your phone’s own Reminders app and calendar. Change the hour there and nothing here breaks. To keep other apps quiet meanwhile, add a Focus in Ajustes, Concentración, for the same hour.</p></div>'+
-   '<div><h2>Без се́ти</h2><p class="dim">Everything except the links works without a connection. <span id="pk"></span></p><p>'+lk('packs','скача́ть все за́писи','download all recordings, 15 MB')+'</p></div>'+
+   '<div><h2>Без се́ти</h2><p class="dim">Everything except the links works without a connection. <span id="pk"></span></p><p>'+lk('packs','скача́ть все за́писи','download all recordings, 34 MB')+'</p></div>'+
    '<div><h2>Ко́пия</h2><p class="dim">What you do is kept only on this phone. Deleting the app deletes it, so save a copy now and then.</p><p class="row">'+lk('bk','сохрани́ть','save a copy')+lk('rs','верну́ть','bring one back')+lk('zero','стере́ть всё','erase everything')+'</p><div id="bx"></div></div>'});countPacks()};
-V.sources=()=>view({l:backB(),body:title('Исто́чники','sources')+'<p>Sentences and recordings come from <a href="https://tatoeba.org" target="_blank" rel="noopener">Tatoeba</a>, a public collection written and read by volunteers. Text: CC BY 2.0 FR. Recordings: CC BY 4.0 by Inego, fjay69, EugeneGS and Alex_M, and CC0 by retr0ra1n. Stress marks were added and silences shortened.</p><p>Word tables and stress come from <a href="https://en.openrussian.org" target="_blank" rel="noopener">OpenRussian</a>, CC BY-SA 4.0, checked against Wiktionary. The word and exercise files of this app are shared under the same licence.</p><p>The order of words follows how often they appear in film subtitles (<a href="https://github.com/hermitdave/FrequencyWords" target="_blank" rel="noopener">FrequencyWords</a>, CC BY-SA 4.0).</p><p>The letter is Old Standard by Alexey Kryukov, drawn after the school and science books of around 1900. SIL Open Font License.</p><p>Lessons, texts, dialogues and Spanish meanings were written by an AI. Every Russian word was checked against both dictionaries for spelling and stress. The sentences had no human editor, so if your teacher says otherwise, believe your teacher.</p><p class="dim">Example sentences by '+H((GD.people||[]).join(', '))+'.</p>'});
+V.sources=()=>view({l:backB(),body:title('Исто́чники','sources')+'<p>Sentences and recordings come from <a href="https://tatoeba.org" target="_blank" rel="noopener">Tatoeba</a>, a public collection written and read by volunteers. Text: CC BY 2.0 FR. Recordings: CC BY 4.0 by Inego, fjay69, EugeneGS and Alex_M, and CC0 by retr0ra1n. Stress marks were added and silences shortened.</p><p>The other voice is not a person. It is a computer voice, <a href="https://huggingface.co/TeraSpace/TeraTTSv2" target="_blank" rel="noopener">TeraTTSv2</a> by TeraSpace, under an Open RAIL-M licence. It was told the stress of every word. Each recording was then checked by a speech recogniser, <a href="https://huggingface.co/ai-sage/GigaAM-v3" target="_blank" rel="noopener">GigaAM</a>, and by a program that finds the stressed vowel. No person has listened to them all, so if one sounds wrong, trust the stress mark on the page.</p><p>Word tables and stress come from <a href="https://en.openrussian.org" target="_blank" rel="noopener">OpenRussian</a>, CC BY-SA 4.0, checked against Wiktionary and the stress dictionary of <a href="https://github.com/Den4ikAI/ruaccent" target="_blank" rel="noopener">RUAccent</a>. The word and exercise files of this app are shared under the same licence.</p><p>The order of words follows how often they appear in film subtitles (<a href="https://github.com/hermitdave/FrequencyWords" target="_blank" rel="noopener">FrequencyWords</a>, CC BY-SA 4.0).</p><p>The letter is Old Standard by Alexey Kryukov, drawn after the school and science books of around 1900. SIL Open Font License.</p><p>Lessons, texts, dialogues and Spanish meanings were written by an AI. Every Russian word was checked against these dictionaries for spelling and stress. The sentences had no human editor, so if your teacher says otherwise, believe your teacher.</p><p class="dim">Example sentences by '+H((GD.people||[]).join(', '))+'.</p>'});
 /* ---------- how to install it ---------- */
 const SHR='<svg viewBox="0 0 24 24" width="24" height="24" style="vertical-align:-5px" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M8 9H5.5v12h13V9H16M12 15V2.5M8.3 6.2 12 2.5l3.7 3.7"/></svg>';
 V.install=()=>view({mid:1,body:'<p class="c cap">Буква́рь</p><div class="rule"></div><p class="c">Three taps and it is an app on your phone:</p><ol class="n"><li>Tap '+SHR+' <i>Compartir</i>, at the bottom of Safari.</li><li>Choose <i>Añadir a pantalla de inicio</i>.</li><li>Tap <i>Añadir</i>, close Safari and open Букварь from its icon.</li></ol><p class="c dim">Begin only from the icon. What you do here in Safari stays in Safari.</p><p class="c dim">No <i>Añadir a pantalla de inicio</i>? Then this is open inside another app. Copy the address into Safari.</p>',foot:'<p class="c">'+lk('here','откры́ть здесь','open it here anyway')+'</p>'});
@@ -586,7 +595,7 @@ const A={
  jump:v=>{const e=document.getElementById(v);if(e)e.scrollIntoView({behavior:'smooth'})},
  gset:(v,b)=>{const k=b.dataset.k;if(k==='c'||k==='v'){const a=GS[k],i=a.indexOf(v);if(i<0)a.push(v);else a.splice(i,1)}else GS[k]=k==='n'?v:+v;render(1)},gymgo:()=>{if(!GS.c.length&&!GS.v.length)return toast('Choose at least one case or tense.');free({k:'gym',n:10})},numgo:()=>free({k:'num',n:10}),
  wf:v=>{wf.f=v;$$('[data-a=wf]').forEach(b=>{const on=b.dataset.v===v;b.setAttribute('aria-pressed',on);b.style.color=on?'':'var(--dim)'});wlist()},
- wpop:v=>{const w=word(+v),s=S.w[v];if(!w)return;slip(cardH(w,2)+'<p class="c dim"><i>'+(s&&s[0]?'comes back '+(s[3]<=now()?'today':'on '+fdate(dkey(s[3]*DAY))):'<button class="lk" data-a="addw" data-v="'+w.i+'">запо́мнить'+gl('запо́мнить','keep this word')+'</button>')+(w.mine?' &nbsp; <button class="lk" data-a="delmine" data-v="'+w.i+'">стере́ть<small>delete</small></button>':'')+'</i></p>'+nxB('noslip','Наза́д','back'));if(S.p.voice&&ruVoice)say(cd(w.r))},
+ wpop:v=>{const w=word(+v),s=S.w[v];if(!w)return;slip(cardH(w,2)+'<p class="c dim"><i>'+(s&&s[0]?'comes back '+(s[3]<=now()?'today':'on '+fdate(dkey(s[3]*DAY))):'<button class="lk" data-a="addw" data-v="'+w.i+'">запо́мнить'+gl('запо́мнить','keep this word')+'</button>')+(w.mine?' &nbsp; <button class="lk" data-a="delmine" data-v="'+w.i+'">стере́ть<small>delete</small></button>':'')+'</i></p>'+nxB('noslip','Наза́д','back'));if(S.p.voice&&canHear(cd(w.r)))say(cd(w.r))},
  delmine:v=>{S.my=S.my.filter(m=>m.i!=v);delete S.w[v];save();noSlip();render(1)},
  wrev:()=>{const d=dueWords().slice(0,30);free({k:'words',rev:d,nw:d.length?[]:newWords(8).concat(newPhrases(2))})},wsort:()=>{const L=W.filter(w=>w.b&&!S.w[w.i]).slice(0,20).map(w=>w.i);free({k:'words',rev:[],nw:L.length?L:newWords(20)})},
  lgo:v=>{const l=+v,a=LC.map((c,i)=>i).filter(i=>LC[i][4]===l),p=S.p.lp[l]||0,c=[];for(let i=0;i<10;i++)c.push(a[(p+i)%a.length]);S.p.lp[l]=p+10;free({k:'listen',clips:c,done:()=>{save();LQ=null;nextStep()}})},
@@ -596,7 +605,7 @@ const A={
  sgclear:()=>signPad($('#sg')),sgsave:v=>{const n=SG.reduce((a,s)=>a+s.length,0);if(n<6)return toast('Sign on the line first.');let step=Math.ceil(n/420);S.sig[v]=SG.map(s=>s.filter((p,i)=>i%step===0||i===s.length-1).map(p=>p.join(',')).join(' ')).join(';');save();render(1)},
  shrep:v=>{const t=repText(v);if(navigator.share)navigator.share({text:t}).catch(()=>{});else copy(t,'Copied.')},
  pset:(v,b)=>{S.p[b.dataset.k]=+v;selMin=null;S.day=null;save();render(1)},ptog:(v,b)=>{const k=b.dataset.k;S.p[k]=S.p[k]?0:1;if(k==='gl'&&S.p.gl)S.g={};save();render(1)},paper:v=>{S.p.paper=v;paper();save();render(1)},
- packs:async()=>{toast('Downloading. You can go on using the app.');await allPacks(true);countPacks();toast('All recordings are on this phone.')},
+ packs:async()=>{toast('Downloading. You can go on using the app.');const t=setInterval(countPacks,1500),ok=await allPacks(true);clearInterval(t);countPacks();toast(ok?'All recordings are on this phone.':'The download stopped. Tap again when you have a connection.')},
  bk:()=>backup(),rs:()=>{$('#bx').innerHTML='<p><input type="file" id="rf" aria-label="Choose the copy"></p><textarea id="rt" placeholder="or paste it here" style="min-height:96px"></textarea>'+nxB('rsgo','Верну́ть','bring it back')},rsgo:()=>restore($('#rt').value),
  zero:()=>{$('#bx').innerHTML='<p class="red">This erases every mark, word and section you have done. Save a copy first if you might want it back.</p>'+nxB('zeroyes','Стере́ть всё','erase everything')},zeroyes:()=>{S=S0();selMin=null;saveNow();paper();goTo('now')}};
 function copy(t,m){const f=()=>{slip('<p class="dim">Select this text and copy it.</p><textarea readonly id="cpt">'+H(t)+'</textarea>'+nxB('noslip','Наза́д','back'));const x=$('#cpt');x.focus();x.setSelectionRange(0,t.length)};try{navigator.clipboard.writeText(t).then(()=>toast(m),f)}catch(e){f()}}
@@ -605,8 +614,11 @@ function restore(t){try{const j=JSON.parse(t);if(!j.p||!j.u||!j.w)throw 0;S=whol
 function addMine(r,e){const i=9000+S.my.reduce((a,m)=>Math.max(a,m.i-9000),0)+1;S.my.push({i,k:'m',r,e,l:'A1',mine:1});S.w[i]=remember(null,1);S.w[i][3]=tomorrow();save()}
 function paper(){const c=document.documentElement.classList;c.toggle('night',S.p.paper==='night');c.toggle('auto',S.p.paper==='auto');const m=$('meta[name=theme-color]');if(m)m.content=getComputedStyle(document.documentElement).getPropertyValue('--paper').trim()||'#ffffff'}
 /* recordings are fetched quietly, one at a time, so that they work on the metro */
-const PACKS=136;let fetching=false;
-async function allPacks(now_){if(fetching||typeof caches==='undefined')return;fetching=true;try{const c=await caches.open('bukvar-audio-1');for(let i=0;i<PACKS;i++){const u=new URL(packUrl(i),location.href).pathname;if(await c.match(u))continue;while(ses.on&&!now_)await new Promise(r=>setTimeout(r,4000));const r=await fetch(packUrl(i));if(!r.ok)break;if(!(await c.match(u)))await c.put(u,r);if(!now_)await new Promise(r=>setTimeout(r,700))}}catch(e){}fetching=false}
+const PKN={"w1": 245, "a1": 136};let fetching=false;
+/* the kinds of recordings take turns, the first lessons first */
+const packList=()=>{const o=[],D=Object.keys(PKN);for(let i=0;i<Math.max(...D.map(d=>PKN[d]));i++)D.forEach(d=>{if(i<PKN[d])o.push(packUrl(i,d))});return o},packPath=u=>new URL(u,location.href).pathname;
+async function allPacks(now_){if(typeof caches==='undefined')return false;if(fetching){if(!now_)return false;fast=true;while(fetching)await new Promise(r=>setTimeout(r,500))}fetching=true;fast=!!now_;let ok=true;try{const c=await caches.open('bukvar-audio-1'),L=packList(),P=new Set(L.map(packPath));for(const r of await c.keys())if(!P.has(new URL(r.url).pathname))await c.delete(r);for(const f of L){const u=packPath(f);if(await c.match(u))continue;while(ses.on&&!fast)await new Promise(r=>setTimeout(r,4000));const r=await fetch(f);if(!r.ok){ok=false;break}if(!(await c.match(u)))await c.put(u,r);if(!fast)await new Promise(r=>setTimeout(r,350))}}catch(e){ok=false}fetching=false;return ok}
+let fast=false;
 document.addEventListener('click',ev=>{unlock();const b=ev.target.closest('[data-a]');if(b){if(b.disabled)return;const w=b.dataset.w;if(w){S.g[w]=(S.g[w]||0)+1;save()}const f=A[b.dataset.a];if(f){ev.preventDefault();f(b.dataset.v,b)}return}
   if(ev.target.closest('.veil')){noSlip();return}if(ev.target.closest('a,input,textarea,label,canvas,.slip,.toast'))return;if(TAP&&!$('.slip'))TAP()});
 document.addEventListener('input',ev=>{if(ev.target.id==='wq'){wf.q=ev.target.value;clearTimeout(wlist.t);wlist.t=setTimeout(wlist,180)}});
@@ -619,7 +631,7 @@ addEventListener('pagehide',saveNow);
 /* while the keyboard is up the page is exactly as tall as what is left of the screen */
 if(window.visualViewport){const vv=visualViewport,f=()=>{const up=window.innerHeight-vv.height>120;R.style.top=up?vv.offsetTop+'px':'';R.style.bottom=up?'auto':'';R.style.height=up?vv.height+'px':''};vv.addEventListener('resize',f);vv.addEventListener('scroll',f)}
 document.addEventListener('focusout',()=>setTimeout(()=>{if(!document.activeElement||document.activeElement===document.body)window.scrollTo(0,0)},60));
-frame();paper();readHash();render();
+frame();paper();readHash();render();load('voice').catch(()=>{});
 recover().then(ch=>{if(ch&&!ses.on){paper();selMin=null;render()}else saveNow()});
 if('serviceWorker' in navigator&&location.protocol!=='file:')navigator.serviceWorker.register('sw.js').catch(()=>{});
 try{if(navigator.storage&&navigator.storage.persist)navigator.storage.persist().catch(()=>{})}catch(e){}

@@ -98,6 +98,7 @@ p.c .lk{margin:0 9px}
 .why{border-top:1px solid var(--ink);padding-top:12px;font-size:19px}
 .snd{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;margin:-10px 0 -10px -13px;vertical-align:middle;flex:none}
 .snd svg{width:13px;height:13px;fill:var(--dim)}
+.hw{line-height:1}.hw .snd{margin:-4px 0 -8px}
 .snd.on svg{fill:var(--ink)}
 .snd.xl{width:128px;height:128px;margin:0 auto}
 .snd.xl svg{width:54px;height:54px;fill:none;stroke:var(--ink);stroke-width:.7}
