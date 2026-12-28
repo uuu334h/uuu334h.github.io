@@ -1,5 +1,5 @@
 /* keeps the whole book on the phone, so it opens without a connection */
-const V='bukvar-fdf53065e0',AUD='bukvar-audio-1',CORE=["./", "app.css", "app.js", "manifest.webmanifest", "icon-180.png", "icon-192.png", "data/units.json", "data/words.json", "data/listen.json", "data/texts.json", "data/gym.json", "data/guide.json", "data/speak.json", "f/bs.woff2", "f/c4.woff2", "f/c4i.woff2", "f/c7.woff2", "f/l4.woff2", "f/l4i.woff2", "f/l7.woff2"];
+const V='bukvar-2c1fa617be',AUD='bukvar-audio-1',CORE=["./", "app.css", "app.js", "manifest.webmanifest", "icon-180.png", "icon-192.png", "data/units.json", "data/words.json", "data/listen.json", "data/texts.json", "data/gym.json", "data/guide.json", "data/speak.json", "f/bs.woff2", "f/c4.woff2", "f/c4i.woff2", "f/c7.woff2", "f/l4.woff2", "f/l4i.woff2", "f/l7.woff2"];
 self.addEventListener('install',e=>e.waitUntil(caches.open(V).then(c=>c.addAll(CORE.map(u=>new Request(u,{cache:'reload'})))).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.indexOf('bukvar-')===0&&x!==V&&x!==AUD).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{const r=e.request,u=new URL(r.url);if(r.method!=='GET'||u.origin!==self.location.origin)return;
