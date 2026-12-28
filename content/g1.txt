@@ -1,0 +1,492 @@
+## gender | A1 | Nouns and adjectives | He, she or it | Род
+R Last letter: consonant or -й = он, -а/-я = она, -о/-е = оно. Words for men are он. Words in -ь: learn each one.
+S Every Russian noun is a he, a she or an it. The last letter tells you which. A consonant or -й is он. An -а or -я is она́. An -о or -е is оно́.
+x стол, музе́й | mesa, museo (он)
+x кни́га, неде́ля | libro, semana (она́)
+x окно́, мо́ре | ventana, mar (оно́)
+q Где музе́й? — Вот {=он|она́|оно́}. | ¿Dónde está el museo? — Aquí está.
+S Words in -ь can be он or она́, so learn those one by one. Two helpers: months and jobs in -тель are он, and words in -ость are она́.
+x день, слова́рь, учи́тель, янва́рь | día, diccionario, profesor, enero (он)
+x ночь, дверь, но́вость, пло́щадь | noche, puerta, noticia, plaza (она́)
+q Где слова́рь? — Вот {=он|она́|оно́}. | ¿Dónde está el diccionario? — Aquí está.
+S Two traps. Words in -мя are оно́. Words for men stay он even when they end in -а or -я.
+x вре́мя, и́мя | tiempo, nombre (оно́)
+x па́па, де́душка, дя́дя, мужчи́на | papá, abuelo, tío, hombre (он)
+q Где па́па? — Вот {=он|она́|оно́}. | ¿Dónde está papá? — Aquí está.
+-* Где письмо́? — Вот {=оно́|он|она́}. | ¿Dónde está la carta? — Aquí está.
+-* Где тетра́дь? — Вот {=она́|он|оно́}. | ¿Dónde está el cuaderno? — Aquí está.
+-* Где ключ? — Вот {=он|она́|оно́}. | ¿Dónde está la llave? — Aquí está.
+- Где твой дя́дя? — Вот {=он|она́|оно́}. | ¿Dónde está tu tío? — Aquí está.
+- Где пло́щадь? — Вот {=она́|он|оно́}. | ¿Dónde está la plaza? — Aquí está.
+- Где метро́? — Вот {=оно́|он|она́}. | ¿Dónde está el metro? — Aquí está.
+- Где пальто́? — Вот {=оно́|он|она́}. | ¿Dónde está el abrigo? — Aquí está.
+- Где соль? — Вот {=она́|он|оно́}. | ¿Dónde está la sal? — Aquí está.
+- Где чай? — Вот {=он|она́|оно́}. | ¿Dónde está el té? — Aquí está.
+- Где ку́хня? — Вот {=она́|он|оно́}. | ¿Dónde está la cocina? — Aquí está.
+- Где день? И где {=ночь|рубль|слова́рь}? Она́ то́же здесь. | ¿Dónde está el día? ¿Y dónde está la noche? Ella también está aquí. | Она́ needs a feminine word. Of these, only ночь is she.
+- Где молоко́? — Вот {=оно́|он|она́}. | ¿Dónde está la leche? — Aquí está.
+
+## plural | A1 | Nouns and adjectives | More than one | Мно́жественное число́
+R -ы, or -и after к г х ж ш ч щ and for soft words. Оно words: -о → -а, -е → -я. Some very common words are irregular.
+S For он and она́ words the plural ends in -ы. It turns into -и after к, г, х, ж, ш, ч, щ, and when the word ends in -ь, -й or -я.
+x стол → столы́, маши́на → маши́ны | mesas, coches
+x кни́га → кни́ги, ночь → но́чи, музе́й → музе́и | libros, noches, museos
+q На столе́ лежа́т {кни́га>кни́ги}. | En la mesa hay libros.
+S For оно́ words, -о becomes -а and -е becomes -я. The stress usually jumps.
+x окно́ → о́кна, сло́во → слова́, мо́ре → моря́ | ventanas, palabras, mares
+q Я пишу́ {письмо́>пи́сьма}. | Escribo cartas.
+S The most used words are irregular, so learn them as new words. Друзья́, бра́тья, де́ти and лю́ди come up every day. Some men’s-type words take a stressed -а́: дома́, города́, глаза́.
+x друг → друзья́, брат → бра́тья | amigos, hermanos
+x ребёнок → де́ти, челове́к → лю́ди | niños, gente
+x дом → дома́, го́род → города́ | casas, ciudades
+q У меня́ есть {друг>друзья́} в Москве́. | Tengo amigos en Moscú.
+-* Э́то мои́ {брат>бра́тья}. | Estos son mis hermanos.
+-* Где мои́ {ключ>ключи́}? | ¿Dónde están mis llaves?
+-* В ко́мнате больши́е {окно́>о́кна}. | En la habitación hay ventanas grandes.
+- Э́то ру́сские {газе́та>газе́ты}. | Son periódicos rusos.
+- Мои́ {сестра́>сёстры} живу́т в Мадри́де. | Mis hermanas viven en Madrid.
+- Здесь хоро́шие {студе́нт>студе́нты}. | Aquí hay buenos estudiantes.
+- Э́то краси́вые {го́род>города́}. | Son ciudades bonitas.
+- У неё си́ние {глаз>глаза́}. | Tiene los ojos azules.
+- Э́ти {челове́к>лю́ди} говоря́т по-ру́сски. | Estas personas hablan ruso.
+- Мои́ {ребёнок>де́ти} у́чатся в шко́ле. | Mis hijos van al colegio.
+- Здесь ста́рые {дом>дома́}. | Aquí hay casas antiguas.
+- Мне нра́вятся ру́сские {и́мя>имена́}. | Me gustan los nombres rusos.
+- Сего́дня {уро́к>уро́ки} начина́ются в де́вять. | Hoy las clases empiezan a las nueve.
+- Я зна́ю э́ти {сло́во>слова́}. | Conozco estas palabras.
+- Мне нра́вятся ва́ши {пе́сня>пе́сни}. | Me gustan vuestras canciones.
+
+## poss | A1 | Nouns and adjectives | My, your, our | Мой, твой, наш
+R Мой, твой, наш, ваш agree with the thing owned. Его, её, их never change.
+S Мой and твой agree with the thing, not with the owner. Spanish does this only with nuestro/nuestra; Russian does it with all of them.
+x мой брат, моя́ сестра́ | mi hermano, mi hermana
+x моё письмо́, мои́ друзья́ | mi carta, mis amigos
+q Э́то {мой>моя́} сестра́. | Esta es mi hermana.
+S Наш (nuestro) and ваш (vuestro, de usted) work the same way.
+x наш дом, на́ша ма́ма, на́ше окно́, на́ши де́ти | nuestra casa, nuestra madre, nuestra ventana, nuestros hijos
+q Как {ваш>ва́ше} и́мя? | ¿Cuál es su nombre?
+S Его́ (de él), её (de ella) and их (de ellos) never change. And г in его́ sounds like v: yevó.
+x его́ жена́, её муж, их соба́ка | su mujer (de él), su marido (de ella), su perro (de ellos)
+q Э́то А́нна, а э́то {=её|его́|их} муж. | Esta es Anna y este es su marido.
+-* Где {мой>мои́} де́ньги? | ¿Dónde está mi dinero?
+-* Э́то {наш>на́ша} кварти́ра. | Este es nuestro piso.
+-* Э́то Ива́н, а э́то {=его́|её|их} жена́. | Este es Iván y esta es su mujer.
+- Где {твой>твой} слова́рь? | ¿Dónde está tu diccionario? | Слова́рь ends in -ь but it is он.
+- {мой>моё} пальто́ в шкафу́. | Mi abrigo está en el armario.
+- {ваш>ва́ши} докуме́нты, пожа́луйста! | ¡Su documentación, por favor!
+- Э́то {наш>наш} дя́дя. | Este es nuestro tío. | Дя́дя is a man, so он.
+- {твой>твоё} письмо́ о́чень интере́сное. | Tu carta es muy interesante.
+- {наш>на́ши} друзья́ живу́т в Москве́. | Nuestros amigos viven en Moscú.
+- {твой>твоя́} ма́ма до́ма? | ¿Está tu madre en casa?
+- Э́то мои́ сосе́ди, а э́то {=их|его́|её} соба́ка. | Estos son mis vecinos y este es su perro.
+- Э́то {мой>моя́} ночь! | ¡Esta es mi noche!
+- {ваш>ва́ша} фами́лия? | ¿Su apellido?
+
+## eto | A1 | Nouns and adjectives | “This is” or “this house” | Э́то и э́тот
+R “This is…” = это, always. “This + noun” = этот, эта, это, эти.
+S Э́то means “this is” and never changes. It points at something and then names it.
+x Э́то мой брат. Э́то моя́ сестра́. Э́то мои́ друзья́. | Este es mi hermano. Esta es mi hermana. Estos son mis amigos.
+q {=Э́то|Э́та|Э́тот} моя́ ма́ма. | Esta es mi madre.
+S Э́тот, э́та, э́то, э́ти mean “this…” and stick to a noun, like este, esta, estos.
+x э́тот дом, э́та кни́га, э́то письмо́, э́ти лю́ди | esta casa, este libro, esta carta, estas personas
+q {э́тот>э́та} кни́га о́чень интере́сная. | Este libro es muy interesante.
+S Тот, та, то, те is “that one”. With не it means “the wrong one”.
+x Э́то не та у́лица. | Esta no es la calle correcta.
+q Э́та маши́на ста́рая, а {тот>та} но́вая. | Este coche es viejo y aquel es nuevo.
+-* {=Э́то|Э́ти|Э́та} мои́ роди́тели. | Estos son mis padres.
+-* {э́тот>э́ти} студе́нты из Испа́нии. | Estos estudiantes son de España.
+-* Ско́лько сто́ит {э́тот>э́то} пальто́? | ¿Cuánto cuesta este abrigo?
+- {э́тот>э́тот} музе́й закры́т. | Este museo está cerrado.
+- Мне нра́вится {э́тот>э́та} пе́сня. | Me gusta esta canción.
+- {=Э́то|Э́тот|Э́та} наш дом. | Esta es nuestra casa.
+- {э́тот>э́ти} джи́нсы о́чень дороги́е. | Estos vaqueros son muy caros.
+- {э́тот>э́то} сло́во я не зна́ю. | Esta palabra no la conozco.
+- {=Э́то|Э́та|Э́тот} больша́я пробле́ма. | Esto es un gran problema.
+- Э́то не {тот>тот} авто́бус. | Este no es el autobús correcto.
+- {э́тот>э́та} пло́щадь о́чень краси́вая. | Esta plaza es muy bonita.
+- {=Э́то|Э́та|Э́ти} моя́ сестра́ и мой брат. | Estos son mi hermana y mi hermano.
+
+## adj | A1 | Nouns and adjectives | Describing things | Прилага́тельные
+R он -ый/-ий/-ой, она -ая/-яя, оно -ое/-ее, они -ые/-ие.
+S Adjectives match the noun. Он: -ый, -ий or -о́й. Она́: -ая. Оно́: -ое. Several: -ые or -ие.
+x но́вый дом, но́вая маши́на | casa nueva, coche nuevo
+x но́вое окно́, но́вые друзья́ | ventana nueva, amigos nuevos
+q У меня́ {большо́й>больша́я} семья́. | Tengo una familia grande.
+S A spelling habit: after к, г, х, ж, ш, ч, щ you write и, never ы. And after ж, ш, ч, щ an unstressed о becomes е.
+x ру́сский, ма́ленькие | ruso, pequeños
+x хоро́шее вино́, но большо́е окно́ | buen vino, pero ventana grande
+q Э́то {хоро́ший>хоро́шее} вино́. | Es un buen vino.
+S A small soft group in -ний uses -яя, -ее, -ие: си́ний, после́дний, дома́шний, ле́тний.
+x си́нее мо́ре, после́дняя неде́ля | mar azul, última semana
+q Э́то {после́дний>после́дняя} неде́ля. | Es la última semana.
+S Како́й? asks for an adjective and has the same endings.
+x Кака́я сего́дня пого́да? Како́е сего́дня число́? | ¿Qué tiempo hace hoy? ¿Qué día es hoy?
+q {како́й>кака́я} сего́дня пого́да? | ¿Qué tiempo hace hoy?
+-* Э́то о́чень {интере́сный>интере́сные} кни́ги. | Son libros muy interesantes.
+-* Како́е {краси́вый>краси́вое} пла́тье! | ¡Qué vestido tan bonito!
+-* Где здесь {дешёвый>дешёвая} гости́ница? | ¿Dónde hay un hotel barato por aquí?
+- {до́брый>до́брое} у́тро! | ¡Buenos días!
+- {ру́сский>ру́сский} язы́к не о́чень тру́дный. | El ruso no es muy difícil.
+- Сего́дня {хоро́ший>хоро́шая} пого́да. | Hoy hace buen tiempo.
+- У неё {дли́нный>дли́нные} во́лосы. | Tiene el pelo largo.
+- Я люблю́ {=чёрный|чёрное|чёрная} ко́фе. | Me gusta el café solo. | Ко́фе is он.
+- {како́й>како́е} сего́дня число́? | ¿Qué día es hoy?
+- Мои́ роди́тели ещё {молодо́й>молоды́е}. | Mis padres todavía son jóvenes.
+- Э́то {дорого́й>дорого́е} кафе́. | Es una cafetería cara.
+- Како́е {си́ний>си́нее} не́бо! | ¡Qué cielo tan azul!
+- Э́то мой {но́вый>но́вый} слова́рь. | Es mi diccionario nuevo.
+- У нас {ма́ленький>ма́ленькие} де́ти. | Tenemos niños pequeños.
+- Моя́ {люби́мый>люби́мая} сестра́ живёт в Москве́. | Mi hermana favorita vive en Moscú.
+- {каки́е>каки́е} языки́ вы зна́ете? | ¿Qué idiomas sabe usted?
+
+## adv | A1 | Nouns and adjectives | How you do it | Наре́чия
+R How? Where the weather or a place is described? Use the -о word. Describing a thing: use the adjective.
+S An adjective describes a thing. An adverb says how something is done. Swap the ending for -о: хоро́ший → хорошо́, бы́стрый → бы́стро.
+x хоро́ший студе́нт говори́т хорошо́ | un buen estudiante habla bien
+q Вы {хоро́ший>хорошо́} говори́те по-ру́сски! | ¡Habla usted bien ruso!
+S Languages: you speak по-ру́сски, по-испа́нски (with -и at the end, no -й). You know or study ру́сский язы́к.
+x Я говорю́ по-ру́сски. Я изуча́ю ру́сский язы́к. | Hablo ruso. Estudio ruso.
+q Мы говори́м {=по-испа́нски|испа́нский|по-испа́нский}. | Hablamos español.
+S The same -о word makes a whole sentence about weather, places and feelings. No “it is” needed.
+x Сего́дня хо́лодно. Здесь краси́во. | Hoy hace frío. Aquí es bonito.
+q Сего́дня о́чень {холо́дный>хо́лодно}. | Hoy hace mucho frío.
+S О́чень is how strongly (muy, mucho with feelings). Мно́го is how much you do.
+x Я о́чень люблю́ ко́фе. Я мно́го рабо́таю. | Me encanta el café. Trabajo mucho.
+q Мне {=о́чень|мно́го|большо́й} нра́вится э́тот го́род. | Me gusta mucho esta ciudad.
+-* Она́ {краси́вый>краси́во} поёт. | Canta muy bonito.
+-* Говори́те, пожа́луйста, {ме́дленный>ме́дленно}. | Hable despacio, por favor.
+-* Он {=мно́го|о́чень|мно́гие} рабо́тает. | Trabaja mucho.
+- Я ещё {плохо́й>пло́хо} понима́ю по-ру́сски. | Todavía entiendo mal el ruso.
+- Сего́дня {тёплый>тепло́}. | Hoy hace calorcito.
+- Здесь о́чень {интере́сный>интере́сно}. | Aquí es muy interesante.
+- Я живу́ {далёкий>далеко́}. | Vivo lejos.
+- Он {ча́стый>ча́сто} опа́здывает. | Llega tarde a menudo.
+- Э́то {=пра́вильно|пра́вильный|пра́вильная}? | ¿Es correcto?
+- Э́то {=пра́вильный|пра́вильно|пра́вильное} отве́т. | Es la respuesta correcta.
+- Я {хоро́ший>хорошо́} зна́ю Мадри́д. | Conozco bien Madrid.
+- Она́ говори́т {=по-ру́сски|ру́сский язы́к|ру́сская}. | Habla ruso.
+- Э́то о́чень {лёгкий>легко́}! | ¡Es muy fácil!
+- В метро́ {бы́стрый>бы́стро}, а в авто́бусе ме́дленно. | En metro es rápido y en autobús, lento.
+
+## quest | A1 | Building sentences | Question words | Вопро́сы
+R где = in what place, куда = to where, откуда = from where. Чей agrees with the thing.
+S Three words for “where”. Где is where something is. Куда́ is where to. Отку́да is where from.
+x Где ты? Куда́ ты идёшь? Отку́да ты? | ¿Dónde estás? ¿Adónde vas? ¿De dónde eres?
+q {=Куда́|Где|Отку́да} ты идёшь? — Домо́й. | ¿Adónde vas? — A casa.
+S Кто is for people and animals, что for things. Чей, чья, чьё, чьи means “whose” and agrees.
+x Кто э́то? — Э́то моя́ ко́шка. | ¿Quién es? — Es mi gata.
+x Чья э́то маши́на? | ¿De quién es este coche?
+q {=Чья|Чей|Чьё} э́то маши́на? — Моя́. | ¿De quién es este coche? — Mío.
+S Почему́ asks for the cause (por qué). Заче́м asks for the aim (para qué).
+x Почему́ ты не спишь? Заче́м ты звони́шь? | ¿Por qué no duermes? ¿Para qué llamas?
+q {=Почему́|Заче́м|Когда́} ты не́ был на уро́ке? — Потому́ что я боле́л. | ¿Por qué no estuviste en clase? — Porque estaba enfermo.
+-* {=Где|Куда́|Отку́да} ты живёшь? — В Мадри́де. | ¿Dónde vives? — En Madrid.
+-* {=Отку́да|Куда́|Где} вы? — Из Испа́нии. | ¿De dónde es usted? — De España.
+-* {=Как|Что|Како́й} тебя́ зову́т? | ¿Cómo te llamas?
+- {=Кто|Что|Чей} э́то? — Э́то моя́ соба́ка. | ¿Quién es? — Es mi perro.
+- {=Чьи|Чей|Чья} э́то ключи́? | ¿De quién son estas llaves?
+- {=Ско́лько|Как|Когда́} сто́ит биле́т? | ¿Cuánto cuesta el billete?
+- {=Когда́|Где|Куда́} начина́ется фильм? — В во́семь. | ¿Cuándo empieza la película? — A las ocho.
+- {=Како́й|Как|Кака́я} фильм ты смо́тришь? | ¿Qué película estás viendo?
+- {=Заче́м|Куда́|Отку́да} ты у́чишь ру́сский? — Что́бы говори́ть с друзья́ми. | ¿Para qué aprendes ruso? — Para hablar con mis amigos.
+- {=Что|Кто|Как} ты де́лаешь? | ¿Qué haces?
+- {=Чьё|Чей|Чья} э́то пальто́? | ¿De quién es este abrigo?
+- {=Куда́|Где|Отку́да} е́дет э́тот авто́бус? — В центр. | ¿Adónde va este autobús? — Al centro.
+
+## umenya | A1 | Building sentences | I have | У меня́ есть
+R У + owner in the genitive (меня, тебя, него, неё, нас, вас, них). The thing owned stays nominative.
+S Russian does not say “I have a brother”. It says “at me there is a brother”: У меня́ есть брат. The thing you have stays in its basic form.
+x У меня́ есть соба́ка. | Tengo un perro.
+q У меня́ есть {=сестра́|сестру́|сестры́}. | Tengo una hermana.
+S The owner changes after у: меня́, тебя́, него́, неё, нас, вас, них.
+x У тебя́ есть вре́мя? У них есть да́ча. | ¿Tienes tiempo? Tienen una casa de campo.
+q У {он>него́} есть маши́на. | Él tiene coche.
+S Leave out есть when you describe instead of saying that something exists: looks, illness, what is happening.
+x У неё краси́вые глаза́. У меня́ за́втра экза́мен. | Tiene los ojos bonitos. Mañana tengo un examen.
+q У неё {=краси́вые глаза́|есть краси́вые глаза́}. | Tiene los ojos bonitos.
+-* У {ты>тебя́} есть вре́мя? | ¿Tienes tiempo?
+-* У {она́>неё} есть подру́га в Москве́. | Ella tiene una amiga en Moscú.
+-* У {они́>них} есть да́ча. | Tienen una casa de campo.
+- У {я>меня́} есть вопро́с. | Tengo una pregunta.
+- У {мы>нас} есть план. | Tenemos un plan.
+- У {вы>вас} есть слова́рь? | ¿Tiene usted un diccionario?
+- У меня́ есть {=иде́я|иде́ю|иде́ей}! | ¡Tengo una idea!
+- У {кто>кого́} есть ру́чка? | ¿Quién tiene un boli?
+- У {она́>неё} дли́нные во́лосы. | Tiene el pelo largo.
+- У {я>меня́} боли́т голова́. | Me duele la cabeza.
+- У {они́>них} за́втра экза́мен. | Mañana tienen un examen.
+- У {ты>тебя́} есть бра́тья и́ли сёстры? | ¿Tienes hermanos?
+
+## v1 | A1 | Verbs | Verbs like знать | Глаго́лы: пе́рвый тип
+R -ю, -ешь, -ет, -ем, -ете, -ют
+S Most verbs in -ать and -ять work like знать. Take off -ть and add -ю, -ешь, -ет, -ем, -ете, -ют.
+t я зна́ю | ты зна́ешь | он зна́ет | мы зна́ем | вы зна́ете | они́ зна́ют
+q Я {рабо́тать>рабо́таю} в ба́нке. | Trabajo en un banco.
+S One Russian present does the work of three: trabajo, estoy trabajando, llevo trabajando.
+x Я рабо́таю здесь год. | Llevo un año trabajando aquí.
+q Что ты {де́лать>де́лаешь}? | ¿Qué haces? / ¿Qué estás haciendo?
+S Keep the я, ты, он. In Spanish you drop it; in Russian it usually stays.
+x Я не зна́ю. | No sé.
+q Мы {слу́шать>слу́шаем} му́зыку. | Escuchamos música.
+-* Они́ {игра́ть>игра́ют} в футбо́л. | Juegan al fútbol.
+-* Вы {понима́ть>понима́ете} по-ру́сски? | ¿Entiende usted ruso?
+-* Мой брат {рабо́тать>рабо́тает} в рестора́не. | Mi hermano trabaja en un restaurante.
+- Я не {знать>зна́ю}. | No sé.
+- Ты {чита́ть>чита́ешь} газе́ты? | ¿Lees periódicos?
+- Роди́тели {отдыха́ть>отдыха́ют} на мо́ре. | Mis padres están descansando en la playa.
+- О чём ты {ду́мать>ду́маешь}? | ¿En qué piensas?
+- Мы {обе́дать>обе́даем} в два часа́. | Comemos a las dos.
+- Она́ ка́ждый день {гуля́ть>гуля́ет} в па́рке. | Pasea por el parque todos los días.
+- Я {покупа́ть>покупа́ю} проду́кты на ры́нке. | Compro la comida en el mercado.
+- Почему́ вы не {отвеча́ть>отвеча́ете}? | ¿Por qué no contestan?
+- Студе́нты {изуча́ть>изуча́ют} ру́сский язы́к. | Los estudiantes estudian ruso.
+- Мы {за́втракать>за́втракаем} до́ма. | Desayunamos en casa.
+- Ты меня́ {слу́шать>слу́шаешь}? | ¿Me estás escuchando?
+
+## v2 | A1 | Verbs | Verbs like говори́ть | Глаго́лы: второ́й тип
+R -ю/-у, -ишь, -ит, -им, -ите, -ят/-ат
+S Most verbs in -ить work like говори́ть: -ю, -ишь, -ит, -им, -ите, -ят. The sign of this group is и in the middle and я at the end.
+t я говорю́ | ты говори́шь | он говори́т | мы говори́м | вы говори́те | они́ говоря́т
+q Вы {говори́ть>говори́те} по-испа́нски? | ¿Habla usted español?
+S After ж, ш, ч, щ write -у for я and -ат for они́: учу́, у́чат.
+x Я учу́ слова́. Они́ у́чат слова́. | Aprendo palabras. Aprenden palabras.
+q Студе́нты {учи́ть>у́чат} слова́. | Los estudiantes aprenden palabras.
+S A few verbs belong here though they do not end in -ить: смотре́ть, ви́деть, слы́шать, спать, стоя́ть, лежа́ть, сиде́ть. In many of them the stress moves back after я.
+x я смотрю́, ты смо́тришь | miro, miras
+q Что ты {смотре́ть>смо́тришь}? | ¿Qué estás viendo?
+-* Я не {кури́ть>курю́}. | No fumo.
+-* Они́ {говори́ть>говоря́т} о́чень бы́стро. | Hablan muy rápido.
+-* Кни́га {лежа́ть>лежи́т} на столе́. | El libro está en la mesa.
+- Она́ {учи́ть>у́чит} но́вые слова́. | Aprende palabras nuevas.
+- Я {смотре́ть>смотрю́} фильм. | Estoy viendo una película.
+- Мы {стоя́ть>стои́м} на остано́вке. | Estamos en la parada.
+- Де́ти {спать>спят}. | Los niños duermen.
+- Ты меня́ {слы́шать>слы́шишь}? | ¿Me oyes?
+- Ско́лько {сто́ить>сто́ит} э́та ру́чка? | ¿Cuánto cuesta este boli?
+- Мы {стро́ить>стро́им} дом. | Estamos construyendo una casa.
+- Он всегда́ {звони́ть>звони́т} ве́чером. | Siempre llama por la noche.
+- Мы {смотре́ть>смо́трим} телеви́зор. | Vemos la tele.
+- Они́ {стоя́ть>стоя́т} у окна́. | Están junto a la ventana.
+
+## v2mut | A1 | Verbs | The я that changes | Ви́жу, люблю́, хожу́
+R Only the я form changes: д, з → ж · т → ч · с → ш · б п в м → + л
+S In this group the last consonant often changes, but only with я. Д and з become ж, т becomes ч, с becomes ш.
+x ви́деть: я ви́жу, ты ви́дишь | ver: veo, ves
+x проси́ть: я прошу́, ты про́сишь | pedir: pido, pides
+q Я тебя́ {ви́деть>ви́жу}. | Te veo.
+S After б, п, в, ф, м an л appears, again only with я.
+x люби́ть: я люблю́, ты лю́бишь | querer: quiero, quieres
+x гото́вить: я гото́влю, ты гото́вишь | cocinar: cocino, cocinas
+q Я {гото́вить>гото́влю} у́жин. | Preparo la cena.
+S With everyone except я the verb is regular again. Same idea as tengo, tienes.
+x я сплю, он спит, они́ спят | duermo, duerme, duermen
+q Ты {люби́ть>лю́бишь} чай? | ¿Te gusta el té?
+-* Я {люби́ть>люблю́} ко́фе. | Me gusta el café.
+-* Я ка́ждый день {ходи́ть>хожу́} в университе́т. | Voy a la universidad todos los días.
+-* Я пло́хо {спать>сплю}. | Duermo mal.
+- Я {сиде́ть>сижу́} в кафе́. | Estoy sentado en una cafetería.
+- Я {плати́ть>плачу́} ка́ртой. | Pago con tarjeta.
+- Я {проси́ть>прошу́} тебя́! | ¡Te lo pido!
+- Он {ви́деть>ви́дит} мо́ре из окна́. | Ve el mar desde la ventana.
+- Я {е́здить>е́зжу} на рабо́ту на метро́. | Voy al trabajo en metro.
+- Я {носи́ть>ношу́} очки́. | Llevo gafas.
+- Они́ {люби́ть>лю́бят} Москву́. | Les encanta Moscú.
+- Что ты {гото́вить>гото́вишь}? | ¿Qué estás cocinando?
+- Я {шути́ть>шучу́}! | ¡Estoy de broma!
+- Мы ча́сто {ходи́ть>хо́дим} в кино́. | Vamos mucho al cine.
+- Я его́ {ненави́деть>ненави́жу}. | Lo odio.
+
+## v1b | A1 | Verbs | Verbs with a hidden stem | Жить, идти́, писа́ть, мочь
+R Learn я and ты together; the other forms follow ты. Stressed ending: ё.
+S In these verbs you cannot guess the stem from the infinitive. Learn the я and ты forms together and the rest follows. When the ending is stressed, е becomes ё.
+t я живу́ | ты живёшь | он живёт | мы живём | вы живёте | они́ живу́т
+q Где ты {жить>живёшь}? | ¿Dónde vives?
+S The ones you need every day:
+x идти́: иду́, идёшь · е́хать: е́ду, е́дешь | ir a pie · ir en transporte
+x писа́ть: пишу́, пи́шешь · ждать: жду, ждёшь | escribir · esperar
+x пить: пью, пьёшь · петь: пою́, поёшь | beber · cantar
+x брать: беру́, берёшь · звать: зову́, зовёшь | tomar, coger · llamar
+q Он {писа́ть>пи́шет} письмо́. | Está escribiendo una carta.
+S Мочь (poder) has г at the two ends and ж in the middle.
+t я могу́ | ты мо́жешь | он мо́жет | мы мо́жем | вы мо́жете | они́ мо́гут
+q Вы {мочь>мо́жете} мне помо́чь? | ¿Me puede ayudar?
+-* Куда́ вы {идти́>идёте}? | ¿Adónde van?
+-* Ты {пить>пьёшь} ко́фе? | ¿Bebes café?
+-* Я не {мочь>могу́} прийти́. | No puedo ir.
+- Я {жить>живу́} в Мадри́де. | Vivo en Madrid.
+- Мы {е́хать>е́дем} в центр. | Vamos al centro.
+- Я {ждать>жду} авто́бус. | Estoy esperando el autobús.
+- Они́ {пить>пьют} чай. | Beben té.
+- Она́ хорошо́ {петь>поёт}. | Canta bien.
+- Как вас {звать>зову́т}? | ¿Cómo se llama usted?
+- Я всегда́ {брать>беру́} зонт. | Siempre cojo el paraguas.
+- Друзья́ {мочь>мо́гут} подожда́ть. | Los amigos pueden esperar.
+- Я {мыть>мо́ю} посу́ду. | Estoy fregando los platos.
+- Ты {писа́ть>пи́шешь} о́чень краси́во. | Escribes muy bonito.
+- Мы {ждать>ждём} тебя́ до́ма. | Te esperamos en casa.
+- Они́ {жить>живу́т} на второ́м этаже́. | Viven en la segunda planta.
+
+## virr | A1 | Verbs | Want and eat | Хоте́ть, есть, дать
+R хочу, хочешь, хочет, хотим, хотите, хотят · ем, ешь, ест, едим, едите, едят
+S Хоте́ть (querer) is half one type, half the other. The plural sounds like the говори́ть group.
+t я хочу́ | ты хо́чешь | он хо́чет | мы хоти́м | вы хоти́те | они́ хотя́т
+q Что вы {хоте́ть>хоти́те}? | ¿Qué quiere usted?
+S Есть (comer) is on its own.
+t я ем | ты ешь | он ест | мы еди́м | вы еди́те | они́ едя́т
+q Что ты {есть>ешь} на за́втрак? | ¿Qué desayunas?
+S Дать (dar) copies есть, and its meaning is future: дам means “I’ll give”.
+t я дам | ты дашь | он даст | мы дади́м | вы дади́те | они́ даду́т
+q Я {дать>дам} тебе́ мой но́мер. | Te daré mi número.
+-* Я {хоте́ть>хочу́} пить. | Tengo sed.
+-* Они́ не {хоте́ть>хотя́т} идти́ домо́й. | No quieren irse a casa.
+-* Я не {есть>ем} мя́со. | No como carne.
+- Ты {хоте́ть>хо́чешь} чай и́ли ко́фе? | ¿Quieres té o café?
+- Мы {хоте́ть>хоти́м} купи́ть биле́ты. | Queremos comprar las entradas.
+- Она́ {есть>ест} суп. | Está comiendo sopa.
+- Они́ {есть>едя́т} в рестора́не. | Comen en un restaurante.
+- Мы {есть>еди́м} в два часа́. | Comemos a las dos.
+- Он {хоте́ть>хо́чет} жить в Росси́и. | Quiere vivir en Rusia.
+- Куда́ ты {бежа́ть>бежи́шь}? | ¿Adónde corres?
+- Он {дать>даст} мне ключи́ за́втра. | Me dará las llaves mañana.
+- Я о́чень {хоте́ть>хочу́} есть! | ¡Tengo mucha hambre!
+
+## vova | A1 | Verbs | Verbs in -овать and -авать | Рису́ю, встаю́
+R -овать → -ую, -уешь. Давать, вставать, уставать → -аю, -аёшь.
+S In verbs with -овать, the -ова- turns into -у-.
+x рисова́ть: рису́ю, рису́ешь | dibujar
+x фотографи́ровать: фотографи́рую | hacer fotos
+q Ты хорошо́ {танцева́ть>танцу́ешь}! | ¡Bailas bien!
+S In дава́ть, встава́ть and устава́ть the -ва- disappears in the present.
+x встава́ть: встаю́, встаёшь | levantarse
+q Я {встава́ть>встаю́} в семь часо́в. | Me levanto a las siete.
+-* Когда́ ты {встава́ть>встаёшь}? | ¿A qué hora te levantas?
+-* Как вы себя́ {чу́вствовать>чу́вствуете}? | ¿Cómo se encuentra usted?
+-* Тури́сты {фотографи́ровать>фотографи́руют} Кремль. | Los turistas hacen fotos del Kremlin.
+- Я {рисова́ть>рису́ю} дом. | Dibujo una casa.
+- Он {дава́ть>даёт} мне кни́гу. | Me da un libro.
+- Мы {пра́здновать>пра́зднуем} Но́вый год до́ма. | Celebramos el Año Nuevo en casa.
+- Я бы́стро {устава́ть>устаю́}. | Me canso rápido.
+- Меня́ {интересова́ть>интересу́ет} исто́рия. | Me interesa la historia.
+- Студе́нты {сдава́ть>сдаю́т} экза́мены. | Los estudiantes hacen los exámenes.
+- Что ты мне {сове́товать>сове́туешь}? | ¿Qué me aconsejas?
+- Они́ {танцева́ть>танцу́ют} всю ночь. | Bailan toda la noche.
+- Мы {встава́ть>встаём} ра́но. | Nos levantamos temprano.
+
+## vrefl | A1 | Verbs | Verbs with -ся | Глаго́лы на -ся
+R Conjugate as usual, then add -ся after a consonant and -сь after a vowel.
+S Some verbs carry -ся at the end, like -se in Spanish. After a consonant it is -ся, after a vowel -сь.
+t я учу́сь | ты у́чишься | он у́чится | мы у́чимся | вы у́читесь | они́ у́чатся
+q Где ты {учи́ться>у́чишься}? | ¿Dónde estudias?
+S -тся and -ться sound the same: a long “tsa”. Many match Spanish: умыва́ться (lavarse), называ́ться (llamarse), встреча́ться (verse).
+x Как называ́ется э́та у́лица? | ¿Cómo se llama esta calle?
+q Фильм {начина́ться>начина́ется} в во́семь. | La película empieza a las ocho.
+S Others just have to be learned with it: занима́ться (estudiar, practicar), улыба́ться (sonreír), боя́ться (tener miedo).
+x Я занима́юсь спо́ртом. | Hago deporte.
+q Я {занима́ться>занима́юсь} спо́ртом. | Hago deporte.
+-* Я {учи́ться>учу́сь} в университе́те. | Estudio en la universidad.
+-* Мы {встреча́ться>встреча́емся} у метро́. | Quedamos junto al metro.
+-* Они́ {учи́ться>у́чатся} вме́сте. | Estudian juntos.
+- Как {называ́ться>называ́ется} э́та ста́нция? | ¿Cómo se llama esta estación?
+- Магази́н {открыва́ться>открыва́ется} в де́сять. | La tienda abre a las diez.
+- Почему́ ты {улыба́ться>улыба́ешься}? | ¿Por qué sonríes?
+- Где {находи́ться>нахо́дится} музе́й? | ¿Dónde está el museo?
+- Я {боя́ться>бою́сь} экза́мена. | Tengo miedo del examen.
+- Вы {занима́ться>занима́етесь} му́зыкой? | ¿Se dedica usted a la música?
+- Я бы́стро {одева́ться>одева́юсь}. | Me visto rápido.
+- Де́ти {улыба́ться>улыба́ются}. | Los niños sonríen.
+- Мы {возвраща́ться>возвраща́емся} домо́й. | Volvemos a casa.
+
+## uchit | A1 | Verbs | Four ways to study | Учи́ться, учи́ть, изуча́ть, занима́ться
+R учиться = be a student; учить = memorise something; изучать = study a subject; заниматься = sit down to study, do an activity.
+S Учи́ться is being a student. It answers where or how, and takes no object.
+x Я учу́сь в университе́те. | Estudio en la universidad.
+q Я {=учу́сь|учу́|изуча́ю} в университе́те. | Estudio en la universidad.
+S Учи́ть is learning something you must remember. Изуча́ть is studying a whole subject.
+x Я учу́ слова́. Я изуча́ю хи́мию. | Aprendo palabras. Estudio química.
+q Я {=учу́|учу́сь|занима́юсь} но́вые слова́. | Estoy aprendiendo palabras nuevas.
+S Занима́ться is sitting down to study, or doing an activity.
+x Ве́чером я занима́юсь в библиоте́ке. | Por la tarde estudio en la biblioteca.
+q Ве́чером я {=занима́юсь|изуча́ю|учу́} в библиоте́ке. | Por la tarde estudio en la biblioteca.
+-* Она́ {=изуча́ет|у́чится|занима́ется} хи́мию. | Estudia química.
+-* Он {=у́чится|учи́ться|изуча́ет} о́чень хорошо́. | Es muy buen estudiante.
+-* Мы {=у́чим|у́чимся|занима́емся} стихи́. | Aprendemos poemas de memoria.
+- Ты {=занима́ешься|у́чишься|изуча́ешь} спо́ртом? | ¿Haces deporte?
+- Где ты {=у́чишься|у́чишь|изуча́ешь}? | ¿Dónde estudias?
+- Мой брат {=у́чится|у́чит|изуча́ет} на врача́. | Mi hermano estudia para médico.
+- Вчера́ я весь день {=занима́лся|изуча́л|учи́л}. | Ayer estuve todo el día estudiando.
+- Мы {=изуча́ем|у́чимся|занима́емся} исто́рию Росси́и. | Estudiamos la historia de Rusia.
+- Ка́ждый день я {=учу́|учу́сь|занима́юсь} де́сять слов. | Cada día aprendo diez palabras.
+
+## past | A1 | Verbs | The past | Проше́дшее вре́мя
+R -л he, -ла she, -ло it, -ли several and вы.
+S The past ignores the person and looks at the gender. Take off -ть and add -л (he), -ла (she), -ло (it), -ли (several).
+x он чита́л, она́ чита́ла, они́ чита́ли | él leía, ella leía, ellos leían
+q Вчера́ она́ {рабо́тать>рабо́тала}. | Ayer ella trabajó.
+S So a man says я рабо́тал and a woman says я рабо́тала. With вы it is always -ли, even for one person.
+x А́нна, что вы де́лали вчера́? | Anna, ¿qué hizo usted ayer?
+q Что вы {де́лать>де́лали} вчера́? | ¿Qué hizo usted ayer?
+S Быть gives был, была́, бы́ло, бы́ли. Russian uses it for “I was in, I’ve been to”.
+x Я был в Москве́. Она́ была́ до́ма. | Estuve en Moscú. Ella estaba en casa.
+q А́нна {быть>была́} до́ма. | Anna estaba en casa.
+S With -ся verbs: -ся after л, -сь after a vowel.
+x он учи́лся, она́ учи́лась, они́ учи́лись | él estudiaba, ella estudiaba, ellos estudiaban
+q Она́ {учи́ться>учи́лась} в Москве́. | Ella estudió en Moscú.
+-* Мы {быть>бы́ли} в теа́тре. | Estuvimos en el teatro.
+-* Ра́ньше он {жить>жил} в Росси́и. | Antes él vivía en Rusia.
+-* Мои́ роди́тели {смотре́ть>смотре́ли} телеви́зор. | Mis padres estaban viendo la tele.
+- Ле́то {быть>бы́ло} жа́ркое. | El verano fue caluroso.
+- Он {чита́ть>чита́л} весь ве́чер. | Estuvo leyendo toda la tarde.
+- Ма́ша, где ты {быть>была́}? | Masha, ¿dónde estabas?
+- Ива́н {учи́ться>учи́лся} пло́хо. | Iván era mal estudiante.
+- Вчера́ {быть>был} хоро́ший день. | Ayer fue un buen día.
+- Она́ {люби́ть>люби́ла} его́. | Ella lo quería.
+- Де́ти {игра́ть>игра́ли} в па́рке. | Los niños jugaban en el parque.
+- Ба́бушка {гото́вить>гото́вила} обе́д. | La abuela preparaba la comida.
+- Мы {встреча́ться>встреча́лись} по суббо́там. | Nos veíamos los sábados.
+
+## pastirr | A1 | Verbs | Odd past forms | Шёл, мог, ел
+R идти → шёл, шла, шли · мочь → мог, могла · есть → ел, ела
+S Идти́ has a past of its own: шёл, шла, шли. It stays inside its relatives: пришёл, ушла́, пошли́.
+x Он пришёл, она́ ушла́. | Él llegó, ella se fue.
+q Она́ {прийти́>пришла́} в де́вять. | Ella llegó a las nueve.
+S Some verbs lose the -л for “he” only.
+x он мог, она́ могла́, они́ могли́ | él podía, ella podía, ellos podían
+q Он не {мочь>мог} прийти́. | No pudo venir.
+S Есть (comer): ел, е́ла, е́ли. And in many short verbs the stress jumps to the end for “she”.
+x жил, жила́ · по́нял, поняла́ · был, была́ | vivió · entendió · fue, estuvo
+q Мы {есть>е́ли} пи́ццу. | Comimos pizza.
+-* Они́ уже́ {уйти́>ушли́}. | Ya se han ido.
+-* Она́ не {мочь>могла́} спать. | Ella no podía dormir.
+-* Дождь {идти́>шёл} весь день. | Llovió todo el día.
+- Ди́ма, что ты {есть>ел} на обе́д? | Dima, ¿qué has comido?
+- Я {найти́>нашла́} ключи́! — сказа́ла А́нна. | «¡He encontrado las llaves!», dijo Anna.
+- Она́ до́лго {жить>жила́} в Пари́же. | Ella vivió mucho tiempo en París.
+- Авто́бус ещё не {прийти́>пришёл}. | El autobús todavía no ha llegado.
+- Мы {пойти́>пошли́} в кино́. | Fuimos al cine.
+- Ба́бушка {помо́чь>помогла́} мне. | La abuela me ayudó.
+- Его́ де́душка {умере́ть>у́мер} в про́шлом году́. | Su abuelo murió el año pasado.
+- Она́ не {поня́ть>поняла́} вопро́с. | Ella no entendió la pregunta.
+- Мы не {мочь>могли́} найти́ дом. | No pudimos encontrar la casa.
+
+## budu | A1 | Verbs | The future with бу́ду | Бу́дущее вре́мя
+R буду, будешь, будет, будем, будете, будут + plain infinitive.
+S For what you’ll be doing, or do often, use бу́ду plus the infinitive.
+t я бу́ду | ты бу́дешь | он бу́дет | мы бу́дем | вы бу́дете | они́ бу́дут
+q За́втра я {быть>бу́ду} рабо́тать. | Mañana trabajaré.
+S Alone, бу́ду means “will be”. In a café it means “I’ll have”.
+x За́втра бу́дет хо́лодно. Я бу́ду суп. | Mañana hará frío. Yo tomaré sopa.
+q Вы {быть>бу́дете} чай и́ли ко́фе? | ¿Tomará usted té o café?
+S After бу́ду comes only the plain verb (чита́ть), never the finished-action verb (прочита́ть). You’ll meet that one in A2.
+x Я бу́ду чита́ть весь ве́чер. | Estaré leyendo toda la tarde.
+q Я бу́ду {=чита́ть|прочита́ть|чита́ю} весь ве́чер. | Estaré leyendo toda la tarde.
+-* Что ты {быть>бу́дешь} де́лать ле́том? | ¿Qué vas a hacer en verano?
+-* Они́ {быть>бу́дут} отдыха́ть на мо́ре. | Descansarán en la playa.
+-* За́втра {быть>бу́дет} хо́лодно. | Mañana hará frío.
+- Мы {быть>бу́дем} жить в Москве́. | Viviremos en Moscú.
+- Где ты {быть>бу́дешь} в суббо́ту? | ¿Dónde estarás el sábado?
+- Он не {быть>бу́дет} смотре́ть э́тот фильм. | No va a ver esta película.
+- Мы бу́дем {=учи́ть|вы́учить|у́чим} ру́сский ка́ждый день. | Estudiaremos ruso todos los días.
+- В понеде́льник {быть>бу́дут} экза́мены. | El lunes habrá exámenes.
+- Я {быть>бу́ду} сала́т и суп. | Yo tomaré ensalada y sopa.
+- Ты {быть>бу́дешь} меня́ ждать? | ¿Me vas a esperar?
+- Я не бу́ду {=спать|поспа́ть|сплю} сего́дня. | Hoy no voy a dormir.

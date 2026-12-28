@@ -1,0 +1,52 @@
+# islands: id | level | title | questions (;) | frame sentences (;)
+I me | A1 | Who I am | Как тебя зовут?; Сколько тебе лет?; Откуда ты?; Где ты живёшь?; Чем ты занимаешься? | Меня зовут …; Мне … лет.; Я из …, но сейчас живу в …; Я учусь в …, на … курсе.; В свободное время я люблю …
+I family | A1 | My family | Большая ли у тебя семья?; Как зовут твоих родителей?; Кем они работают?; Есть ли у тебя братья или сёстры?; Что вы делаете вместе? | У меня … семья.; Мою маму зовут …, она …; Мой папа работает …; У меня есть …; По выходным мы вместе …
+I home | A1 | Where I live | Ты живёшь в доме или в квартире?; Сколько там комнат?; Что стои́т в твоей комнате?; Какой у вас район?; Что тебе там нравится? | Я живу в …; В квартире … комнаты.; В моей комнате стои́т …, а на стене висит …; Наш район …; Рядом есть …
+I day | A1 | My day | Когда ты встаёшь?; Что ты ешь на завтрак?; Как ты едешь в университет?; Что ты делаешь после занятий?; Когда ты ложишься спать? | Обычно я встаю в …; На завтрак я ем …; Я еду в университет на …; После занятий я …; Я ложусь спать в …
+I why | A2 | Why I’m learning Russian | Когда ты начал учить русский?; Почему именно русский?; Что самое трудное?; Что тебе помогает?; Какая у тебя цель? | Я начал учить русский … назад.; Мне всегда нравилось …; Самое трудное для меня — это …, потому что …; Каждый день я …; Я хочу …, чтобы …
+I study | A2 | What I study | Что ты изучаешь?; Почему ты выбрал эту специальность?; Какой предмет твой любимый?; Что вы делаете в лаборатории?; Кем ты хочешь стать? | Я изучаю …; Я выбрал …, потому что …; Больше всего мне нравится …; В лаборатории мы …; После университета я хочу стать …
+I city | A2 | My city | Чем известен твой город?; Что надо посмотреть?; Что там едят?; Какая там погода?; Почему сто́ит приехать? | Мадрид — столица …; Обязательно посмотрите …; В Мадриде очень любят …; Летом там …, а зимой …; Приезжайте, и я покажу вам …
+I free | A2 | What I love doing | Что ты делаешь в свободное время?; Когда ты начал?; С кем ты это делаешь?; Почему тебе это нравится?; Чему ты научился? | В свободное время я …; Я занимаюсь этим уже …; Обычно я делаю это с …; Мне нравится, что …; Я научился …
+I project | B1 | A project of mine | Что это за проект?; Как появилась идея?; Что ты уже сделал?; Какие были трудности?; Что будет дальше? | Сейчас я работаю над …; Идея появилась, когда …; Я уже …, но ещё не …; Самое сложное было …; Если всё получится, я …
+I trip | B1 | A trip I remember | Куда и когда ты ездил?; С кем?; Что случилось?; Что тебя удивило?; Поедешь ли ты туда ещё раз? | В прошлом году́ мы ездили в …; Сначала всё шло хорошо, но потом …; Меня удивило, что …; Самым интересным было …; Если будет возможность, я …
+I opinion | B1 | Something I believe | О чём ты часто споришь?; Какое у тебя мнение?; Какие есть аргументы за?; А против?; Что могло бы изменить твоё мнение? | По-моему, …; Во-первых, …; Во-вторых, …; С другой стороны, …; И всё-таки я считаю, что …
+I future | B1 | Five years from now | Где ты будешь жить через пять лет?; Чем будешь заниматься?; На каком языке будешь говорить каждый день?; Что нужно сделать для этого?; Чего ты боишься? | Через пять лет я …; Я буду …; Для этого мне нужно …; Больше всего я боюсь …; Но я уверен, что …
+# speaking tasks: level | title | task in English | words to use
+T A1 | What’s on the table? | Look at the table in front of you. Say what is there and where it is. | лежит; стои́т; слева; справа; рядом с
+T A1 | Yesterday | Say five things you did yesterday, in order. | сначала; потом; после этого; вечером; был
+T A1 | At the café | You are at a café. Greet the waiter, order food and a drink, ask for the bill. | можно; пожалуйста; я буду; без; счёт
+T A1 | My fridge | Say what you have at home to eat and what you don’t have. | у меня есть; у меня нет; много; мало; надо купить
+T A1 | Weather report | Describe today’s weather and tomorrow’s. | сегодня; завтра; холодно; тепло; идёт дождь
+T A1 | A person I like | Describe a friend: looks, character, what they do. | высокий; весёлый; у него; работает; любит
+T A1 | Numbers day | Say today’s date, the time, your age, your phone number and the price of your coffee. | сегодня; сейчас; мне; лет; сто́ит
+T A2 | How do I get there? | Explain how to get from your home to your university. | идите; прямо; потом; до; пересадка
+T A2 | Losing something | Tell how you once lost something and what happened. | потерял; искал; нигде; наконец; нашёл
+T A2 | At the doctor’s | Explain what hurts, since when, and ask for advice. | у меня болит; уже три дня; температура; мне можно
+T A2 | An invitation | Invite a friend to the cinema. Agree on day, time and place. | давай; в субботу; в семь; встретимся; договорились
+T A2 | Two cities | Compare two cities you know. | больше; чем; дешевле; самый; зато
+T A2 | A gift | Say what you gave someone, why, and how they reacted. | подарил; день рождения; ему понравилось; потому что
+T A2 | Being a guest | You arrive at a Russian family’s home. Greet them, give a gift, praise the food, make a toast. | очень приятно; это вам; вкусно; за вашу семью; спасибо за
+T A2 | My week | Say what you do on each day of the week. | по понедельникам; в среду; обычно; каждый; иногда
+T B1 | If I had a year free | Say what you would do with a free year. | если бы; я бы; поехал; научился; каждый день
+T B1 | A film to recommend | Tell the plot of a film without the ending and say who would like it. | главный герой; который; сначала; оказывается; советую
+T B1 | A recipe | Explain how to cook something from your country. | нарежьте; добавьте; варите; минут; готово
+T B1 | An argument | You bought a phone and it doesn’t work. Ask for your money back. | к сожалению; не работает; я хотел бы; вернуть; чек
+T B1 | How it works | Explain something from your studies to a ten-year-old. | это значит; например; поэтому; похож на; если
+T B2 | Both sides | Should universities ban phones in class? Give both sides, then your view. | с одной стороны; с другой стороны; кроме того; однако; таким образом
+T B2 | A mistake that taught me something | Tell the story and what you would do now. | если бы; оказалось; пришлось; с тех пор; благодаря
+T B2 | Summarise the news | Read one article and say in one minute what happened and why it matters. | речь идёт о; по словам; в результате; несмотря на; важно, что
+# writing tasks: level | title | task | minimum words
+W A1 | A message to the teacher | You can’t come to class on Wednesday. Say why and ask what the homework is. | 25
+W A1 | My room | Describe your room in five sentences. | 30
+W A1 | A postcard | Write a postcard from Madrid: weather, food, what you did. | 35
+W A1 | Shopping list with reasons | Write what you need to buy and what for. | 30
+W A2 | A diary page | Write what you did today and what you will do tomorrow. | 50
+W A2 | Thank-you letter | Thank a family that invited you to dinner. | 60
+W A2 | Asking for information | Write to a hotel: dates, price, breakfast, how to get there. | 60
+W A2 | My best friend | Describe a friend and how you met. | 70
+W B1 | A complaint | Your train was three hours late. Write to the company. | 90
+W B1 | Before and now | How has your life changed in the last three years? | 100
+W B1 | A story with an ending | Begin with: Однажды ночью кто-то постучал в дверь… | 120
+W B1 | Smell and memory | Describe a smell and the place it takes you back to. | 90
+W B2 | An opinion piece | Is it better to live in a big city or a small town? | 150
+W B2 | A summary | Summarise an article from Элементы in your own words. | 150

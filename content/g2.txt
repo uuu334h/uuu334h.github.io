@@ -1,0 +1,864 @@
+## casemap | A1 | Cases | What the six cases are for | Шесть падежей
+R Nominative кто? что? · genitive кого? чего? (of, none) · dative кому? (to) · accusative кого? что? (the object) · instrumental кем? чем? (with, by) · prepositional где? о чём? (in, about)
+S Spanish shows who does what with word order and small words: a, de, con, en. Russian shows it with the end of the noun. Each set of endings is called a case.
+x Анна видит брата. Брата видит Анна. | Anna ve a su hermano. (Las dos frases dicen lo mismo.)
+q Анна видит брата. Брата: {=кого?|кому?|о ком?} | Anna ve a su hermano.
+S Nominative is the dictionary form: who or what the sentence is about. Accusative is what the action lands on. Genitive is “de”. Dative is “a alguien”.
+x Это книга брата. Я дал книгу брату. | Es el libro de mi hermano. Le di el libro a mi hermano.
+q Я пишу сестре. Сестре: {=кому?|кого?|с кем?} | Le escribo a mi hermana.
+S Instrumental is “con”. Prepositional only appears after little words such as в (en), на (en, sobre) and о (sobre, de).
+x Я говорю с братом о работе. | Hablo con mi hermano del trabajo.
+q Мы говорим о работе. О работе: {=о чём?|чем?|чего?} | Hablamos del trabajo.
+-* У меня нет брата. Брата: {=кого?|кому?|кем?} | No tengo hermanos.
+-* Я звоню другу. Другу: {=кому?|кого?|о ком?} | Llamo a un amigo.
+-* Она работает врачом. Врачом: {=кем?|кого?|кому?} | Trabaja de médica.
+- Он живёт в Москве. В Москве: {=где?|куда?|откуда?} | Vive en Moscú.
+- Он едет в Москву. В Москву: {=куда?|где?|откуда?} | Va a Moscú.
+- Он из Москвы. Из Москвы: {=откуда?|куда?|где?} | Es de Moscú.
+- Я пишу ручкой. Ручкой: {=чем?|чего?|о чём?} | Escribo con boli.
+- Мы говорим о фильме. О фильме: {=о чём?|чем?|чего?} | Hablamos de la película.
+- Я жду сестру. Сестру: {=кого?|кому?|кем?} | Espero a mi hermana.
+- Здесь нет воды. Воды: {=чего?|что?|чем?} | Aquí no hay agua.
+- Сестра любит музыку. Сестра: {=кто?|кого?|кому?} | A mi hermana le gusta la música.
+- Он гуляет с собакой. С собакой: {=с кем?|о ком?|кого?} | Pasea con el perro.
+
+## prep1 | A1 | Cases | Where it is: в and на | Предложный падеж
+R After в, на (where) and о (about): -е. She-words in -ь, and all words in -ия, -ие, -ий: -и.
+C prep
+S To say where something is, use в (in) or на (on, at) and end the noun in -е. This is the prepositional case. It never appears without a small word in front.
+x стол → на столе, Москва → в Москве, письмо → в письме | en la mesa, en Moscú, en la carta
+q Мы живём в {Москва>Москве}. | Vivimos en Moscú.
+S Words in -ия, -ие and -ий end in -ии. She-words in -ь end in -и.
+x Россия → в России, здание → в здании, дверь → на двери́ | en Rusia, en el edificio, en la puerta
+q Она живёт в {Испания>Испании}. | Vive en España.
+-* Книга лежит на {стол>столе}. | El libro está en la mesa.
+-* Мы сейчас в {Россия>России}. | Ahora estamos en Rusia.
+-* Вчера мы были в {театр>театре}. | Ayer estuvimos en el teatro.
+- Я учусь в {университет>университете}. | Estudio en la universidad.
+- Мама на {кухня>кухне}. | Mamá está en la cocina.
+- Он работает в {больница>больнице}. | Trabaja en un hospital.
+- Летом мы были на {море>море}. | En verano estuvimos en la playa. | Море already ends in -е, so nothing changes.
+- Дети на {площадь>площади}. | Los niños están en la plaza.
+- Мы встретились на {вокзал>вокзале}. | Nos encontramos en la estación.
+- Мои друзья живут в {Германия>Германии}. | Mis amigos viven en Alemania.
+- Ключи в {сумка>сумке}. | Las llaves están en el bolso.
+- Я люблю гулять в {парк>парке}. | Me gusta pasear por el parque.
+- Об этом писали в {газета>газете}. | Salió en el periódico.
+- Этого сло́ва нет в {словарь>словаре}. | Esta palabra no está en el diccionario.
+
+## prep2 | A1 | Cases | В or на, and the odd -у́ | В лесу́, на рабо́те
+R На: open places, events and some fixed ones (на улице, на уроке, на работе, на вокзале, на почте). В: inside, cities, countries. Stressed -у́: в лесу́, в саду́, на полу́, на мосту́, в шкафу́, в углу́, в аэропорту́, в году́.
+C prep
+S В is inside, на is on a surface. Some places simply go with на. Learn them as one phrase: на работе, на вокзале, на почте, на улице, на заводе, на кухне.
+x Я на работе. Он на вокзале. | Estoy en el trabajo. Él está en la estación.
+q Она {=на|в|о} работе. | Está en el trabajo.
+S Events use на as well: a lesson, a concert, an exam, a birthday.
+x на уроке, на концерте, на экзамене, на дне рождения | en clase, en un concierto, en un examen, en un cumpleaños
+q Мы были {=на|в|о} концерте. | Estuvimos en un concierto.
+S A few short he-words take a stressed -у́ after в and на. The everyday ones are garden, forest, floor, corner, bridge, wardrobe, airport and year.
+x Кошка спит в шкафу́. | El gato duerme en el armario.
+q Мы гуляли в {лес>лесу́}. | Paseamos por el bosque.
+-* Дети играют {=на|в|о} улице. | Los niños juegan en la calle.
+-* Твоя куртка в {шкаф>шкафу́}. | Tu chaqueta está en el armario.
+-* Студенты сейчас {=на|в|о} экзамене. | Los estudiantes están ahora en un examen.
+- Он ждёт меня в {аэропорт>аэропорту́}. | Me espera en el aeropuerto.
+- Бабушка работает в {сад>саду́}. | La abuela está trabajando en el jardín.
+- Мы стоим на {мост>мосту́}. | Estamos en el puente.
+- Что лежит на {пол>полу́}? | ¿Qué hay en el suelo?
+- Мы были в Москве в прошлом {год>году́}. | Estuvimos en Moscú el año pasado.
+- Я купил марки {=на|в|о} почте. | Compré sellos en Correos.
+- Они живут {=в|на|о} Сибири. | Viven en Siberia.
+- Они живут {=на|в|о} севере. | Viven en el norte.
+- Вчера я был {=на|в|о} дне рождения. | Ayer estuve en un cumpleaños.
+- Мы отдыхали {=в|на|о} Италии. | Pasamos las vacaciones en Italia.
+- Магазин на {угол>углу́}. | La tienda está en la esquina.
+- Дом стои́т на {берег>берегу́} мо́ря. | La casa está a la orilla del mar.
+
+## prepadj | A1 | Cases | In the new house | В каком? В какой?
+R He and it: -ом (soft -ем). She: -ой (soft -ей). моём, твоём, нашем, этом · моей, твоей, нашей, этой
+C prep
+S With he-words and it-words the adjective ends in -ом, with she-words in -ой. The noun keeps its -е.
+x в новом доме, в большом городе, в новой квартире | en una casa nueva, en una ciudad grande, en un piso nuevo
+q Мы живём в {большой>большом} городе. | Vivimos en una ciudad grande.
+S After a soft stem, and after ж, ш, ч, щ without stress, write -ем and -ей.
+x в хорошем ресторане, в хорошей школе, в синем море | en un buen restaurante, en un buen colegio, en el mar azul
+q Мы обедали в {хороший>хорошем} ресторане. | Comimos en un buen restaurante.
+S My, your, our, this follow the same idea: в моём доме, в моей комнате, в нашем городе, в этом магазине, в этой книге.
+x В моей комнате два окна́. | En mi habitación hay dos ventanas.
+q В {мой>моей} комнате холодно. | En mi habitación hace frío.
+-* Она работает в {новый>новой} школе. | Trabaja en un colegio nuevo.
+-* Мы познакомились в {этот>этом} кафе. | Nos conocimos en esta cafetería.
+-* Он родился в {маленький>маленьком} городе. | Nació en una ciudad pequeña.
+- Я живу на {второй>втором} этаже. | Vivo en la segunda planta.
+- Кот спит на {мой>моей} кровати. | El gato duerme en mi cama.
+- Мы были на {Красная>Красной} площади. | Estuvimos en la Plaza Roja.
+- В {твой>твоём} тексте мало ошибок. | En tu texto hay pocos errores.
+- Они отдыхали на {Чёрное>Чёрном} море. | Pasaron las vacaciones en el mar Negro.
+- В {наш>нашем} доме нет лифта. | En nuestro edificio no hay ascensor.
+- Я читал об этом в {русский>русской} газете. | Leí sobre esto en un periódico ruso.
+- Она живёт на {соседний>соседней} улице. | Vive en la calle de al lado.
+- О {какой>каком} фильме вы говорите? | ¿De qué película habláis?
+- В {прошлый>прошлом} месяце было холодно. | El mes pasado hizo frío.
+- Он учится в {Московский>Московском} университете. | Estudia en la Universidad de Moscú.
+
+## prepabout | A1 | Cases | About someone, about something | О ком? О чём?
+R обо мне, о тебе, о нём, о ней, о нас, о вас, о них. О becomes об before а, э, и, о, у.
+C prep
+S О means “about” and takes the prepositional: hablar de, pensar en. Before the vowels а, э, и, о, у it becomes об.
+x Мы говорим о погоде. Мы говорим об Анне. | Hablamos del tiempo. Hablamos de Anna.
+q Он рассказывал о {Москва>Москве}. | Contaba cosas de Moscú.
+S The pronouns: обо мне, о тебе, о нём, о ней, о нас, о вас, о них.
+x Ты думаешь обо мне? | ¿Piensas en mí?
+q Я часто думаю о {ты>тебе}. | Pienso mucho en ti.
+S The question is о ком? for people and о чём? for things. Dreaming works this way too: мечтать о, where Spanish says soñar con.
+x Она мечтает о море. | Sueña con el mar.
+q О {что>чём} ты думаешь? | ¿En qué piensas?
+-* Расскажи мне о {он>нём}! | ¡Cuéntame cosas de él!
+-* Мы говорили о {работа>работе}. | Hablamos del trabajo.
+-* Они говорят обо {я>мне}. | Hablan de mí.
+- О {кто>ком} вы говорите? | ¿De quién habláis?
+- Он ничего не знает о {мы>нас}. | No sabe nada de nosotros.
+- Я читаю книгу {=об|о|обо} Испании. | Leo un libro sobre España.
+- Я много слышал о {вы>вас}. | He oído hablar mucho de usted.
+- Это фильм о {любовь>любви}. | Es una película de amor.
+- Что ты знаешь о {она>ней}? | ¿Qué sabes de ella?
+- Она мечтает об {отпуск>отпуске}. | Sueña con las vacaciones.
+- Не думай о {они>них}! | ¡No pienses en ellos!
+- Мы говорим {=об|о|обо} экзамене. | Hablamos del examen.
+
+## accinan | A1 | Cases | What you see, read, buy | Винительный падеж
+R She-words: -а → -у, -я → -ю, -ь stays. Things that are he or it: no change.
+C acc
+S The accusative marks what the action lands on. Only she-words show it: -а becomes -у and -я becomes -ю.
+x книга → Я читаю книгу. песня → Я слушаю песню. | Leo un libro. Escucho una canción.
+q Я люблю {музыка>музыку}. | Me gusta la música.
+S Things that are он or оно stay the same. So do she-words in -ь.
+x Я вижу дом. Я пишу письмо. Закрой дверь! | Veo una casa. Escribo una carta. ¡Cierra la puerta!
+q Я покупаю {хлеб>хлеб}. | Compro pan. | Хлеб is a thing and он, so it stays.
+S You will meet it after любить, видеть, знать, хотеть, искать, ждать, купить, взять. Ask что? and the answer is accusative.
+x Что ты ищешь? — Сумку. | ¿Qué buscas? — El bolso.
+q Она ищет {ручка>ручку}. | Está buscando el boli.
+-* Вчера я купил {машина>машину}. | Ayer compré un coche.
+-* Мама готовит {суп>суп}. | Mamá está preparando sopa.
+-* Мне нужно купить {вода>воду}. | Tengo que comprar agua.
+- Ты знаешь эту {песня>песню}? | ¿Conoces esta canción?
+- Они смотрят {телевизор>телевизор}. | Están viendo la tele.
+- Мы изучаем {история>историю}. | Estudiamos historia.
+- Он читает {газета>газету}. | Está leyendo el periódico.
+- Закрой, пожалуйста, {окно>окно}. | Cierra la ventana, por favor.
+- Я забыл {тетрадь>тетрадь}. | Se me ha olvidado el cuaderno.
+- Бабушка любит {рыба>рыбу}. | A la abuela le gusta el pescado.
+- Дай мне, пожалуйста, {соль>соль}. | Pásame la sal, por favor.
+- Мы хотим купить {квартира>квартиру}. | Queremos comprar un piso.
+- На завтрак я ем {каша>кашу}. | Para desayunar tomo gachas.
+- Она слушает {радио>радио}. | Está escuchando la radio.
+
+## accanim | A1 | Cases | People and animals | Вижу брата
+R He-words that are alive: -а/-я, like the genitive. She-words: -у/-ю as usual. Men in -а/-я (папа, дядя, Ваня) also take -у/-ю.
+C acc
+S Spanish puts “a” before people: veo a mi hermano. Russian changes the ending. He-words that are alive add -а, or -я if they end in -ь or -й.
+x брат → Я вижу брата. учитель → Я жду учителя. | Veo a mi hermano. Espero al profesor.
+q Ты знаешь {Иван>Ивана}? | ¿Conoces a Iván?
+S She-words do the same as always: -у, -ю. Men whose name ends in -а or -я follow them.
+x Я жду сестру и папу. Я знаю Ваню. | Espero a mi hermana y a papá. Conozco a Vania.
+q Я люблю {папа>папу}. | Quiero a papá.
+S Some words drop a vowel when the ending arrives: отец → отца, американец → американца. Мать and дочь stay the same.
+x Он любит отца, мать и дочь. | Quiere a su padre, a su madre y a su hija.
+q Она ждёт {отец>отца}. | Espera a su padre.
+-* Я вижу {студент>студента}. | Veo a un estudiante.
+-* Вы знаете {Маша>Машу}? | ¿Conoce usted a Masha?
+-* Мы ждём {учитель>учителя}. | Esperamos al profesor.
+- Я хорошо знаю {Андрей>Андрея}. | Conozco bien a Andréi.
+- Дети любят {дедушка>дедушку}. | Los niños quieren al abuelo.
+- Ты не видел мою {собака>собаку}? | ¿No has visto a mi perro?
+- Она любит {муж>мужа}. | Quiere a su marido.
+- Я встретил {друг>друга}. | Me encontré con un amigo.
+- Дочь хочет {кот>кота}. | Mi hija quiere un gato.
+- Больной ждёт {врач>врача}. | El enfermo espera al médico.
+- Спроси {мать>мать}. | Pregunta a tu madre.
+- Мы навещаем {бабушка>бабушку} каждую неделю. | Visitamos a la abuela todas las semanas.
+- Я ищу {преподаватель>преподавателя}. | Busco al profesor.
+- Ты знаешь {Дмитрий>Дмитрия}? | ¿Conoces a Dmitri?
+
+## accadj | A1 | Cases | My new car, my old friend | Новую машину, старого друга
+R She: -ую (soft -юю): новую, мою, эту. He, alive: -ого (soft -его): нового, моего, этого. He-things and it-words: dictionary form.
+C acc
+S With she-words the adjective ends in -ую: новую книгу.
+x новая книга → Я читаю новую книгу. | Leo un libro nuevo.
+q Я купил {новый>новую} машину. | He comprado un coche nuevo.
+S With he-words the adjective follows the noun. If it is a thing, nothing changes. If it is alive, -ого, and the г sounds like в.
+x Я вижу старый дом. Я вижу старого друга. | Veo una casa vieja. Veo a un viejo amigo.
+q Ты знаешь {этот>этого} студента? | ¿Conoces a este estudiante?
+S My, your, our, this: мою, твою, нашу, эту for she-words; моего, твоего, нашего, этого for a living he.
+x Ты видел мою сестру и моего брата? | ¿Has visto a mi hermana y a mi hermano?
+q Вы знаете {мой>моего} брата? | ¿Conoce usted a mi hermano?
+-* Она надела {красный>красную} юбку. | Se puso la falda roja.
+-* Я встретил {старый>старого} друга. | Me encontré con un viejo amigo.
+-* Мы смотрим {интересный>интересный} фильм. | Estamos viendo una película interesante.
+- Я люблю {русский>русскую} музыку. | Me gusta la música rusa.
+- Он потерял {мой>мою} ручку. | Ha perdido mi boli.
+- Вы знаете {наш>нашего} преподавателя? | ¿Conoce usted a nuestro profesor?
+- Я ищу {твой>твою} тетрадь. | Busco tu cuaderno.
+- Мы купили {большой>большое} зеркало. | Hemos comprado un espejo grande.
+- Она любит {этот>этого} человека. | Quiere a este hombre.
+- Я помню нашу {первый>первую} встречу. | Recuerdo nuestro primer encuentro.
+- Откройте {последний>последнюю} страницу. | Abran la última página.
+- Он ждёт {младший>младшего} брата. | Espera a su hermano pequeño.
+- {Какой>Какую} книгу ты читаешь? | ¿Qué libro estás leyendo?
+- {Какой>Какого} актёра ты любишь? | ¿Qué actor te gusta?
+
+## accpron | A1 | Cases | Me, you, him | Меня, тебя, его
+R меня, тебя, его, её, нас, вас, их. After a preposition add н: на него, на неё, на них.
+C acc
+S One set of words covers me, te, lo, la, nos, os, los. The genitive uses the same set.
+t я → меня | ты → тебя | он → его | она → её | мы → нас | вы → вас | они → их
+q Я {ты>тебя} люблю. | Te quiero.
+S They like to stand before the verb, as in Spanish: te oigo, lo conozco.
+x Я его знаю. Ты меня слышишь? | Lo conozco. ¿Me oyes?
+q Ты {я>меня} слышишь? | ¿Me oyes?
+S After a small word such as на or за, его, её and их get an н.
+x Посмотри на неё! | ¡Mírala!
+q Посмотри на {он>него}! | ¡Míralo!
+S “Me llamo” is literally “they call me”.
+x Как вас зовут? — Меня зовут Анна. | ¿Cómo se llama? — Me llamo Anna.
+q Как {она>её} зовут? | ¿Cómo se llama ella?
+-* {Я>Меня} зовут Пабло. | Me llamo Pablo.
+-* Я не понимаю {вы>вас}. | No le entiendo.
+-* Мы ждём {они>их}. | Los estamos esperando.
+- Я давно {он>его} не видел. | Hace mucho que no lo veo.
+- Бабушка {мы>нас} любит. | La abuela nos quiere.
+- Извините, я {вы>вас} не слышу. | Perdone, no le oigo.
+- Я {она>её} не знаю. | No la conozco.
+- Где ключи? Я {они>их} не вижу. | ¿Dónde están las llaves? No las veo.
+- Кто {ты>тебя} спрашивал? | ¿Quién te preguntó?
+- Я смотрю на {она>неё}. | La miro.
+- Мы ждали {ты>тебя} два часа. | Te estuvimos esperando dos horas.
+- Он {я>меня} не понимает. | No me entiende.
+- Я очень рад за {они>них}. | Me alegro mucho por ellos.
+
+## gdekuda | A1 | Cases | In Moscow, to Moscow, from Moscow | Где? Куда? Откуда?
+R Где: в/на + prepositional. Куда: в/на + accusative. Откуда: из (if you were в) or с (if you were на) + genitive.
+S В and на take two cases. Being somewhere is prepositional. Going somewhere is accusative.
+x Я в Москве. Я еду в Москву. | Estoy en Moscú. Voy a Moscú.
+q Завтра мы едем в {Москва>Москву}. | Mañana vamos a Moscú.
+S Coming back: if you were в, use из. If you were на, use с. Both take the genitive.
+x Я из Москвы. Я иду с работы. | Soy de Moscú. Vengo del trabajo.
+q Он вернулся {=с|из|от} работы. | Ha vuelto del trabajo.
+S Home, here and there have their own words. Being: до́ма, здесь, там. Going: домой, сюда, туда. Coming from: из дома, отсюда, оттуда.
+x Я до́ма. Я иду домой. | Estoy en casa. Voy a casa.
+q Пора идти {=домой|до́ма|дом}! | ¡Es hora de ir a casa!
+-* Утром я хожу в {школа>школу}. | Por la mañana voy al colegio.
+-* Дети сейчас в {школа>школе}. | Los niños están ahora en el colegio.
+-* Иди {=сюда|здесь|тут}! | ¡Ven aquí!
+- Вчера мы ходили в {театр>театр}. | Ayer fuimos al teatro.
+- Вчера мы были в {театр>театре}. | Ayer estuvimos en el teatro.
+- Она поехала в {Испания>Испанию}. | Se ha ido a España.
+- Она живёт в {Испания>Испании}. | Vive en España.
+- Я иду на {работа>работу}. | Voy al trabajo.
+- Я уже на {работа>работе}. | Ya estoy en el trabajo.
+- Положи книгу на {стол>стол}. | Pon el libro en la mesa.
+- Он приехал {=из|с|от} Петербурга. | Ha venido de San Petersburgo.
+- Я был там вчера. Ты тоже идёшь {=туда|там|здесь}? | Estuve allí ayer. ¿Tú también vas allí?
+- Сегодня вечером я {=до́ма|домой|дом}. | Esta noche estoy en casa.
+- Мы идём {=с|из|от} концерта. | Venimos del concierto.
+
+## acctime | A1 | Numbers and time | On Friday, every day, for a week | Когда? Как долго?
+R Day of the week: в + accusative (в среду). How long, how often: accusative alone (всю неделю, каждый день). Month and year: в + prepositional (в мае, в этом году́).
+S “On” a day is в plus the accusative: в понедельник, во вторник, в среду, в четверг, в пятницу, в субботу, в воскресенье.
+x В среду у меня урок. | El miércoles tengo clase.
+q Увидимся в {пятница>пятницу}! | ¡Nos vemos el viernes!
+S How long and how often need no small word, as in Spanish: una semana, cada día.
+x Я ждал час. Каждую субботу я отдыхаю. | Esperé una hora. Todos los sábados descanso.
+q Он болел всю {неделя>неделю}. | Estuvo enfermo toda la semana.
+S Months and years go in the prepositional: в январе, в этом году́. A week uses на: на этой неделе.
+x В январе у меня экзамены. | En enero tengo exámenes.
+q Он приедет в {май>мае}. | Vendrá en mayo.
+-* В {среда>среду} я иду на урок. | El miércoles voy a clase.
+-* Я жил там {=неделю|в неделю|на неделе}. | Viví allí una semana.
+-* Мой день рождения в {июль>июле}. | Mi cumpleaños es en julio.
+- Мы ходим в бассейн {каждый>каждую} субботу. | Vamos a la piscina todos los sábados.
+- В {воскресенье>воскресенье} музей закрыт. | El domingo el museo está cerrado.
+- Экзамены начинаются в {январь>январе}. | Los exámenes empiezan en enero.
+- Я занимаюсь русским {каждый>каждый} день. | Estudio ruso todos los días.
+- Мы познакомились в прошлом {год>году́}. | Nos conocimos el año pasado.
+- {=На|В|Во} этой неделе у меня три экзамена. | Esta semana tengo tres exámenes.
+- Позвони мне через {минута>минуту}. | Llámame dentro de un minuto.
+- Она уехала неделю {=назад|через|потом}. | Se fue hace una semana.
+- В {суббота>субботу} мы едем на дачу. | El sábado vamos a la casa de campo.
+
+## gensg | A1 | Cases | Of, whose | Родительный падеж
+R He and it: -а/-я. She: -ы, or -и after к г х ж ш ч щ and in soft words.
+C gen
+S The genitive is “de” without any de. The owner comes second and changes its ending: дом брата.
+x брат → дом брата, мама → сумка мамы | la casa de mi hermano, el bolso de mamá
+q Это машина {Иван>Ивана}. | Es el coche de Iván.
+S Он and оно take -а or -я. Она takes -ы, or -и after к, г, х, ж, ш, ч, щ and in soft words.
+x центр города, окно кухни, книга Ольги | el centro de la ciudad, la ventana de la cocina, el libro de Olga
+q Вот фотография {сестра>сестры́}. | Aquí está la foto de mi hermana.
+S It also makes everyday pairs: стакан воды́, чашка чая, день рождения.
+x Дайте, пожалуйста, стакан воды́. | Deme un vaso de agua, por favor.
+q Можно чашку {чай>чая}? | ¿Me pone una taza de té?
+-* Мы живём в центре {город>города}. | Vivimos en el centro de la ciudad.
+-* Это кошка {бабушка>бабушки}. | Es la gata de la abuela.
+-* Как зовут мужа {Анна>Анны}? | ¿Cómo se llama el marido de Anna?
+- Это тетрадь {студент>студента}. | Es el cuaderno de un estudiante.
+- Где ключ от {машина>машины}? | ¿Dónde está la llave del coche?
+- Я не помню название {улица>улицы}. | No recuerdo el nombre de la calle.
+- Дайте, пожалуйста, бутылку {вода>воды́}. | Una botella de agua, por favor.
+- Он брат {Мария>Марии}. | Es el hermano de María.
+- Мне нравится голос {Наташа>Наташи}. | Me gusta la voz de Natasha.
+- Это книга {учитель>учителя}. | Es el libro del profesor.
+- Завтра день рождения {мама>мамы}. | Mañana es el cumpleaños de mamá.
+- Москва — столица {Россия>России}. | Moscú es la capital de Rusia.
+- Вот фото {отец>отца}. | Aquí está la foto de mi padre.
+- Конец {фильм>фильма} мне не понравился. | El final de la película no me gustó.
+
+## genno | A1 | Cases | There isn’t any | Нет + родительный
+R нет, не было, не будет + genitive. Pronouns: меня, тебя, его, её, нас, вас, их.
+C gen
+S Нет means “no” and also “there isn’t”. After it, the missing thing goes into the genitive.
+x У меня есть брат. У меня нет брата. | Tengo un hermano. No tengo hermanos.
+q У меня нет {машина>машины}. | No tengo coche.
+S In the past it is always не́ было, in the future always не будет, whatever is missing.
+x Вчера не́ было урока. Завтра не будет дождя. | Ayer no hubo clase. Mañana no lloverá.
+q Вчера {=не́ было|не́ был|не была́} урока. | Ayer no hubo clase.
+S Someone who isn’t there also goes into the genitive.
+x Ивана нет до́ма. Её сегодня нет. | Iván no está en casa. Hoy ella no está.
+q {Он>Его} нет до́ма. | Él no está en casa.
+-* У неё нет {брат>брата}. | No tiene hermanos.
+-* Сегодня нет {урок>урока}. | Hoy no hay clase.
+-* У меня нет {время>времени}. | No tengo tiempo.
+- Здесь нет {сахар>сахара}. | Aquí no hay azúcar.
+- В доме нет {вода>воды́}. | En la casa no hay agua.
+- {Мама>Мамы} нет до́ма. | Mamá no está en casa.
+- Завтра {=не будет|не будут|не есть} дождя. | Mañana no lloverá.
+- Вчера в магазине не́ было {хлеб>хлеба}. | Ayer no había pan en la tienda.
+- {Она>Её} нет на работе. | No está en el trabajo.
+- У него нет {работа>работы}. | No tiene trabajo.
+- Извините, у нас нет {меню>меню} на испанском. | Perdone, no tenemos carta en español. | Меню never changes.
+- У меня нет {словарь>словаря}. | No tengo diccionario.
+- Там {=не́ было|не́ был|не́ были} света. | Allí no había luz.
+- {Вы>Вас} не́ было на уроке. | Usted no estuvo en clase.
+
+## genprep | A1 | Cases | From, without, for, until | Из, от, без, для, до, после
+R Genitive after из, с (from), от, до, у, без, для, после, около, кроме, вместо, напротив.
+C gen
+S One group of small words always takes the genitive: без (sin), для (para), до (hasta, antes de), после (después de), около (cerca de), кроме (excepto).
+x кофе без сахара, подарок для мамы, после урока | café sin azúcar, un regalo para mamá, después de clase
+q Я пью кофе без {молоко>молока}. | Tomo el café sin leche.
+S Three words for “from”: из out of a place, с from a surface, an event or a на-place, от from a person.
+x письмо из России, письмо от брата | una carta de Rusia, una carta de mi hermano
+q Это письмо {=от|из|с} Анны. | Esta carta es de Anna.
+S У plus a person means at their place, or in their surgery or office.
+x Вчера мы были у Ивана. | Ayer estuvimos en casa de Iván.
+q Сейчас я у {врач>врача}. | Ahora estoy en el médico.
+-* Это подарок для {сестра>сестры́}. | Es un regalo para mi hermana.
+-* После {работа>работы} мы идём в кино. | Después del trabajo vamos al cine.
+-* Она приехала {=из|от|с} Испании. | Ha venido de España.
+- Я работаю с утра до {вечер>вечера}. | Trabajo de la mañana a la noche.
+- Он пришёл без {зонт>зонта}. | Ha venido sin paraguas.
+- До {экзамен>экзамена} осталась неделя. | Queda una semana para el examen.
+- Мы встретимся у {метро>метро}. | Nos vemos junto al metro.
+- Вчера я получил письмо {=от|из|с} друга. | Ayer recibí una carta de un amigo.
+- Все пришли, кроме {Маша>Маши}. | Vinieron todos menos Masha.
+- Банк напротив {школа>школы}. | El banco está enfrente del colegio.
+- Летом мы жили у {бабушка>бабушки}. | En verano vivimos en casa de la abuela.
+- Я купил цветы для {мама>мамы}. | He comprado flores para mamá.
+- Вместо {мясо>мяса} я возьму рыбу. | En vez de carne tomaré pescado.
+- Остановка около {банк>банка}. | La parada está cerca del banco.
+
+## gennum | A1 | Numbers and time | Two books, five books | Два, пять, много
+R 1: nominative. 2, 3, 4: genitive singular. 5 to 20, много, мало, сколько: genitive plural. The last word of the number decides, but 11 to 14 always take the plural.
+S After два, три, четыре the noun is genitive singular. From пять on it is genitive plural.
+x один год, два года, пять лет | un año, dos años, cinco años
+q У неё два {брат>брата}. | Tiene dos hermanos.
+S Look at the last word of the number: двадцать один год, двадцать два года, двадцать пять лет. Only 11 to 14 break this and take the plural.
+x Мне девятнадцать лет. Ему двадцать один год. | Tengo diecinueve años. Él tiene veintiuno.
+q Ей двадцать три {=года|лет|год}. | Ella tiene veintitrés años.
+S Две is for she-words, два for the rest.
+x две сестры́, два окна́ | dos hermanas, dos ventanas
+q У меня {=две|два|двое} сестры́. | Tengo dos hermanas.
+S Много, мало, сколько and несколько take the genitive too. Singular for what you can’t count, plural for what you can.
+x много воды́, много студентов | mucha agua, muchos estudiantes
+q Сколько вам {=лет|года|год}? | ¿Cuántos años tiene usted?
+-* Сейчас три {=часа́|часов|час}. | Son las tres.
+-* Это сто́ит сто {=рублей|рубля|рубль}. | Cuesta cien rublos.
+-* У меня мало {время>времени}. | Tengo poco tiempo.
+- В комнате два {окно>окна́}. | En la habitación hay dos ventanas.
+- Я купил четыре {=яблока|яблок|яблоки}. | He comprado cuatro manzanas.
+- Сейчас восемь {=часов|часа́|час}. | Son las ocho.
+- Ему сорок один {=год|года|лет}. | Tiene cuarenta y un años.
+- Мы ждали пять {=минут|минуты|минута}. | Esperamos cinco minutos.
+- В группе двенадцать {=студентов|студента|студенты}. | En el grupo hay doce estudiantes.
+- У нас {=две|два|двое} машины. | Tenemos dos coches.
+- Билет сто́ит двести два {=рубля|рублей|рубль}. | La entrada cuesta doscientos dos rublos.
+- Мы живём здесь уже десять {=лет|года|год}. | Llevamos ya diez años viviendo aquí.
+- Сколько {=человек|люди|человека} в группе? | ¿Cuántas personas hay en el grupo?
+- Он выпил две {чашка>чашки} кофе. | Se tomó dos tazas de café.
+- У меня много {работа>работы}. | Tengo mucho trabajo.
+
+## genpl1 | A2 | Cases | Many: -ов and -ей | Много студентов, много ключей
+R He: consonant → -ов, -й → -ев, ж ш ч щ and -ь → -ей. She in -ь and it in -е → -ей.
+C gen
+S He-words ending in a consonant add -ов: студентов, часов, городов. Those in -й change it for -ев: музеев.
+x много студентов, пять музеев | muchos estudiantes, cinco museos
+q В центре много {магазин>магазинов}. | En el centro hay muchas tiendas.
+S After ж, ш, ч, щ and -ь the ending is -ей. She-words in -ь, море and поле join in.
+x ключ → ключей, рубль → рублей, ночь → ночей | llaves, rublos, noches
+q Билет сто́ит двести {рубль>рублей}. | La entrada cuesta doscientos rublos.
+S The irregular plurals have their own forms. You will say these every day.
+x друзья → друзей, братья → братьев, люди → людей, дети → детей | amigos, hermanos, gente, niños
+q У неё много {друг>друзей}. | Tiene muchos amigos.
+-* В этом городе десять {музей>музеев}. | En esta ciudad hay diez museos.
+-* У меня нет {ключ>ключей}. | No tengo las llaves.
+-* В группе пятнадцать {студент>студентов}. | En el grupo hay quince estudiantes.
+- Здесь очень много {люди>людей}. | Aquí hay muchísima gente.
+- У них пять {дети>детей}. | Tienen cinco hijos.
+- Прошло семь {месяц>месяцев}. | Han pasado siete meses.
+- Мы прожили там шесть {день>дней}. | Pasamos allí seis días.
+- Сколько {язык>языков} ты знаешь? | ¿Cuántos idiomas sabes?
+- В нашем доме пять {этаж>этажей}. | Nuestro edificio tiene cinco plantas.
+- В библиотеке много {словарь>словарей}. | En la biblioteca hay muchos diccionarios.
+- У меня нет {брат>братьев}. | No tengo hermanos.
+- Она работает восемь {час>часов} в день. | Trabaja ocho horas al día.
+- На столе шесть {нож>ножей}. | En la mesa hay seis cuchillos.
+- Здесь работает двадцать {врач>врачей}. | Aquí trabajan veinte médicos.
+
+## genpl2 | A2 | Cases | Many: no ending at all | Много книг, много слов
+R She in -а and it in -о: drop the vowel. If two consonants are left, slip in о or е. -ия, -ие → -ий. -я → -ь.
+C gen
+S She-words in -а and it-words in -о lose their last letter. What is left is the genitive plural.
+x книга → много книг, машина → много машин, слово → много слов | muchos libros, muchos coches, muchas palabras
+q Я знаю пятьсот {слово>слов}. | Sé quinientas palabras.
+S If that leaves two consonants at the end, an о or е slips in between them.
+x девушка → девушек, окно → окон, студентка → студенток | chicas, ventanas, estudiantes
+q На столе пять {тарелка>тарелок}. | En la mesa hay cinco platos.
+S Words in -ия and -ие end in -ий. Words in -я usually end in -ь.
+x станция → станций, здание → зданий, неделя → недель | estaciones, edificios, semanas
+q Осталось шесть {неделя>недель}. | Quedan seis semanas.
+-* В этой комнате нет {окно>окон}. | En esta habitación no hay ventanas.
+-* У неё много {подруга>подруг}. | Tiene muchas amigas.
+-* Мы ждали десять {минута>минут}. | Esperamos diez minutos.
+- У него нет {деньги>денег}. | No tiene dinero.
+- В городе много красивых {улица>улиц}. | En la ciudad hay muchas calles bonitas.
+- Сколько {девушка>девушек} в группе? | ¿Cuántas chicas hay en el grupo?
+- В тексте много {ошибка>ошибок}. | En el texto hay muchos errores.
+- У неё пять {сестра>сестёр}. | Tiene cinco hermanas.
+- Мы купили десять {яйцо>яиц}. | Hemos comprado diez huevos.
+- Там нет свободных {место>мест}. | Allí no hay sitios libres.
+- Я написал семь {письмо>писем}. | He escrito siete cartas.
+- В Москве много {станция>станций} метро. | En Moscú hay muchas estaciones de metro.
+- У меня дома много {книга>книг}. | En casa tengo muchos libros.
+- Она прочитала сто {страница>страниц}. | Ha leído cien páginas.
+
+## genadj | A2 | Cases | Of the new, of the old | Нового, новой
+R He and it: -ого (soft -его): нового, моего, этого. She: -ой (soft -ей): новой, моей, этой.
+C gen
+S For он and оно the adjective ends in -ого or -его. You write г and say v.
+x дом моего старого друга | la casa de mi viejo amigo
+q Это машина {мой>моего} брата. | Es el coche de mi hermano.
+S For она the ending is -ой or -ей, the one you know from the prepositional.
+x недалеко от новой школы, у моей сестры́ | cerca del colegio nuevo, en casa de mi hermana
+q У {мой>моей} сестры́ есть собака. | Mi hermana tiene un perro.
+S Dates live on this ending. Today is the first: первое января. On the first: первого января.
+x Сегодня первое января. Я родился первого января. | Hoy es uno de enero. Nací el uno de enero.
+q Экзамен будет {восьмой>восьмого} января. | El examen será el ocho de enero.
+-* У меня нет {красный>красной} ручки. | No tengo boli rojo.
+-* Мы живём недалеко от {Красная>Красной} площади. | Vivimos cerca de la Plaza Roja.
+-* Это дом {наш>нашего} учителя. | Es la casa de nuestro profesor.
+- Около {этот>этого} дома есть парк. | Cerca de esta casa hay un parque.
+- Он приехал из {маленький>маленького} города. | Ha venido de una ciudad pequeña.
+- Я живу здесь с {прошлый>прошлого} года. | Vivo aquí desde el año pasado.
+- Без {твой>твоей} помощи я не смогу. | Sin tu ayuda no podré.
+- После {трудный>трудного} дня я хочу спать. | Después de un día difícil quiero dormir.
+- У {мой>моего} отца болит спина. | A mi padre le duele la espalda.
+- Она из {хороший>хорошей} семьи. | Es de buena familia.
+- Мой день рождения {пятый>пятого} мая. | Mi cumpleaños es el cinco de mayo.
+- Он работал до {последний>последнего} дня. | Trabajó hasta el último día.
+- Я не знаю {этот>этого} сло́ва. | No conozco esta palabra.
+- Мы ждали тебя около {новый>новой} гостиницы. | Te esperamos cerca del hotel nuevo.
+
+## accpl | A2 | Cases | Seeing friends, seeing houses | Вижу друзей, вижу дома́
+R Things: same as the plural. People and animals: same as the genitive plural.
+C acc
+S In the plural, things don’t change in the accusative, whatever their gender.
+x Я читаю книги. Я вижу дома́. | Leo libros. Veo casas.
+q Я покупаю {газета>газеты}. | Compro periódicos.
+S Living beings take the genitive plural, and here the she-words do it too.
+x Я вижу студентов. Я знаю этих девушек. | Veo a los estudiantes. Conozco a estas chicas.
+q Я жду {друг>друзей}. | Espero a mis amigos.
+S Adjectives follow: новые for things, новых for the living.
+x Я люблю старые фильмы. Я люблю старых друзей. | Me gustan las películas antiguas. Quiero a mis viejos amigos.
+q Она пригласила {новый>новых} друзей. | Ha invitado a nuevos amigos.
+-* Мы пригласили {студент>студентов}. | Hemos invitado a los estudiantes.
+-* Мама купила {яблоко>яблоки}. | Mamá ha comprado manzanas.
+-* Он любит {собака>собак}. | Le gustan los perros.
+- Я давно не видел {родитель>родителей}. | Hace mucho que no veo a mis padres.
+- Ты знаешь {этот>этих} людей? | ¿Conoces a esta gente?
+- Она любит {русский>русские} песни. | Le gustan las canciones rusas.
+- Мы ждём {гость>гостей}. | Esperamos invitados.
+- Я опять забыл {ключ>ключи}. | He vuelto a olvidar las llaves.
+- Он фотографирует {дети>детей}. | Hace fotos a los niños.
+- Я хочу купить {этот>эти} туфли. | Quiero comprar estos zapatos.
+- Вы помните {мой>моих} братьев? | ¿Se acuerda usted de mis hermanos?
+- Бабушка кормит {кошка>кошек}. | La abuela da de comer a los gatos.
+- Я знаю всех {врач>врачей} в этой больнице. | Conozco a todos los médicos de este hospital.
+
+## datsg | A2 | Cases | To someone | Дательный падеж
+R He and it: -у/-ю. She: -е, but -и for words in -ь and -ия.
+C dat
+S The dative is “a alguien”, the le of “le doy”. Он and оно take -у or -ю, она takes -е.
+x брат → Я звоню брату. сестра → Я звоню сестре. | Llamo a mi hermano. Llamo a mi hermana.
+q Я пишу {друг>другу}. | Escribo a un amigo.
+S She-words in -ь take -и. Мать and дочь grow longer: матери, дочери. Words in -ия end in -ии: Марии.
+x Он купил дочери книгу. | Le compró un libro a su hija.
+q Она помогает {мать>матери}. | Ayuda a su madre.
+S These verbs always take it: помогать (ayudar), звонить (llamar por teléfono), отвечать (contestar), советовать (aconsejar), мешать (molestar), верить (creer).
+x Помоги брату! | ¡Ayuda a tu hermano!
+q Я не верю {Иван>Ивану}. | No creo a Iván.
+-* Я подарил цветы {мама>маме}. | Le regalé flores a mamá.
+-* Вы позвонили {врач>врачу}? | ¿Ha llamado usted al médico?
+-* Я часто помогаю {сестра>сестре}. | Ayudo a menudo a mi hermana.
+- Он написал письмо {учитель>учителю}. | Escribió una carta al profesor.
+- Дай {собака>собаке} воды́. | Dale agua al perro.
+- Что подарить {отец>отцу}? | ¿Qué le regalo a mi padre?
+- Она всё рассказала {Мария>Марии}. | Se lo contó todo a María.
+- Мы купили {бабушка>бабушке} телефон. | Le compramos un teléfono a la abuela.
+- Студент отвечает {преподаватель>преподавателю}. | El estudiante contesta al profesor.
+- Не мешай {брат>брату}! | ¡No molestes a tu hermano!
+- Покажи {Андрей>Андрею} фотографии. | Enséñale las fotos a Andréi.
+- Я часто звоню {дочь>дочери}. | Llamo mucho a mi hija.
+- Скажи {папа>папе}, что я до́ма. | Dile a papá que estoy en casa.
+
+## datpron | A2 | Cases | I like it, I need it | Мне нравится, мне нужно
+R мне, тебе, ему, ей, нам, вам, им. Нравится for one, нравятся for several. Нужен, нужна, нужно, нужны agree with the thing.
+C dat
+S These are me, te, le, nos, os, les.
+t я → мне | ты → тебе | он → ему | она → ей | мы → нам | вы → вам | они → им
+q Я {ты>тебе} позвоню. | Te llamaré.
+S Нравиться works exactly like gustar. The thing is the subject and you are in the dative.
+x Мне нравится этот город. Мне нравятся эти песни. | Me gusta esta ciudad. Me gustan estas canciones.
+q Мне {=нравятся|нравится|нравлюсь} русские фильмы. | Me gustan las películas rusas.
+S “I need” is мне нужен. Нужен agrees with the thing you need.
+x Мне нужен словарь. Мне нужна помощь. Мне нужны деньги. | Necesito un diccionario. Necesito ayuda. Necesito dinero.
+q Мне {=нужна|нужен|нужны} твоя помощь. | Necesito tu ayuda.
+S Age uses it too: мне девятнадцать лет.
+x Сколько вам лет? | ¿Cuántos años tiene usted?
+q Сколько {она>ей} лет? | ¿Cuántos años tiene ella?
+-* {Я>Мне} двадцать лет. | Tengo veinte años.
+-* Ей очень {=нравится|нравятся|нравлюсь} Москва. | Le gusta mucho Moscú.
+-* Ему {=нужны|нужен|нужна} деньги. | Necesita dinero.
+- Что {вы>вам} нравится? | ¿Qué le gusta?
+- Скажите {мы>нам}, пожалуйста, где метро. | Díganos, por favor, dónde está el metro.
+- Я объясню {они>им} правило. | Les explicaré la regla.
+- Мне не {=понравился|понравилась|понравилось} этот фильм. | No me gustó esta película.
+- {Он>Ему} нужен новый телефон. | Necesita un teléfono nuevo.
+- Вам {=понравилась|понравился|понравились} экскурсия? | ¿Le ha gustado la excursión?
+- Помоги {я>мне}, пожалуйста! | ¡Ayúdame, por favor!
+- Нам {=нужен|нужна|нужно} большой стол. | Necesitamos una mesa grande.
+- Сколько {ты>тебе} лет? | ¿Cuántos años tienes?
+- Дать {ты>тебе} воды́? | ¿Te doy agua?
+
+## datimp | A2 | Cases | I’m cold, you may, you mustn’t | Мне холодно, можно, нельзя
+R Person in the dative + холодно, жарко, скучно, трудно, можно, нельзя, надо, пора. Past: было. Future: будет.
+C dat
+S For feelings the person goes into the dative and a word in -о does the rest.
+x Мне холодно. Ей скучно. Детям весело. | Tengo frío. Ella se aburre. Los niños se lo pasan bien.
+q {Я>Мне} жарко. | Tengo calor.
+S Можно (se puede), нельзя (no se puede), надо or нужно (hay que), пора (es hora de) are followed by an infinitive.
+x Нам пора идти. | Es hora de que nos vayamos.
+q Это больница. Здесь {=нельзя|можно|надо} курить. | Es un hospital. Aquí no se puede fumar.
+S Add было for the past and будет for the future.
+x Мне было скучно. Завтра будет холодно. | Me aburrí. Mañana hará frío.
+q Вчера мне {=было|был|была́} плохо. | Ayer me encontraba mal.
+-* {Она>Ей} скучно на уроке. | Se aburre en clase.
+-* Извините, {=можно|надо|нельзя} войти? | Perdone, ¿se puede entrar?
+-* {Ты>Тебе} не холодно? | ¿No tienes frío?
+- Мне надо {=идти|иду|идёт}. | Tengo que irme.
+- {Мы>Нам} было очень весело. | Nos lo pasamos muy bien.
+- {Вы>Вам} помочь? | ¿Le ayudo?
+- {Он>Ему} трудно говорить по-русски. | Le cuesta hablar ruso.
+- Завтра {=будет|будут|был} жарко. | Mañana hará calor.
+- {Дети>Детям} интересно. | A los niños les interesa.
+- Ты устал. Тебе {=надо|можно|нельзя} больше спать. | Estás cansado. Tienes que dormir más.
+- {Брат>Брату} плохо. Позвони врачу! | Mi hermano se encuentra mal. ¡Llama al médico!
+- Вчера {=было|была́|был} холодно. | Ayer hizo frío.
+
+## datprep | A2 | Cases | To the doctor, around the city | К врачу, по городу
+R к + dative: to a person, towards, by a time. по + dative: along, around, by phone, about a subject, every (по средам).
+C dat
+S Going to a person is к, never в. It becomes ко in ко мне and ко всем.
+x Я иду к врачу. Приходи ко мне! | Voy al médico. ¡Ven a mi casa!
+q Вечером мы идём к {друг>другу}. | Por la noche vamos a casa de un amigo.
+S По covers moving around a place, a means, and the subject of an exam or a book.
+x гулять по городу, говорить по телефону, экзамен по химии | pasear por la ciudad, hablar por teléfono, examen de química
+q Мы гуляли по {Москва>Москве}. | Paseamos por Moscú.
+S По with the dative plural means every: по средам, по вечерам.
+x По средам у меня русский. | Los miércoles tengo ruso.
+q По {суббота>субботам} я отдыхаю. | Los sábados descanso.
+S Готовиться (prepararse) and привыкнуть (acostumbrarse) go with к.
+x Он привык к холоду. | Se acostumbró al frío.
+q Я готовлюсь к {экзамен>экзамену}. | Me preparo para el examen.
+-* Завтра я иду к {врач>врачу}. | Mañana voy al médico.
+-* Она говорит по {телефон>телефону}. | Está hablando por teléfono.
+-* Приходи к {мы>нам} в гости! | ¡Ven a vernos!
+- Мы едем к {бабушка>бабушке}. | Vamos a casa de la abuela.
+- Она любит ходить по {магазин>магазинам}. | Le gusta ir de tiendas.
+- Это учебник по {история>истории}. | Es un libro de texto de historia.
+- Он подошёл к {окно>окну}. | Se acercó a la ventana.
+- Я не могу привыкнуть к этой {погода>погоде}. | No consigo acostumbrarme a este tiempo.
+- По {утро>утра́м} я бегаю. | Por las mañanas corro.
+- Поезд подходит к {станция>станции}. | El tren se acerca a la estación.
+- Завтра у меня экзамен по {химия>химии}. | Mañana tengo examen de química.
+- Он вернётся к {вечер>вечеру}. | Volverá para la noche.
+
+## datadj | A2 | Cases | To my old friend | Моему старому другу
+R He and it: -ому (soft -ему): новому, моему, этому. She: -ой/-ей: новой, моей, этой.
+C dat
+S Он and оно: -ому, -ему. Compare genitive моего брата and dative моему брату.
+x Я позвонил старому другу. | Llamé a un viejo amigo.
+q Я помогаю {мой>моему} брату. | Ayudo a mi hermano.
+S Она: -ой, -ей once more. Genitive, dative and prepositional are the same for she-adjectives.
+x Я пишу моей подруге. | Escribo a mi amiga.
+q Он подарил цветы {этот>этой} девушке. | Le regaló flores a esta chica.
+-* Вечером я позвоню {старый>старому} другу. | Esta noche llamaré a un viejo amigo.
+-* Она помогает {младший>младшей} сестре. | Ayuda a su hermana pequeña.
+-* Мы гуляли по {старый>старому} городу. | Paseamos por el casco antiguo.
+- Расскажи об этом {наш>нашему} учителю. | Cuéntaselo a nuestro profesor.
+- {Твой>Твоей} маме нужен отдых. | Tu madre necesita descansar.
+- Он подошёл к {большой>большому} дому. | Se acercó a una casa grande.
+- Завтра экзамен по {русский>русскому} языку. | Mañana hay examen de ruso.
+- Я купил подарок {новый>новой} соседке. | He comprado un regalo para la vecina nueva.
+- Я не верю {этот>этому} человеку. | No creo a este hombre.
+- {Какой>Какому} студенту вы это сказали? | ¿A qué estudiante se lo dijo?
+- Мы шли по {Красная>Красной} площади. | Íbamos por la Plaza Roja.
+- Дети привыкли к {новый>новому} учителю. | Los niños se han acostumbrado al nuevo profesor.
+- К {этот>этому} платью нужны белые туфли. | A este vestido le van unos zapatos blancos.
+
+## inssg | A2 | Cases | With whom, with what | Творительный падеж
+R He and it: -ом (soft -ем, stressed -ём). She: -ой (soft -ей), words in -ь: -ью. Company or ingredient: с. Tool: no с.
+C ins
+S The instrumental is “con”. Он and оно take -ом or -ем, она takes -ой or -ей. She-words in -ь take -ью.
+x с братом, с учителем, с сестрой, с Таней, с солью | con mi hermano, con el profesor, con mi hermana, con Tania, con sal
+q Я говорю с {брат>братом}. | Hablo con mi hermano.
+S Company and ingredients need с. A tool needs no small word at all.
+x чай с лимоном, писать ручкой | té con limón, escribir con boli
+q Мы едим суп {=ложкой|с ложкой|ложку}. | Comemos la sopa con cuchara.
+S The pronouns: со мной, с тобой, с ним, с ней, с нами, с вами, с ними.
+x Пойдём со мной! | ¡Ven conmigo!
+q Можно с {ты>тобой} поговорить? | ¿Puedo hablar contigo?
+-* Я живу с {подруга>подругой}. | Vivo con una amiga.
+-* Он режет хлеб {нож>ножом}. | Corta el pan con un cuchillo.
+-* Хочешь пойти с {мы>нами}? | ¿Quieres venir con nosotros?
+- Кофе с {молоко>молоком}, пожалуйста. | Un café con leche, por favor.
+- Вчера я познакомился с {Анна>Анной}. | Ayer conocí a Anna.
+- Она пишет {карандаш>карандашом}. | Escribe a lápiz.
+- Мы ездим на дачу с {семья>семьёй}. | Vamos a la casa de campo con la familia.
+- Он разговаривает с {учитель>учителем}. | Está hablando con el profesor.
+- Я буду салат с {рыба>рыбой}. | Tomaré la ensalada con pescado.
+- Я давно не говорил с {она>ней}. | Hace mucho que no hablo con ella.
+- Я встречаюсь с {Андрей>Андреем} в шесть. | He quedado con Andréi a las seis.
+- Что с {он>ним}? | ¿Qué le pasa?
+- Осторожно с {дверь>дверью}! | ¡Cuidado con la puerta!
+
+## insbe | A2 | Cases | He was a doctor | Быть, стать, заниматься
+R Instrumental after был, буду, быть, стать, работать (as), заниматься, интересоваться, пользоваться.
+C ins
+S In the present “he is a doctor” is just Он врач. With был, буду, быть and стать the job goes into the instrumental.
+x Он врач. Он был врачом. Я хочу стать врачом. | Es médico. Era médico. Quiero ser médico.
+q Она хочет стать {врач>врачом}. | Quiere ser médica.
+S “Work as” takes it too, with nothing in between.
+x Мой отец работает инженером. | Mi padre trabaja de ingeniero.
+q Он работает {учитель>учителем}. | Trabaja de profesor.
+S And so do some -ся verbs: заниматься (dedicarse a), интересоваться (interesarse por), пользоваться (usar), гордиться (estar orgulloso de).
+x Я интересуюсь историей. | Me interesa la historia.
+q Она занимается {музыка>музыкой}. | Se dedica a la música.
+-* Раньше он был {студент>студентом}. | Antes era estudiante.
+-* Я интересуюсь {химия>химией}. | Me interesa la química.
+-* Летом я буду работать {продавец>продавцом}. | En verano trabajaré de vendedor.
+- Кем ты хочешь {=быть|был|буду}? | ¿Qué quieres ser?
+- Мой брат работает {официант>официантом}. | Mi hermano trabaja de camarero.
+- Она стала {актриса>актрисой}. | Se hizo actriz.
+- Дети занимаются {спорт>спортом}. | Los niños hacen deporte.
+- Можно пользоваться {словарь>словарём}? | ¿Se puede usar el diccionario?
+- Она мечтает стать {певица>певицей}. | Sueña con ser cantante.
+- Он гордится {сын>сыном}. | Está orgulloso de su hijo.
+- В детстве он хотел быть {лётчик>лётчиком}. | De niño quería ser piloto.
+- Моя мама была́ {учительница>учительницей}. | Mi madre era profesora.
+- Вы интересуетесь {политика>политикой}? | ¿Le interesa a usted la política?
+
+## insprep | A2 | Cases | Above, under, behind, next to | Над, под, за, перед, рядом с
+R Where: над, под, за, перед, между, рядом с + instrumental. Moving to: под, за + accusative.
+C ins
+S Place words that take the instrumental: над (encima de), под (debajo de), за (detrás de), перед (delante de), между (entre), рядом с (al lado de).
+x Лампа над столом. Кот под кроватью. | La lámpara está encima de la mesa. El gato está debajo de la cama.
+q Кошка под {стол>столом}. | La gata está debajo de la mesa.
+S Перед also means just before.
+x перед сном, перед экзаменом | antes de dormir, antes del examen
+q Перед {урок>уроком} я пью кофе. | Antes de clase tomo café.
+S With movement, под and за switch to the accusative.
+x Кот под столом. Кот побежал под стол. | El gato está debajo de la mesa. El gato corrió debajo de la mesa.
+q Мяч упал под {=стол|столом|столе}. | La pelota cayó debajo de la mesa.
+S За with the instrumental is also “to fetch”.
+x Я иду в магазин за хлебом. | Voy a la tienda a por pan.
+q Сходи, пожалуйста, за {молоко>молоком}. | Ve a por leche, por favor.
+-* Машина стои́т перед {дом>домом}. | El coche está delante de la casa.
+-* Аптека рядом с {банк>банком}. | La farmacia está al lado del banco.
+-* Картина висит над {диван>диваном}. | El cuadro está colgado encima del sofá.
+- Я сижу между {Анна>Анной} и Иваном. | Estoy sentado entre Anna e Iván.
+- За {окно>окном} идёт снег. | Al otro lado de la ventana está nevando.
+- Мы встретились перед {театр>театром}. | Nos encontramos delante del teatro.
+- Ключ под {газета>газетой}. | La llave está debajo del periódico.
+- Дети сидят за {стол>столом}. | Los niños están sentados a la mesa.
+- Школа рядом с {парк>парком}. | El colegio está al lado del parque.
+- Перед {обед>обедом} надо мыть руки. | Antes de comer hay que lavarse las manos.
+- Магазин за {угол>углом}. | La tienda está a la vuelta de la esquina.
+- Самолёт летит над {море>морем}. | El avión vuela sobre el mar.
+
+## instime | A1 | Numbers and time | In the morning, in summer | Утром, летом
+R утром, днём, вечером, ночью · весной, летом, осенью, зимой. No small word in front.
+S Parts of the day need no small word. Learn these four whole.
+x утром, днём, вечером, ночью | por la mañana, de día, por la tarde o la noche, de madrugada
+q {Утро>Утром} я пью кофе. | Por la mañana tomo café.
+S The seasons work the same way.
+x весной, летом, осенью, зимой | en primavera, en verano, en otoño, en invierno
+q {Лето>Летом} мы отдыхаем на море. | En verano vamos a la playa.
+S Put сегодня, вчера or завтра in front: сегодня утром (esta mañana), завтра вечером (mañana por la noche).
+x Сегодня вечером я занят. | Esta noche estoy ocupado.
+q Что ты делаешь завтра {=вечером|вечер|в вечер}? | ¿Qué haces mañana por la noche?
+-* {Зима>Зимой} здесь холодно. | En invierno aquí hace frío.
+-* Я занимаюсь {вечер>вечером}. | Estudio por la tarde.
+-* {Ночь>Ночью} все спят. | De noche todos duermen.
+- {Весна>Весной} у нас экзамены. | En primavera tenemos exámenes.
+- {Осень>Осенью} часто идёт дождь. | En otoño llueve a menudo.
+- Он спит {день>днём}, а работает ночью. | Duerme de día y trabaja de noche.
+- Сегодня {утро>утром} было холодно. | Esta mañana hacía frío.
+- Позвони мне завтра {утро>утром}. | Llámame mañana por la mañana.
+- Прошлым {лето>летом} мы были в Италии. | El verano pasado estuvimos en Italia.
+- Вчера {вечер>вечером} я был до́ма. | Anoche estuve en casa.
+- Мы поедем туда {=летом|в лете|лето}. | Iremos allí en verano.
+
+## insadj | A2 | Cases | With my best friend | С моим лучшим другом
+R He and it: -ым/-им: новым, моим, этим. She: -ой/-ей: новой, моей, этой.
+C ins
+S Он and оно: -ым, or -им after к, г, х, ж, ш, ч, щ and soft stems. The noun says -ом and the adjective says -ым.
+x с моим старым другом, с хорошим врачом | con mi viejo amigo, con un buen médico
+q Я познакомился с {новый>новым} соседом. | He conocido al nuevo vecino.
+S Она: -ой, -ей yet again.
+x с моей младшей сестрой | con mi hermana pequeña
+q Она живёт со {старший>старшей} сестрой. | Vive con su hermana mayor.
+S Men’s surnames in -ов, -ев and -ин take -ым here, like adjectives: с Ивановым. In the other cases they behave like nouns: об Иванове.
+x Я говорил с Петровым об Иванове. | Hablé con Petrov sobre Ivanov.
+q Вы знакомы с {Иванов>Ивановым}? | ¿Conoce usted a Ivanov?
+-* Мы говорили с {этот>этим} человеком. | Hablamos con este hombre.
+-* Я занимаюсь {русский>русским} языком. | Estudio ruso.
+-* Она пишет {красный>красной} ручкой. | Escribe con boli rojo.
+- Он гордится {свой>своим} сыном. | Está orgulloso de su hijo.
+- Я пью чай с {горячий>горячим} молоком. | Tomo té con leche caliente.
+- Она стала {хороший>хорошей} актрисой. | Llegó a ser una buena actriz.
+- Перед {новый>новым} домом большой сад. | Delante de la casa nueva hay un jardín grande.
+- С {какой>каким} студентом ты разговаривал? | ¿Con qué estudiante hablabas?
+- Мы сидели за {большой>большим} столом. | Estábamos sentados a una mesa grande.
+- С {Новый>Новым} годом! | ¡Feliz Año Nuevo!
+- Он был {известный>известным} писателем. | Fue un escritor famoso.
+- Рядом с {наш>нашим} университетом есть парк. | Al lado de nuestra universidad hay un parque.
+- Мы познакомились {прошлый>прошлым} летом. | Nos conocimos el verano pasado.
+
+## plends | A2 | Cases | The easy plural endings | -ам, -ами, -ах
+R All genders: dative -ам/-ям, instrumental -ами/-ями, prepositional -ах/-ях.
+S Three cases have one plural ending for everybody: dative -ам, instrumental -ами, prepositional -ах. Soft words write -ям, -ями, -ях.
+t книги | книгам | книгами | о книгах
+t друзья | друзьям | друзьями | о друзьях
+q Я пишу {друг>друзьям}. | Escribo a mis amigos.
+S Two everyday words are special in the instrumental: детьми and людьми.
+x Она работает с детьми. | Trabaja con niños.
+q Он хорошо говорит с {люди>людьми}. | Se le da bien hablar con la gente.
+-* Мы живём с {родитель>родителями}. | Vivimos con nuestros padres.
+-* Я рассказал {студент>студентам} о Мадриде. | Les hablé a los estudiantes de Madrid.
+-* В русских {город>городах} много парков. | En las ciudades rusas hay muchos parques.
+- Она играет с {дети>детьми}. | Juega con los niños.
+- Вчера я звонил {родитель>родителям}. | Ayer llamé a mis padres.
+- Мы говорили о {книга>книгах}. | Hablamos de libros.
+- Она разговаривает с {подруга>подругами}. | Está hablando con sus amigas.
+- На {улица>улицах} много людей. | En las calles hay mucha gente.
+- Помогите {сосед>соседям}! | ¡Ayudad a los vecinos!
+- Он думает только о {деньги>деньгах}. | Solo piensa en el dinero.
+- Бабушка испекла пирог с {яблоко>яблоками}. | La abuela hizo un pastel de manzanas.
+- В {магазин>магазинах} сейчас скидки. | Ahora hay rebajas en las tiendas.
+- Я иду в кино с {друг>друзьями}. | Voy al cine con mis amigos.
+- На {каникулы>каникулах} я много читал. | En las vacaciones leí mucho.
+
+## pladj | A2 | Cases | New friends in every case | Новых, новым, новыми
+R Genitive and prepositional: -ых/-их. Dative: -ым/-им. Instrumental: -ыми/-ими. моих, моим, моими · этих, этим, этими
+S In the plural the adjective has one set of endings for all genders.
+t новые друзья | новых друзей | новым друзьям | с новыми друзьями | о новых друзьях
+q У меня много {русский>русских} друзей. | Tengo muchos amigos rusos.
+S Dative -ым looks like the instrumental of он, so let the noun guide you: новым друзьям, новым другом.
+x Я помогаю моим новым соседям. | Ayudo a mis nuevos vecinos.
+q Я написал {мой>моим} друзьям. | He escrito a mis amigos.
+S Instrumental -ыми is the long one, with -ами beside it.
+x Она пришла со старыми друзьями. | Vino con sus viejos amigos.
+q Он живёт со {свой>своими} родителями. | Vive con sus padres.
+-* В {большой>больших} городах много машин. | En las ciudades grandes hay muchos coches.
+-* Здесь нет {свободный>свободных} мест. | Aquí no hay sitios libres.
+-* Она говорит с {русский>русскими} студентами. | Está hablando con estudiantes rusos.
+- Мы были в гостях у {старый>старых} друзей. | Estuvimos en casa de unos viejos amigos.
+- Это фильм о {молодой>молодых} людях. | Es una película sobre gente joven.
+- Передай привет {твой>твоим} родителям! | ¡Saluda a tus padres!
+- Он доволен {новый>новыми} коллегами. | Está contento con sus nuevos compañeros.
+- Вот фотографии {мой>моих} детей. | Aquí están las fotos de mis hijos.
+- Я помню всех {наш>наших} учителей. | Recuerdo a todos nuestros profesores.
+- По {этот>этим} улицам ходил Пушкин. | Por estas calles caminaba Pushkin.
+- Она пришла с {красивый>красивыми} цветами. | Vino con unas flores bonitas.
+- Расскажи о {твой>твоих} планах. | Cuéntame tus planes.
+- Дети играют с {новый>новыми} игрушками. | Los niños juegan con los juguetes nuevos.
+
+## svoi | A2 | Cases | One’s own | Свой
+R Свой = belonging to the subject of the same sentence. It is never the subject itself. Endings as in мой.
+S Spanish su can be anybody’s. Свой always points back to the subject. Он любит свою жену: his own wife. Он любит его жену: another man’s.
+x Иван любит свою жену. | Iván quiere a su propia mujer.
+q Анна пишет {=своему|его|их} брату. | Anna le escribe a su propio hermano.
+S With я, ты, мы and вы both are possible, and свой sounds more natural.
+x Я люблю свою работу. | Me gusta mi trabajo.
+q Я забыл {свой>свою} сумку. | He olvidado mi bolsa.
+S The subject can’t be свой. “His sister lives in Rome” is его сестра.
+x Его жена врач. Он гордится своей женой. | Su mujer es médica. Está orgulloso de su mujer.
+q {=Его|Своя|Свою} сестра живёт в Риме. | Su hermana vive en Roma.
+-* Он потерял {свой>свои} ключи. | Ha perdido sus llaves.
+-* Она рассказала о {свой>своей} семье. | Habló de su familia.
+-* {=Её|Своя|Свою} мама работает в школе. | Su madre trabaja en un colegio.
+- Покажите {свой>свой} паспорт. | Enseñe su pasaporte.
+- Дети любят {свой>своих} родителей. | Los niños quieren a sus padres.
+- Он живёт со {свой>своим} другом. | Vive con su amigo.
+- Каждый вечер она звонит {свой>своему} сыну. | Todas las noches llama a su hijo.
+- Познакомьтесь, это Иван и {=его|своя|свою} жена. | Les presento a Iván y a su mujer.
+- Напишите {свой>своё} имя. | Escriba su nombre.
+- Мы продали {свой>свою} машину. | Hemos vendido nuestro coche.
+- Анна думает, что {=её|своя|свой} брат прав. | Anna piensa que su hermano tiene razón. | A new clause starts after что, and брат is its subject.
+
+## pronall | A2 | Cases | Who, what, all, oneself | Кто, что, весь, себя
+R кто: кого, кому, кем, о ком · что: чего, чему, чем, о чём · все: всех, всем, всеми, обо всех · себя, себе, собой, о себе
+S Кто and что change like this. The order here is nominative, genitive, dative, accusative, instrumental, prepositional.
+t кто | кого | кому | кого | кем | о ком
+t что | чего | чему | что | чем | о чём
+q С {кто>кем} ты говорил? | ¿Con quién hablabas?
+S Весь means whole: весь день, вся неделя, всё время. On its own, всё is everything and все is everybody.
+x Я всё знаю. Все знают. | Lo sé todo. Todos lo saben.
+q Он работал {весь>всю} ночь. | Trabajó toda la noche.
+S Себя means oneself, for any person. It has no nominative.
+x Расскажите о себе. | Hable de usted.
+q Купи {себя>себе} новую куртку. | Cómprate una chaqueta nueva.
+-* {Кто>Кому} ты звонишь? | ¿A quién llamas?
+-* О {что>чём} этот фильм? | ¿De qué va esta película?
+-* Спасибо {все>всем}! | ¡Gracias a todos!
+- {Кто>Кого} ты ждёшь? | ¿A quién esperas?
+- {Что>Чем} вы занимаетесь? | ¿A qué se dedica usted?
+- У {кто>кого} есть вопросы? | ¿Quién tiene preguntas?
+- Я знаю {все>всех} в этом доме. | Conozco a todos en este edificio.
+- Она рассказала нам обо {всё>всём}. | Nos lo contó todo.
+- Как вы {=себя|себе|собой} чувствуете? | ¿Cómo se encuentra?
+- Он думает только о {себя>себе}. | Solo piensa en sí mismo.
+- Мы были там {весь>всё} лето. | Estuvimos allí todo el verano.
+- От {кто>кого} это письмо? | ¿De quién es esta carta?
+- Возьми меня с {себя>собой}! | ¡Llévame contigo!
+- {Что>Чего} ты боишься? | ¿De qué tienes miedo?

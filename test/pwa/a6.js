@@ -1,0 +1,21 @@
+/* the recorded computer voice: every text finds its recording, words, footnotes, texts and answers play it, the phone's voice only fills the holes */
+const {open,OUT}=require('./lib');const fs=require('fs'),W='/tmp/claude-0/s/891800786319/scratchpad/';const st=fs.readFileSync(__dirname+'/state2.json','utf8');let bad=0;const ck=(n,ok,x)=>{if(!ok)bad++;console.log((ok?'ok   ':'FAIL ')+n+(x!=null?' '+x:''))};
+(async()=>{const x=await open({vp:{width:390,height:797},init:`if(!localStorage.getItem('bukvar-1'))localStorage.setItem('bukvar-1',${JSON.stringify(st)})`});const p=x.p,ev=s=>p.evaluate(s=>window.eval(s),s);
+ await ev('Promise.all(["voice","words","texts","units","listen","gym","speak"].map(load)).then(()=>1)');
+ await ev('window.__pl=[];(()=>{const o=playSrc;playSrc=(s,r)=>{window.__pl.push(s.length);return o(s,r)}})();window.__said=[];1');
+ const keys=JSON.parse(fs.readFileSync(W+'tts/say.json','utf8')).map(k=>k[0]);const have=await p.evaluate(k=>window.eval('('+(k=>k.map(t=>!!read(t)))+')')(k),keys);console.log('words and phrases with a recording:',have.filter(Boolean).length,'of',keys.length);
+ const sk=JSON.parse(fs.readFileSync(W+'tts/sent.json','utf8')).map(k=>k[0]),hs=await p.evaluate(k=>window.eval('('+(k=>k.map(t=>!!read(t)))+')')(k),sk);console.log('sentences with a recording:',hs.filter(Boolean).length,'of',sk.length);
+ const kinds=await ev('(()=>{const o=[0,0,0,0,0],n=400;let r=0;for(let i=0;i<n;i++){NQ=null;const q=heardNum();if(read(q.say))r++}return r/n})()');console.log('numbers that are recorded',kinds);
+ const i=have.indexOf(true),t=keys[i];const clear=()=>ev('window.__pl=[];window.__said=[];1'),got=()=>ev('[window.__pl.length,window.__said.length]');
+ const t0=Date.now(),r=await p.evaluate(t=>window.eval('say')(t),t),ms=Date.now()-t0;let g=await got();ck('say() plays the recording',r===true&&g[0]===1&&g[1]===0,JSON.stringify([t,r,g,ms+' ms']));
+ await clear();await p.evaluate(()=>window.eval('say')('Сего́дня три́дцать пе́рвое.'));g=await got();ck('without a recording the phone speaks',g[0]===0&&g[1]===1,g);
+ /* a word card */
+ const ids=await p.evaluate(()=>window.eval('W.filter(w=>read(cd(w.r))&&!S.w[w.i]).slice(0,4).map(w=>w.i)'));await clear();await p.evaluate(ids=>window.eval('ids=>openSession([{k:"words",rev:[],nw:ids}],true)')(ids),ids);await p.waitForTimeout(700);g=await got();ck('a new word is read by the recorded voice',g[0]===1&&g[1]===0,g);
+ await p.click('[data-a=flip]');await p.waitForTimeout(400);await p.screenshot({path:OUT+'v-word.png'});await ev('S.p.voice=0;1');await p.click('[data-a=grade][data-v="3"]');await p.waitForTimeout(300);await clear();await ev('S.p.voice=1;1');
+ /* footnote and reading aloud in a text */
+ await ev('openSession([{k:"text",id:"room"}],true);1');await p.waitForTimeout(500);await clear();const wd=await p.evaluate(()=>window.eval('(()=>{const t=RT.t;for(const e of document.querySelectorAll(".wd")){const g=t.g[e.dataset.v];if(!g)continue;const r=typeof g==="number"?WX[g].r:g[0];if(read(cd(r))){e.click();return r}}return null})()'));await p.waitForTimeout(400);g=await got();ck('a footnote is read by the recorded voice',wd&&g[0]===1&&g[1]===0,JSON.stringify([wd,g]));
+ const snd=await p.$('#fn .snd');if(snd){await clear();await snd.click();await p.waitForTimeout(250);await ev('hush();1');await clear();await snd.click();await p.waitForTimeout(400);g=await got();ck('its button too',g[0]===1&&g[1]===0,g)}
+ await clear();await p.click('[data-a=readall]');await p.waitForTimeout(3800);g=await got();console.log('     reading a text, lines so far: recorded',g[0],'phone',g[1]);await p.click('[data-a=readall]');
+ await ev('ses.on=false;goTo("options");1');await p.waitForTimeout(500);await p.screenshot({path:OUT+'v-options.png',fullPage:false});await p.evaluate(()=>{const h=[...document.querySelectorAll('h2')].find(h=>h.textContent==='Голос');h&&h.scrollIntoView()});await p.waitForTimeout(200);await p.screenshot({path:OUT+'v-voice.png'});console.log(await p.evaluate(()=>[...document.querySelectorAll('h2')].filter(h=>/Голос|Без се/.test(h.textContent)).map(h=>h.parentNode.textContent).join('\n')));
+ await ev('goTo("sources");1');await p.waitForTimeout(500);await p.screenshot({path:OUT+'v-sources.png'});
+ console.log('errors',x.errs,'failed',bad);await x.close()})();

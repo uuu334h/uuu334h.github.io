@@ -1,0 +1,213 @@
+## nelzya | B2 | Verbs | You can’t, you mustn’t | Нельзя войти, нельзя входить
+R нельзя + imperfective = not allowed. нельзя + perfective = not possible. не надо, не сто́ит, хватит + imperfective. чуть не + perfective = almost.
+S Нельзя входить: it is forbidden. Нельзя войти: the door is locked.
+x Сюда нельзя входить: идёт экзамен. Дверь закрыта, нельзя войти. | Aquí no se puede entrar: hay un examen. La puerta está cerrada, no hay forma de entrar.
+q Дверь сломалась, её нельзя {=открыть|открывать}. | La puerta se ha estropeado, no se puede abrir.
+S After хватит (basta), не сто́ит (no merece la pena), надоело (estoy harto) use the imperfective.
+x Не сто́ит волноваться. Мне надоело ждать. | No merece la pena preocuparse. Estoy harto de esperar.
+q Хватит {=спорить|поспорить}! | ¡Basta de discutir!
+S Чуть не is “por poco”.
+x Я чуть не опоздал. | Por poco llego tarde.
+q Он чуть не {=упал|падал}. | Por poco se cae.
+-* В больнице нельзя {=курить|выкурить}. | En el hospital no se puede fumar.
+-* Не сто́ит об этом {=говорить|сказать}. | No merece la pena hablar de eso.
+-* Эту задачу нельзя {=решить|решать}: в ней ошибка. | Este problema no se puede resolver: tiene un error.
+- Мне надоело {=слушать|послушать} одно и то же. | Estoy harto de oír siempre lo mismo.
+- Мы чуть не {=опоздали|опаздывали} на поезд. | Por poco perdemos el tren.
+- Здесь темно, ничего нельзя {=увидеть|смотреть}. | Está oscuro, no se puede ver nada.
+- Не надо {=приходить|прийти} так рано. | No hace falta venir tan temprano.
+- Хватит {=плакать|заплакать}! | ¡Deja de llorar!
+
+## prepform | B2 | Building sentences | Prepositions from the news | В течение, несмотря на
+R в течение, вследствие, относительно + genitive · согласно, вопреки, благодаря + dative · несмотря на + accusative · в связи́ с, по сравнению с + instrumental
+S Written Russian builds connections with longer prepositions. Each one keeps its case.
+x в течение недели, в связи́ с ремонтом, несмотря на дождь | durante una semana, debido a las obras, a pesar de la lluvia
+q В течение {год>года} он жил в Риме. | Durante un año vivió en Roma.
+S Согласно and вопреки take the dative, even in careful speech.
+x согласно закону, вопреки правилам | según la ley, en contra de las normas
+q Согласно {закон>закону}, это запрещено. | Según la ley, está prohibido.
+S Несмотря на то что… starts a whole clause: “a pesar de que”.
+x Несмотря на то что было поздно, мы продолжали работать. | A pesar de que era tarde, seguimos trabajando.
+q Несмотря на {погода>погоду}, матч состоялся. | A pesar del tiempo, el partido se jugó.
+-* В связи́ с {ремонт>ремонтом} музей закрыт. | Por obras, el museo está cerrado.
+-* Вопреки {прогноз>прогнозу} весь день светило солнце. | En contra del pronóstico, brilló el sol todo el día.
+-* По сравнению с {Мадрид>Мадридом} здесь тихо. | En comparación con Madrid, aquí hay tranquilidad.
+- За исключением {Анна>Анны}, все согласились. | A excepción de Anna, todos estuvieron de acuerdo.
+- В течение {неделя>недели} мы получим ответ. | Recibiremos respuesta a lo largo de la semana.
+- Несмотря на {болезнь>болезнь}, она пришла. | A pesar de la enfermedad, vino.
+- С помощью {словарь>словаря} я всё перевёл. | Con ayuda del diccionario lo traduje todo.
+- В случае {пожар>пожара} звоните 101. | En caso de incendio, llame al 101.
+
+## connect | B2 | Building sentences | Building an argument | Однако, поэтому, таким образом
+R Contrast: однако, тем не менее, зато. Consequence: поэтому, следовательно, таким образом. Order: во-первых, кроме того, наконец. Sides: с одной стороны… с другой стороны…
+S An argument at B2 needs hinges. Contrast: однако (sin embargo), тем не менее (no obstante), зато (pero a cambio).
+x Квартира маленькая, зато в центре. | El piso es pequeño, pero a cambio está en el centro.
+q Здесь дорого, {=зато|потому что|чтобы} красиво. | Aquí es caro, pero a cambio es bonito.
+S Consequence: следовательно, таким образом. Order: во-первых, кроме того, наконец.
+x Таким образом, проблема решена. | De este modo, el problema está resuelto.
+q {=Кроме того|Кроме этому|Зато}, у нас мало времени. | Además, tenemos poco tiempo.
+S Two sides: с одной стороны…, с другой стороны…
+x С одной стороны, это удобно, с другой стороны, дорого. | Por un lado es cómodo, por otro es caro.
+q С одной стороны, он прав, с {=другой|вторым|разной} стороны, я его не понимаю. | Por un lado tiene razón, por otro no lo entiendo.
+-* Он болел, {=тем не менее|таким образом|так как} пришёл. | Estaba enfermo; no obstante, vino.
+-* {=Во-первых|Первый|Первая}, это дорого. Во-вторых, далеко. | En primer lugar, es caro. En segundo lugar, está lejos.
+-* Все устали, {=однако|чтобы|поскольку} никто не ушёл. | Todos estaban cansados; sin embargo, nadie se fue.
+- {=Поскольку|Поэтому|Однако} идёт дождь, останемся до́ма. | Puesto que llueve, quedémonos en casa.
+- Подводя итог, {=можно|может|умеет} сказать, что план удался. | En resumen, se puede decir que el plan ha funcionado.
+- Речь {=идёт|ходит|едет} о здоровье. | Se trata de la salud.
+- С {=точки|точка|точке} зрения врача, это опасно. | Desde el punto de vista del médico, es peligroso.
+- Я не был там, {=поэтому|однако|зато} не могу сказать. | No estuve allí, por eso no puedo decirlo.
+
+## tochto | B2 | Building sentences | The fact that, the one who | То, что. Тот, кто
+R When a verb or preposition needs a case, то carries it: о том, что · благодаря тому, что · начал с того, что. People: тот, кто; те, кто.
+S “La idea de que”, “gracias a que”: Russian puts то in the right case and then adds что.
+x Я думаю о том, что ты сказал. | Pienso en lo que has dicho.
+q Мы говорили о {то>том}, что будет завтра. | Hablamos de lo que pasará mañana.
+S The case depends on the word before it.
+x Он начал с того, что извинился. | Empezó por disculparse.
+q Я рад {то>тому}, что ты здесь. | Me alegro de que estés aquí.
+S “El que, los que” for people: тот, кто; те, кто.
+x Тот, кто ищет, найдёт. | El que busca, encuentra.
+q {Тот>Те}, кто опоздал, ждут в коридоре. | Los que han llegado tarde esperan en el pasillo.
+-* Дело в {то>том}, что у меня нет денег. | El caso es que no tengo dinero.
+-* Благодаря {то>тому}, что ты помог, мы успели. | Gracias a que ayudaste, llegamos a tiempo.
+-* Кто не рискует, {=тот|того|тому} не пьёт шампанского. | El que no arriesga, no gana. (refrán)
+- Всё зависит от {то>того}, сколько у нас времени. | Todo depende de cuánto tiempo tengamos.
+- Он доволен {то>тем}, что сделал. | Está contento con lo que ha hecho.
+- Помоги {тот>тем}, кому трудно. | Ayuda a los que lo tienen difícil.
+- Я привык к {то>тому}, что здесь шумно. | Me he acostumbrado a que aquí haya ruido.
+
+## evenif | B2 | Building sentences | Even if, if only, whatever | Даже если, лишь бы, что бы ни
+R даже если = aunque (+ subjunctive) · лишь бы + past = con tal de que · question word + бы ни + past = whatever, wherever
+S “Digas lo que digas”: question word, бы ни, past form.
+x Что бы ты ни говорил, я тебе верю. | Digas lo que digas, te creo.
+q Где бы он ни {жить>жил}, он всегда звонит маме. | Viva donde viva, siempre llama a su madre.
+S Даже если is “aunque” for things not yet decided.
+x Даже если будет дождь, мы поедем. | Aunque llueva, iremos.
+q {=Даже если|Хотя бы|Как если} ты опоздаешь, приходи! | ¡Ven aunque llegues tarde!
+S Лишь бы is “con tal de que”.
+x Лишь бы все были здоровы! | ¡Con tal de que todos estén bien!
+q Я согласен на всё, {=лишь бы|даже если|пока не} ты был рядом. | Lo acepto todo con tal de que estés cerca.
+-* Как бы трудно ни {=было|будет|есть}, не сдавайся. | Por difícil que sea, no te rindas.
+-* Кто бы ни {позвонить>позвонил}, меня нет до́ма. | Llame quien llame, no estoy en casa.
+-* {=Даже если|Лишь бы|Как бы} он извинится, я не прощу. | Aunque se disculpe, no lo perdonaré.
+- Куда бы мы ни {пойти>пошли}, везде очереди. | Vayamos donde vayamos, hay colas en todas partes.
+- Сколько бы это ни {стоить>стоило}, я куплю. | Cueste lo que cueste, lo compraré.
+- {=Если бы не|Если не бы|Лишь не} ты, я бы опоздал. | Si no fuera por ti, habría llegado tarde.
+- Что бы ни {случиться>случилось}, я с тобой. | Pase lo que pase, estoy contigo.
+
+## figmotion | B2 | Verbs of motion | Verbs of motion that don’t move | Время идёт
+R идти: время идёт, идёт урок, тебе идёт · проводить/провести время · приводить к + dat · переводить (translate) · выходить: ничего не выходит · обойтись без + gen · прийти в себя
+S Идти runs through daily life: a film is on, time goes by, a colour suits you.
+x Тебе идёт этот цвет. Идёт дождь. | Te queda bien este color. Está lloviendo.
+q Тебе очень {=идёт|ходит|едет} эта куртка! | ¡Esta chaqueta te queda muy bien!
+S Проводить is spending time. Приводить к is leading to a result.
+x Мы хорошо провели время. Это привело к ошибке. | Lo pasamos bien. Eso llevó a un error.
+q Как вы {=провели|привели|перевели} лето? | ¿Qué tal pasaron el verano?
+S Выйти is to turn out. Обойтись без is to do without.
+x У меня ничего не выходит. | No me sale nada.
+q Мы не можем {=обойтись|дойти|пройтись} без тебя. | No podemos arreglárnoslas sin ti.
+-* Кто {=перевёл|привёл|провёл} эту книгу на испанский? | ¿Quién tradujo este libro al español?
+-* Такая политика {=приводит|проводит|выводит} к кризису. | Una política así lleva a una crisis.
+-* Он упал в обморок, но быстро {=пришёл|ушёл|зашёл} в себя. | Se desmayó, pero volvió en sí enseguida.
+- Ничего не {=вышло|вошло|дошло}. | No ha salido nada.
+- Разговор {=зашёл|дошёл|отошёл} о политике. | La conversación derivó hacia la política.
+- До меня наконец {=дошло|вошло|ушло}! | ¡Por fin he caído!
+- Они {=сошлись|вошлись|дошлись} характерами. | Congeniaron.
+
+## prefsya | B2 | Verbs | Doing it to the full | Наесться, выспаться, договориться
+R на-…-ся = have one’s fill · вы-спаться = sleep enough · до-…-ся = get there by persisting · раз-…-ся = get going · с-…-ся = come together
+S Prefix and -ся together add a whole phrase.
+x Я наелся. Я не выспался. | Estoy lleno. No he dormido bastante.
+q Спасибо, я уже {=наелся|объявился|заелся}! | ¡Gracias, ya estoy lleno!
+S До- with -ся: keep at it until it works. Дозвониться, договориться, добиться.
+x Я не могу до него дозвониться. | No consigo contactar con él por teléfono.
+q Мы {=договорились|разговорились|заговорились} встретиться в шесть. | Quedamos en vernos a las seis.
+S Раз- with -ся: get into it. С- with -ся: gather.
+x Гости разговорились. Друзья собрались у нас. | Los invitados entraron en conversación. Los amigos se reunieron en casa.
+q В субботу мы все {=собрались|убрались|добрались} у бабушки. | El sábado nos reunimos todos en casa de la abuela.
+-* Я плохо спал и не {=выспался|заспался|доспался}. | He dormido mal y no he descansado.
+-* Я час звонил в банк, но не {=дозвонился|созвонился|прозвонился}. | Estuve una hora llamando al banco, pero no lo conseguí.
+-* Сначала он молчал, а потом {=разговорился|договорился|уговорился}. | Al principio callaba, pero luego se soltó a hablar.
+- Мы наконец {=добрались|собрались|разобрались} до дома. | Por fin llegamos a casa.
+- Я {=зачитался|дочитался|вычитался} и проехал свою остановку. | Me enfrasqué leyendo y me pasé de parada.
+- Давай {=созвонимся|дозвонимся|звонимся} завтра. | Hablemos mañana por teléfono.
+- Я не {=разобрался|собрался|добрался} в этой теме. | No me he aclarado con este tema.
+
+## nomstyle | B2 | Words | Turning verbs into nouns | Отглагольные существительные
+R -ение, -ание, -тие, -ка: решить → решение, развить → развитие, проверить → проверка. What was the object goes into the genitive: решение проблемы.
+S Official and academic Russian prefers nouns. Решить проблему becomes решение проблемы.
+x изучение языка, развитие экономики | el estudio de la lengua, el desarrollo de la economía
+q Решение {проблема>проблемы} займёт время. | La solución del problema llevará tiempo.
+S Verbs with their own case keep it: помощь студентам, управление компанией, участие в конкурсе.
+x участие в проекте | la participación en el proyecto
+q Спасибо за участие в {конкурс>конкурсе}! | ¡Gracias por participar en el concurso!
+S Some empty verbs do the work: принять решение, оказать помощь, обратить внимание, сделать вывод.
+x Мы приняли решение. | Hemos tomado una decisión.
+q Надо {=принять|взять|сделать} решение. | Hay que tomar una decisión.
+-* развить — {=развитие|развод|разлив} | desarrollo
+-* проверить — {=проверка|доверие|вера} | comprobación
+-* Врач оказал {помощь>помощь} больному. | El médico prestó ayuda al enfermo.
+- открыть — {=открытие|открытка|крышка} | descubrimiento
+- Чтение {книга>книг} помогает учить язык. | Leer libros ayuda a aprender un idioma.
+- Мы {=сделали|приняли|взяли} вывод, что план хороший. | Sacamos la conclusión de que el plan es bueno.
+- Он {=обратил|повернул|сделал} внимание на ошибку. | Se fijó en el error.
+- Управление {компания>компанией} — трудная работа. | Dirigir una empresa es un trabajo difícil.
+
+## register | B2 | Words | The same idea, three registers | Сказать по-разному
+R Friends: ты, привет, классно, спасибо большое. Neutral: вы, здравствуйте, хорошо. Official: уважаемый, сообщаем вам, в связи́ с этим.
+S One idea, three clothes. Pick by the person in front of you. Official Russian keeps its distance with nouns and fixed phrases.
+t friend | Привет! Как дела? Пока!
+t neutral | Здравствуйте! Как вы? До свидания!
+t official | Уважаемый Иван Петрович! С уважением, Анна Смирнова
+q Письмо директору: {=Уважаемый|Дорогой мой|Привет} Иван Петрович! | Carta al director: Estimado Iván Petróvich:
+S End a formal letter with С уважением. End a note to a friend with Обнимаю or Пока.
+x С уважением, Анна Смирнова | Atentamente, Anna Smirnova
+q В конце письма́ в банк пишут: {=«С уважением»|«Целую»|«Пока»}. | Al final de una carta al banco se escribe: «Atentamente».
+S Spoken Russian shortens: чё for что, щас for сейчас, ничего себе for wow. Understand them. Don’t write them to your teacher.
+x Ничего себе! Щас приду. | ¡Vaya! Ahora voy.
+q Друг говорит: «Щас приду». Он придёт {=сейчас|вчера|никогда}. | Un amigo dice: «Ahora voy». Vendrá ahora.
+-* Незнакомому человеку на улице: {=«Извините, вы не скажете, где метро?»|«Эй, где метро?»|«Ты где метро?»} | A un desconocido por la calle: «Perdone, ¿me puede decir dónde está el metro?»
+-* Врачу: {=«Здравствуйте!»|«Привет!»|«Салют!»} | A un médico: «¡Buenos días!»
+-* Другу: {=«Как дела?»|«Как ваше здоровье, уважаемый?»|«Сообщаю вам»} | A un amigo: «¿Qué tal?»
+- В официальном письме: {=«Сообщаем вам, что…»|«Слушай, тут такое дело…»|«Ну вот…»} | En una carta oficial: «Le comunicamos que…»
+- «Классно!» значит {=«очень хорошо»|«в классе»|«плохо»}. | «¡Genial!» significa «muy bien».
+- Преподавателю: {=«Можно вас на минуту?»|«Иди сюда!»|«Эй, ты!»} | A un profesor: «¿Tiene un minuto?»
+
+## idioms | B2 | Words | Idioms you will hear | Фразеологизмы
+R Learn them whole and only use the ones you have heard someone use.
+S Russians speak in fixed pictures. These are alive and safe to use.
+x ни пуха ни пера, к чёрту | mucha suerte (antes de un examen); la respuesta: «al diablo»
+q Перед экзаменом говорят: {=«Ни пуха ни пера!»|«Приятного аппетита!»|«С лёгким паром!»} | Antes de un examen se dice: «¡Mucha suerte!»
+S Body idioms: держать в голове, не покладая рук, вешать нос.
+x Не вешай нос! | ¡No te desanimes!
+q Всё будет хорошо, не вешай {=нос|рот|глаз}! | Todo irá bien, ¡no te desanimes!
+S Food idioms: проще пареной репы (pan comido), каша в голове (un lío en la cabeza).
+x Это проще пареной репы. | Es pan comido.
+q Я плохо спал, у меня в голове {=каша|рыба|соль}. | He dormido mal, tengo un lío en la cabeza.
+-* После бани говорят: {=«С лёгким паром!»|«Ни пуха ни пера!»|«Горько!»} | Después del baño se dice: «¡Que haya sentado bien!»
+-* «Когда рак на горе́ свистнет» значит {=«никогда»|«скоро»|«летом»}. | «Cuando las ranas críen pelo» significa «nunca».
+-* «Работать спустя рукава» значит работать {=плохо|хорошо|быстро}. | «Trabajar de cualquier manera» significa trabajar mal.
+- «Рукой подать» значит {=«очень близко»|«очень далеко»|«помочь»}. | «A un paso» significa «muy cerca».
+- «Держать язык за зубами» значит {=«молчать»|«говорить»|«есть»}. | «Morderse la lengua» significa «callar».
+- Без труда не вытащишь и рыбку из {=пруда|дома|леса}. | Sin esfuerzo no hay recompensa. (refrán)
+- Чувствовать себя неудобно — это быть не в своей {=тарелке|чашке|ложке}. | Sentirse incómodo es estar «como gallina en corral ajeno».
+
+## partlong | B2 | Verbs | Passive participles in long sentences | Прочитанный, читаемый
+R -нный, -тый: прочитанный, открытый = done. -емый, -имый: уважаемый, любимый = being done, or able to be. Long form agrees with its noun in every case.
+S In written Russian “the book bought yesterday” is one agreeing adjective.
+x книга, купленная вчера | el libro comprado ayer
+q Книга, {=написанная|написавшая|пишущая} Чеховым, лежит на столе. | El libro escrito por Chéjov está en la mesa.
+S Long participles take adjective endings in all cases.
+x Я читаю книгу, написанную Чеховым. | Leo un libro escrito por Chéjov.
+q Мы живём в доме, {построенный>построенном} в прошлом веке. | Vivimos en una casa construida el siglo pasado.
+S -емый and -имый gave Russian many ordinary adjectives.
+x уважаемый, любимый, необходимый, так называемый | estimado, favorito, necesario, el llamado
+q Моя {любимый>любимая} книга — «Мастер и Маргарита». | Mi libro favorito es «El maestro y Margarita».
+-* Письмо, {=полученное|получившее|получающее} вчера, от брата. | La carta recibida ayer es de mi hermano.
+-* Я нашёл ключи, {потерянный>потерянные} летом. | He encontrado las llaves perdidas en verano.
+-* Это {=так называемый|так называющий|так названо} кризис среднего возраста. | Es la llamada crisis de la mediana edad.
+- На столе стои́т ваза, {=сделанная|сделавшая|делающая} из стекла. | En la mesa hay un jarrón hecho de cristal.
+- В {закрытый>закрытом} магазине горел свет. | En la tienda cerrada había luz.
+- Он рассказал о фильме, {снятый>снятом} в Испании. | Habló de una película rodada en España.
+- {Уважаемый>Уважаемые} пассажиры! | ¡Estimados pasajeros!

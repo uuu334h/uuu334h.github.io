@@ -1,0 +1,3 @@
+const {chromium}=require('playwright');const fs=require('fs');(async()=>{const W='/tmp/claude-0/s/891800786319/scratchpad/';const f=fs.readFileSync(W+'dl/fonts/fontsource-old-standard-tt-6.0.1/package/files/old-standard-tt-cyrillic-400-normal.woff2').toString('base64');
+const b=await chromium.launch();const p=await b.newPage({viewport:{width:1024,height:1024}});
+await p.setContent(`<style>@font-face{font-family:O;src:url(data:font/woff2;base64,${f})}body{margin:0;width:1024px;height:1024px;background:#fff;color:#111;font:400 860px/1 O;display:flex;align-items:center;justify-content:center}span{display:block;transform:translateY(74px)}</style><span>Б</span>`);await p.waitForTimeout(500);await p.screenshot({path:W+'pwa/icon.png'});await b.close()})()

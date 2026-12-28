@@ -1,0 +1,178 @@
+## d_meet | A1 | Знакомство | Meeting someone | At a language exchange
+A: Привет! Можно сесть здесь? | ¡Hola! ¿Me puedo sentar aquí?
+B: Да, конечно, садись. | Sí, claro, siéntate.
+A: Меня зовут Пабло. А тебя? | Me llamo Pablo. ¿Y tú?
+B: Очень приятно. Я Лена. Ты откуда? | Encantada. Soy Lena. ¿De dónde eres?
+A: Я из Испании, из Мадрида. А ты? | Soy de España, de Madrid. ¿Y tú?
+B: Я из Казани, но сейчас живу в Москве. Ты давно учишь русский? | Soy de Kazán, pero ahora vivo en Moscú. ¿Hace mucho que aprendes ruso?
+A: Уже год. Я ещё плохо говорю. | Ya hace un año. Todavía hablo mal.
+B: Нет, ты говоришь хорошо! А почему русский? | ¡No, hablas bien! ¿Y por qué ruso?
+A: Мне нравится язык и нравится музыка. А ещё я хочу поехать в Россию. | Me gusta el idioma y me gusta la música. Y además quiero ir a Rusia.
+B: Здорово! Давай говорить по-русски. | ¡Genial! Vamos a hablar en ruso.
+A: Давай, но медленно, пожалуйста! | ¡Vale, pero despacio, por favor!
+
+## d_cafe | A1 | В кафе | In a café | Ordering and paying
+A: Здравствуйте! Вы уже выбрали? | ¡Hola! ¿Ya ha elegido?
+B: Да. Мне, пожалуйста, борщ и чёрный хлеб. | Sí. Para mí, borsch y pan negro, por favor.
+A: Борщ со сметаной? | ¿El borsch con nata?
+B: Да, со сметаной. | Sí, con nata.
+A: Что будете пить? | ¿Qué va a beber?
+B: Стакан воды́ без газа и чай с лимоном. | Un vaso de agua sin gas y un té con limón.
+A: Чай сразу или потом? | ¿El té ahora o después?
+B: Потом, пожалуйста. А что вы посоветуете на десерт? | Después, por favor. ¿Y qué me recomienda de postre?
+A: Возьмите медовик, он сегодня очень свежий. | Tome el pastel de miel, hoy está muy fresco.
+B: Хорошо, один медовик. И счёт, пожалуйста. | Vale, un pastel de miel. Y la cuenta, por favor.
+A: Картой или наличными? | ¿Con tarjeta o en efectivo?
+B: Картой. | Con tarjeta.
+
+## d_shop | A1 | В магазине одежды | In a clothes shop | Sizes, colours, prices
+A: Вам помочь? | ¿Le ayudo?
+B: Да, пожалуйста. Я ищу тёплую куртку. | Sí, por favor. Busco una chaqueta de abrigo.
+A: Какой у вас размер? | ¿Qué talla tiene?
+B: Кажется, пятидесятый. | Creo que la cincuenta.
+A: Вот, посмотрите. Есть чёрная и синяя. | Mire. La hay en negro y en azul.
+B: Можно примерить синюю? | ¿Puedo probarme la azul?
+A: Конечно, примерочная там, справа. | Claro, el probador está allí, a la derecha.
+B: Она мне мала́. У вас есть размер больше? | Me queda pequeña. ¿Tiene una talla más grande?
+A: Да, вот пятьдесят второй. | Sí, aquí está la cincuenta y dos.
+B: Отлично. Сколько она сто́ит? | Estupendo. ¿Cuánto cuesta?
+A: Сейчас скидка, пять тысяч рублей. | Ahora tiene descuento, cinco mil rublos.
+B: Хорошо, я возьму её. | Vale, me la llevo.
+
+## d_street | A1 | Как пройти? | Asking the way | Directions, где and куда
+A: Извините, вы не скажете, где Третьяковская галерея? | Perdone, ¿me puede decir dónde está la Galería Tretiakov?
+B: Это недалеко. Вы пешком? | No está lejos. ¿Va a pie?
+A: Да, пешком. | Sí, a pie.
+B: Идите прямо до светофора, потом поверните налево. | Siga recto hasta el semáforo y luego gire a la izquierda.
+A: До светофора и налево. А потом? | Hasta el semáforo y a la izquierda. ¿Y luego?
+B: Перейдите через мост. Галерея будет справа. | Cruce el puente. La galería estará a la derecha.
+A: Сколько минут идти? | ¿Cuántos minutos se tarda?
+B: Минут десять, не больше. | Unos diez minutos, no más.
+A: Спасибо большое! | ¡Muchas gracias!
+B: Пожалуйста. Удачи! | De nada. ¡Suerte!
+
+## d_phone | A2 | Разговор по телефону | On the phone | Fixing a plan
+A: Алло, Саша? Это Пабло. | ¿Sí? ¿Sasha? Soy Pablo.
+B: Привет, Пабло! Рад тебя слышать. | ¡Hola, Pablo! Me alegro de oírte.
+A: Слушай, ты свободен в субботу? | Oye, ¿estás libre el sábado?
+B: Утром я занят, а после обеда свободен. А что? | Por la mañana estoy ocupado, pero después de comer estoy libre. ¿Por qué?
+A: Давай сходим на выставку, а потом поужинаем. | Vamos a una exposición y después cenamos.
+B: С удовольствием! Во сколько встретимся? | ¡Con mucho gusto! ¿A qué hora quedamos?
+A: Давай в четыре у входа в метро. | A las cuatro en la entrada del metro.
+B: Лучше в половине пятого, я могу не успеть. | Mejor a las cuatro y media, puede que no me dé tiempo.
+A: Хорошо, в половине пятого. Если опоздаешь, позвони. | Vale, a las cuatro y media. Si llegas tarde, llama.
+B: Договорились. До субботы! | Hecho. ¡Hasta el sábado!
+
+## d_doctor | A2 | У врача | At the doctor’s | Body, pain, advice
+A: Здравствуйте, проходите. На что жалуетесь? | Buenos días, pase. ¿Qué le ocurre?
+B: Здравствуйте, доктор. У меня болит горло, и я кашляю. | Buenos días, doctora. Me duele la garganta y tengo tos.
+A: Давно? | ¿Desde hace mucho?
+B: Уже три дня. Вчера была́ температура, тридцать восемь. | Hace ya tres días. Ayer tuve fiebre, treinta y ocho.
+A: Откройте рот, пожалуйста. Скажите «а». | Abra la boca, por favor. Diga «a».
+B: А-а-а. | A-a-a.
+A: Горло красное. Голова болит? | La garganta está roja. ¿Le duele la cabeza?
+B: Немного, особенно вечером. | Un poco, sobre todo por la noche.
+A: Это простуда. Пейте больше тёплого чая и отдыхайте. | Es un resfriado. Beba más té templado y descanse.
+B: Мне можно ходить на работу? | ¿Puedo ir a trabajar?
+A: Лучше посидите до́ма два дня. Вот рецепт. | Mejor quédese en casa dos días. Aquí tiene la receta.
+B: Спасибо, доктор. До свидания. | Gracias, doctora. Adiós.
+
+## d_guest | A2 | В гостях | Visiting a family | Arriving, shoes, gifts
+A: Здравствуйте, проходите! Раздевайтесь. | ¡Hola, pasen! Quítense el abrigo.
+B: Здравствуйте! Очень рад познакомиться. Это вам. | ¡Hola! Encantado de conocerla. Esto es para usted.
+A: Ой, какие красивые цветы! Спасибо! Не нужно было. | ¡Ay, qué flores tan bonitas! ¡Gracias! No hacía falta.
+B: И торт к чаю. | Y una tarta para el té.
+A: Вот тапочки, надевайте. Как доехали? | Aquí tienen zapatillas, pónganselas. ¿Qué tal el viaje?
+B: Хорошо, спасибо. Мы доехали быстро, без пробок. | Bien, gracias. Llegamos rápido, sin atascos.
+A: Садитесь за стол, всё готово. | Siéntense a la mesa, está todo listo.
+B: Как вкусно пахнет! Можно вам помочь? | ¡Qué bien huele! ¿La puedo ayudar?
+A: Нет-нет, вы гость! Садитесь и рассказывайте. | ¡No, no, usted es el invitado! Siéntese y cuente.
+B: У вас очень уютно. | Tienen una casa muy acogedora.
+
+## d_table | A2 | За столом | At the table | Food, seconds, toasts
+A: Угощайтесь! Это пирожки с капустой, а это с мясом. | ¡Sírvanse! Estas empanadillas son de col y estas, de carne.
+B: Спасибо. Мне, пожалуйста, с капустой. | Gracias. Para mí de col, por favor.
+A: Положить вам салат? | ¿Le pongo ensalada?
+B: Да, немного. Спасибо. | Sí, un poco. Gracias.
+A: Ну как? | ¿Qué tal?
+B: Очень вкусно! Вы сами готовили? | ¡Está riquísimo! ¿Lo ha hecho usted?
+A: Конечно, сама. Ешьте, ешьте, вы ничего не едите! | Claro, yo misma. ¡Coma, coma, que no come nada!
+B: Спасибо, я уже наелся. Всё было очень вкусно. | Gracias, ya estoy lleno. Estaba todo riquísimo.
+A: А теперь тост! Скажите что-нибудь. | ¡Y ahora un brindis! Diga algo.
+B: Хорошо. Я хочу выпить за вашу семью и за этот дом. Здесь тепло, как до́ма. | Vale. Quiero brindar por su familia y por esta casa. Aquí se está a gusto, como en casa.
+A: Как красиво сказал! За вас! | ¡Qué bien dicho! ¡Por ustedes!
+
+## d_station | A2 | На вокзале | At the station | Tickets, times, platforms
+A: Один билет до Ярославля на завтра, пожалуйста. | Un billete a Yaroslavl para mañana, por favor.
+B: На утро или на вечер? | ¿Para la mañana o para la tarde?
+A: На утро, если можно. | Para la mañana, si se puede.
+B: Есть поезд в семь тридцать пять и в девять десять. | Hay un tren a las siete treinta y cinco y otro a las nueve y diez.
+A: Во сколько он приезжает, второй? | ¿A qué hora llega el segundo?
+B: В половине первого. | A las doce y media.
+A: Хорошо, давайте на девять десять. Можно место у окна́? | Vale, el de las nueve y diez. ¿Puede ser un asiento de ventanilla?
+B: Есть, вагон четыре, место двадцать один. Ваш паспорт, пожалуйста. | Sí, vagón cuatro, asiento veintiuno. Su pasaporte, por favor.
+A: Вот. С какой платформы он отправляется? | Aquí tiene. ¿De qué andén sale?
+B: Платформу объявят за полчаса. Счастливого пути! | El andén lo anunciarán media hora antes. ¡Buen viaje!
+
+## d_weekend | A2 | Что ты делал в выходные? | What did you do at the weekend? | Past tense, aspect
+A: Привет! Как прошли выходные? | ¡Hola! ¿Qué tal el fin de semana?
+B: Отлично! Мы ездили на дачу. | ¡Genial! Fuimos a la dacha.
+A: И что вы там делали? | ¿Y qué hicisteis allí?
+B: Жарили шашлыки, купались и ничего не делали. А ты? | Asamos pinchos, nos bañamos y no hicimos nada. ¿Y tú?
+A: А я весь день сидел до́ма и готовился к экзамену. | Pues yo estuve todo el día en casa preparando el examen.
+B: Бедный! И много выучил? | ¡Pobre! ¿Y aprendiste mucho?
+A: Я прочитал три главы́, но ничего не запомнил. | Leí tres capítulos, pero no se me quedó nada.
+B: Тебе надо отдохнуть. Пойдём сегодня в кино? | Tienes que descansar. ¿Vamos hoy al cine?
+A: Пойдём, но сначала я закончу упражнение. | Vamos, pero primero termino el ejercicio.
+B: Хорошо, я зайду за тобой в семь. | Vale, paso a buscarte a las siete.
+
+## d_uni | A2 | В университете | At the university | Subjects, exams, asking for help
+A: Ты на каком факультете учишься? | ¿En qué facultad estudias?
+B: На химическом, на втором курсе. | En la de Química, en segundo curso.
+A: Ого! Это, наверное, трудно. | ¡Vaya! Seguro que es difícil.
+B: Трудно, но интересно. Больше всего мне нравится органическая химия. | Es difícil, pero interesante. Lo que más me gusta es la química orgánica.
+A: А что вы делаете в лаборатории? | ¿Y qué hacéis en el laboratorio?
+B: Готовим растворы, измеряем, пишем отчёты. Иногда что-нибудь взрывается. | Preparamos disoluciones, medimos, escribimos informes. A veces explota algo.
+A: Серьёзно? | ¿En serio?
+B: Шучу. Но запах бывает ужасный. | Es broma. Pero a veces huele fatal.
+A: Когда у тебя экзамены? | ¿Cuándo tienes los exámenes?
+B: В январе. Держи за меня кулаки! | En enero. ¡Cruza los dedos por mí!
+A: Ни пуха ни пера! | ¡Mucha suerte!
+B: К чёрту! | ¡Al diablo!
+
+## d_hotel | B1 | Проблема в гостинице | A problem at the hotel | Complaining politely
+A: Добрый вечер. Извините за беспокойство, у меня проблема с номером. | Buenas noches. Perdone la molestia, tengo un problema con la habitación.
+B: Добрый вечер. Что случилось? | Buenas noches. ¿Qué ha pasado?
+A: В ду́ше нет горячей воды́, и кондиционер не работает. | No hay agua caliente en la ducha y el aire acondicionado no funciona.
+B: Приношу извинения. Какой у вас номер? | Le pido disculpas. ¿Qué habitación tiene?
+A: Триста двенадцатый. Я заплатил за три ночи. | La trescientos doce. He pagado tres noches.
+B: Сейчас я отправлю к вам ма́стера. | Ahora mismo le mando a un técnico.
+A: Честно говоря, я бы предпочёл другой номер, уже поздно. | La verdad, preferiría otra habitación, ya es tarde.
+B: Понимаю вас. Есть свободный номер на пятом этаже, с видом на реку. | Lo entiendo. Hay una habitación libre en la quinta planta, con vistas al río.
+A: Нужно ли доплачивать? | ¿Hay que pagar un suplemento?
+B: Нет, это за наш счёт. И завтрак тоже. | No, corre de nuestra cuenta. Y el desayuno también.
+A: Спасибо, это очень любезно с вашей стороны. | Gracias, es muy amable por su parte.
+
+## d_film | B1 | Спор о фильме | Arguing about a film | Opinions, comparing, disagreeing
+A: Ну как тебе фильм? | Bueno, ¿qué te ha parecido la película?
+B: Если честно, я ожидал большего. | Si te soy sincero, esperaba más.
+A: Серьёзно? А по-моему, это лучший фильм года. | ¿En serio? Pues en mi opinión es la mejor película del año.
+B: Он красивый, но слишком длинный. Я чуть не уснул. | Es bonita, pero demasiado larga. Por poco me duermo.
+A: Зато какая музыка! И актёры играют прекрасно. | ¡Pero qué música! Y los actores están estupendos.
+B: С музыкой я согласен. Но конец мне непонятен. | En lo de la música estoy de acuerdo. Pero el final no lo entiendo.
+A: Дело в том, что режиссёр оставил его открытым. | Es que el director lo dejó abierto.
+B: Мне кажется, он просто не знал, чем закончить. | Me parece que simplemente no sabía cómo terminar.
+A: Ты невозможный! Тебе вообще что-нибудь нравится? | ¡Eres imposible! ¿A ti te gusta algo?
+B: Конечно. Попкорн был замечательный. | Claro. Las palomitas estaban estupendas.
+
+## d_perfume | B1 | В парфюмерном магазине | In a perfume shop | Describing smells, asking for advice
+A: Добрый день! Ищете что-нибудь особенное? | ¡Buenos días! ¿Busca algo especial?
+B: Да, я ищу аромат для подарка. Что-нибудь тёплое, но не сладкое. | Sí, busco una fragancia para regalar. Algo cálido, pero no dulce.
+A: Понятно. Человек любит дерево или цветы? | Entiendo. ¿A la persona le gustan las maderas o las flores?
+B: Скорее дерево. И чтобы пахло зимой, а не летом. | Más bien las maderas. Y que huela a invierno y no a verano.
+A: Попробуйте этот. Кедр, ладан и немного дыма. | Pruebe este. Cedro, incienso y un poco de humo.
+B: Интересно. А что останется через два часа? | Interesante. ¿Y qué quedará a las dos horas?
+A: Дым исчезнет, а кедр станет мягче. Нанесите на кожу и погуляйте. | El humo desaparecerá y el cedro se volverá más suave. Póngaselo en la piel y dese una vuelta.
+B: Хорошая идея. На бумаге он совсем другой. | Buena idea. En el papel es completamente distinto.
+A: Конечно, каждая кожа рассказывает свою историю. | Claro, cada piel cuenta su propia historia.
+B: Красиво сказано. Я вернусь через час. | Muy bien dicho. Volveré dentro de una hora.

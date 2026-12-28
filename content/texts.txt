@@ -1,0 +1,352 @@
+## room | A1 | Моя комната | My room | Where things are: the prepositional
+Это моя комната. | Esta es mi habitación.
+Она маленькая, но очень светлая. | Es pequeña, pero muy luminosa.
+В комнате одно большое окно. | En la habitación hay una ventana grande.
+У окна́ стои́т мой стол. | Junto a la ventana está mi mesa.
+На столе лежат книги, тетради и ручки. | En la mesa hay libros, cuadernos y bolígrafos.
+Там же стои́т компьютер. | Allí mismo está el ordenador.
+Слева в углу́ стои́т шкаф. | A la izquierda, en el rincón, está el armario.
+В шкафу́ висит моя одежда. | En el armario cuelga mi ropa.
+На стене висит карта России. | En la pared cuelga un mapa de Rusia.
+Каждый вечер я смотрю на карту и учу города. | Todas las noches miro el mapa y aprendo ciudades.
+На кровати лежит мой кот. | En la cama está tumbado mi gato.
+Он думает, что это его комната. | Piensa que esta es su habitación.
+? Где стои́т шкаф? | В углу́ | У окна́ | На столе
+? Что висит на стене? | Карта | Часы | Зеркало
+? Кто лежит на кровати? | Кот | Брат | Никто
+
+## family | A1 | Семья Кузнецовых | The Kuznetsov family | People, jobs, ages
+Это семья Кузнецовых. | Esta es la familia Kuznetsov.
+Они живут в Туле, недалеко от Москвы. | Viven en Tula, cerca de Moscú.
+Сергей Иванович — врач, он работает в больнице. | Serguéi Ivánovich es médico, trabaja en un hospital.
+Его жена Елена — учительница. | Su mujer Elena es profesora.
+Она преподаёт историю в школе. | Enseña historia en un colegio.
+У них двое детей: сын и дочь. | Tienen dos hijos: un hijo y una hija.
+Сына зовут Дима, ему двадцать лет. | El hijo se llama Dima, tiene veinte años.
+Он студент и живёт в Москве. | Es estudiante y vive en Moscú.
+Дочь зовут Аня, ей двенадцать лет. | La hija se llama Ania, tiene doce años.
+Аня ходит в школу и играет на пианино. | Ania va al colegio y toca el piano.
+Ещё с ними живёт бабушка. | Con ellos vive también la abuela.
+Она всё знает и вкусно готовит. | Lo sabe todo y cocina muy bien.
+? Где работает Сергей Иванович? | В больнице | В школе | В банке
+? Сколько лет Диме? | Двадцать | Двенадцать | Тридцать
+? Кто живёт с ними? | Бабушка | Дедушка | Собака
+
+## day | A1 | Обычный день Кати | An ordinary day for Katya | Everyday verbs and the clock
+Катя встаёт в семь часов. | Katia se levanta a las siete.
+Она умывается, одевается и завтракает. | Se lava, se viste y desayuna.
+На завтрак она ест кашу и пьёт чай. | Para desayunar toma gachas y té.
+В восемь часов она едет в университет на метро. | A las ocho va a la universidad en metro.
+В метро Катя читает или слушает музыку. | En el metro Katia lee o escucha música.
+Занятия начинаются в девять. | Las clases empiezan a las nueve.
+В час она обедает в столовой с друзьями. | A la una come en el comedor con sus amigos.
+После занятий она идёт в библиотеку. | Después de clase va a la biblioteca.
+Вечером Катя готовит ужин и звонит маме. | Por la noche Katia prepara la cena y llama a su madre.
+Потом она смотрит сериал. | Después ve una serie.
+В одиннадцать она ложится спать. | A las once se acuesta.
+В субботу всё по-другому: она спит до десяти! | El sábado todo es distinto: ¡duerme hasta las diez!
+? Как Катя едет в университет? | На метро | На автобусе | Пешком
+? Что она делает после занятий? | Идёт в библиотеку | Идёт домой | Идёт в кино
+? Кому она звонит вечером? | Маме | Подруге | Брату
+
+## cafe | A1 | Борщ без сметаны | Borsch without sour cream | Ordering: accusative and genitive
+Пабло первый раз в Москве. | Pablo está en Moscú por primera vez.
+Он хочет есть и ищет кафе. | Tiene hambre y busca una cafetería.
+На углу́ он видит маленькое кафе. | En la esquina ve una cafetería pequeña.
+Он входит, садится и читает меню. | Entra, se sienta y lee la carta.
+Меню на русском языке, и он понимает не всё. | La carta está en ruso y no lo entiende todo.
+«Здравствуйте! Что вы будете?» — спрашивает официантка. | «¡Hola! ¿Qué va a tomar?», pregunta la camarera.
+«Борщ, пожалуйста, но без сметаны», — говорит Пабло. | «Borsch, por favor, pero sin nata», dice Pablo.
+Официантка смотрит на него очень серьёзно. | La camarera lo mira muy seria.
+«Молодой человек, борщ без сметаны — это не борщ». | «Joven, el borsch sin nata no es borsch».
+Пабло думает минуту и говорит: «Хорошо, со сметаной». | Pablo lo piensa un minuto y dice: «Vale, con nata».
+Через десять минут он понимает, что она права́. | A los diez minutos entiende que ella tiene razón.
+Он заказывает ещё одну тарелку. | Pide otro plato más.
+? Что ищет Пабло? | Кафе | Метро | Гостиницу
+? Какой борщ он хочет сначала? | Без сметаны | Со сметаной | Без мяса
+? Что он делает потом? | Заказывает ещё борщ | Уходит | Пьёт чай
+
+## weekend | A1 | Выходные в Петербурге | A weekend in Petersburg | The past tense
+В прошлые выходные мы были в Петербурге. | El fin de semana pasado estuvimos en San Petersburgo.
+Мы приехали в субботу утром на поезде. | Llegamos el sábado por la mañana en tren.
+Погода была́ плохая: шёл дождь, и было холодно. | Hacía mal tiempo: llovía y hacía frío.
+Но мы не хотели сидеть в гостинице. | Pero no queríamos quedarnos en el hotel.
+Сначала мы пошли в Эрмитаж. | Primero fuimos al Hermitage.
+Там было очень много людей. | Allí había muchísima gente.
+Мы ходили по музею пять часов и очень устали. | Estuvimos cinco horas andando por el museo y nos cansamos mucho.
+Потом мы пили кофе в маленьком кафе. | Después tomamos café en una cafetería pequeña.
+Вечером дождь закончился, и мы гуляли по городу. | Por la noche dejó de llover y paseamos por la ciudad.
+Я сделал много фотографий. | Hice muchas fotos.
+В воскресенье мы вернулись домой. | El domingo volvimos a casa.
+Мне понравился этот город, даже в дождь. | Me gustó esta ciudad, incluso con lluvia.
+? Как они приехали? | На поезде | На самолёте | На машине
+? Сколько времени они были в музее? | Пять часов | Два часа | Весь день
+? Какая была́ погода утром? | Шёл дождь | Было солнце | Шёл снег
+
+## letter | A1 | Письмо другу | A letter to a friend | Seasons, weather, plans
+Привет, Марко! | ¡Hola, Marco!
+Как твои дела? Что нового? | ¿Qué tal estás? ¿Qué hay de nuevo?
+У меня всё хорошо. | A mí me va todo bien.
+В Москве уже зима. | En Moscú ya es invierno.
+Каждый день идёт снег, и вечером очень красиво. | Todos los días nieva y por la noche es muy bonito.
+Вчера было минус пятнадцать! | ¡Ayer hubo quince grados bajo cero!
+Я купил шапку, шарф и тёплые ботинки. | Me he comprado un gorro, una bufanda y unas botas de abrigo.
+На следующей неделе у нас экзамены. | La semana que viene tenemos exámenes.
+Я много занимаюсь и мало сплю. | Estudio mucho y duermo poco.
+Зато летом я приеду к тебе в Рим! | ¡Pero en verano iré a verte a Roma!
+Мы будем купаться, есть пиццу и ничего не делать. | Nos bañaremos, comeremos pizza y no haremos nada.
+Пиши! Обнимаю, Дима | ¡Escribe! Un abrazo, Dima
+? Какое сейчас время года? | Зима | Лето | Осень
+? Что купил Дима? | Шапку, шарф и ботинки | Билет в Рим | Пиццу
+? Куда он поедет летом? | В Рим | В Мадрид | Никуда
+
+## key | A2 | Потерянный ключ | The lost key | Где and куда, finished actions
+Вчера вечером Антон пришёл домой и не нашёл ключ. | Anoche Antón llegó a casa y no encontró la llave.
+Он посмотрел в карманах, потом в рюкзаке. | Miró en los bolsillos y luego en la mochila.
+Ключа нигде не́ было. | La llave no estaba en ninguna parte.
+Антон вспомнил, что утром положил его на стол. | Antón recordó que por la mañana la había puesto en la mesa.
+Значит, ключ лежал до́ма, а он стоял на улице. | O sea, la llave estaba en casa y él, en la calle.
+Он позвонил брату, но брат не ответил. | Llamó a su hermano, pero no contestó.
+Тогда он пошёл к соседке, Нине Петровне. | Entonces fue a casa de la vecina, Nina Petrovna.
+Она налила ему чаю и достала из шкафа пирог. | Ella le sirvió té y sacó un pastel del armario.
+Они разговаривали два часа. | Estuvieron dos horas hablando.
+Наконец пришёл брат и открыл дверь. | Por fin llegó su hermano y abrió la puerta.
+Ключ действительно лежал на столе. | La llave estaba, en efecto, en la mesa.
+«Знаешь, — сказал Антон, — завтра я опять забуду ключ». | «¿Sabes? —dijo Antón—, mañana volveré a olvidarme la llave».
+? Где был ключ? | До́ма на столе | В рюкзаке | У соседки
+? Почему он пошёл к соседке? | Он не мог войти домой | Он хотел пирог | Она его позвала
+? Почему Антон хочет опять забыть ключ? | Ему понравилось в гостях | Он не любит брата | Он потерял работу
+
+## dacha | A2 | На даче | At the dacha | Family, food, putting and lying
+Почти у каждой русской семьи есть дача или друзья с дачей. | Casi toda familia rusa tiene una dacha o amigos con dacha.
+Дача — это маленький дом за городом. | Una dacha es una casita fuera de la ciudad.
+Весной и летом люди ездят туда на выходные. | En primavera y verano la gente va allí los fines de semana.
+Одни отдыхают, другие работают в огороде. | Unos descansan, otros trabajan en el huerto.
+Мой дедушка сажает картошку, огурцы и помидоры. | Mi abuelo planta patatas, pepinos y tomates.
+Бабушка варит варенье из ягод. | La abuela hace mermelada de bayas.
+Дети купаются в реке и ходят в лес за грибами. | Los niños se bañan en el río y van al bosque a por setas.
+Вечером все собираются на веранде. | Por la noche todos se reúnen en el porche.
+На стол ставят самовар и кладут пироги. | En la mesa ponen el samovar y las empanadas.
+Папа жарит шашлык и никому не разрешает помогать. | Papá asa los pinchos y no deja que nadie ayude.
+В воскресенье вечером все едут домой, и на дорогах большие пробки. | El domingo por la noche todos vuelven a casa y hay grandes atascos.
+Дедушка в город не едет: он говорит, что в городе скучно. | El abuelo no va a la ciudad: dice que en la ciudad se aburre.
+? Что такое дача? | Дом за городом | Большая квартира | Ресторан
+? Что делает бабушка? | Варит варенье | Жарит шашлык | Купается
+? Почему дедушка остаётся? | В городе ему скучно | Он болеет | У него нет машины
+
+## train | A2 | Семь дней в поезде | Seven days on a train | Numbers, time, distance
+Самая длинная железная дорога в мире идёт из Москвы во Владивосток. | La línea de tren más larga del mundo va de Moscú a Vladivostok.
+Её длина — больше девяти тысяч километров. | Mide más de nueve mil kilómetros.
+Поезд едет почти неделю. | El tren tarda casi una semana.
+За это время часы нужно менять много раз: разница с Москвой — семь часов. | En ese tiempo hay que cambiar el reloj muchas veces: la diferencia con Moscú es de siete horas.
+В вагоне люди быстро знакомятся. | En el vagón la gente se conoce enseguida.
+Сосед угощает вас курицей, вы его — шоколадом. | El vecino le invita a pollo y usted a él, a chocolate.
+Проводница приносит чай в стаканах. | La revisora trae té en vasos.
+За окном лес, потом степь, потом снова лес. | Por la ventana se ve bosque, luego estepa, luego otra vez bosque.
+На больших станциях поезд стои́т двадцать или тридцать минут. | En las estaciones grandes el tren para veinte o treinta minutos.
+Можно выйти, купить пирожки и поговорить с местными. | Se puede salir, comprar empanadillas y hablar con la gente de allí.
+На пятый день вы уже говорите по-русски лучше. | Al quinto día ya habla usted mejor ruso.
+Это, наверное, самый медленный урок русского в мире. | Es, probablemente, la clase de ruso más lenta del mundo.
+? Сколько времени едет поезд? | Почти неделю | Два дня | Месяц
+? Что приносит проводница? | Чай | Курицу | Шоколад
+? Где можно купить пирожки? | На станциях | В Москве | В лесу
+
+## newyear | A2 | Главный праздник года | The biggest night of the year | Customs, instrumental, wishes
+В России главный зимний праздник — Новый год, а не Рождество. | En Rusia la gran fiesta de invierno es el Año Nuevo, no la Navidad.
+Рождество тоже есть, но оно седьмого января. | También hay Navidad, pero es el siete de enero.
+Тридцать первого декабря все готовят праздничный стол. | El treinta y uno de diciembre todos preparan una mesa de fiesta.
+На столе обязательно стои́т салат оливье. | En la mesa no puede faltar la ensaladilla olivier.
+Мандарины пахнут так, что праздник чувствуют даже соседи. | Las mandarinas huelen tanto que hasta los vecinos notan la fiesta.
+Подарки приносит Дед Мороз вместе с внучкой, Снегурочкой. | Los regalos los trae el Abuelo Frío junto con su nieta, Snegúrochka.
+По телевизору показывают старые комедии, и все знают их наизусть. | En la tele ponen comedias antiguas y todos se las saben de memoria.
+В полночь бьют часы на Кремле, и все загадывают желание. | A medianoche suenan las campanadas del Kremlin y todos piden un deseo.
+Потом люди поздравляют друг друга: «С Новым годом! С новым счастьем!» | Después la gente se felicita: «¡Feliz Año Nuevo! ¡Nueva felicidad!»
+Многие гуляют до утра. | Muchos están de fiesta hasta la mañana.
+А тринадцатого января празднуют ещё и старый Новый год. | Y el trece de enero celebran además el Año Nuevo viejo.
+Так что праздник можно повторить. | Así que la fiesta se puede repetir.
+? Когда в России Рождество? | Седьмого января | Двадцать пятого декабря | Первого января
+? Кто приносит подарки? | Дед Мороз | Родители | Соседи
+? Что все делают в полночь? | Загадывают желание | Ложатся спать | Звонят врачу
+
+## smile | A2 | Почему они не улыбаются? | Why don’t they smile? | Because, therefore, when
+Многие туристы спрашивают, почему русские на улице не улыбаются. | Muchos turistas preguntan por qué los rusos no sonríen por la calle.
+Они думают, что люди злые или у них проблемы. | Piensan que la gente está enfadada o tiene problemas.
+На самом деле всё проще. | En realidad es más sencillo.
+В России улыбка — это не просто вежливость. | En Rusia la sonrisa no es solo cortesía.
+Улыбаются друзьям, детям и тем, кто нравится. | Se sonríe a los amigos, a los niños y a quien te gusta.
+Если незнакомый человек улыбается без причины, это странно. | Si un desconocido sonríe sin motivo, resulta raro.
+Есть даже пословица: «Смех без причины — признак дурачины». | Hay hasta un refrán: «Risa sin causa, señal de necedad».
+Зато до́ма, за столом, всё меняется. | En cambio, en casa, a la mesa, todo cambia.
+Те же люди шутят, смеются и обнимают гостей. | Esas mismas personas bromean, ríen y abrazan a los invitados.
+Поэтому если русский вам улыбнулся, он правда рад. | Por eso, si un ruso le ha sonreído, es que se alegra de verdad.
+? Кому обычно улыбаются в России? | Друзьям и детям | Всем | Никому
+? Где всё меняется? | До́ма за столом | На улице | В метро
+? Что значит улыбка русского? | Он правда рад | Он вежливый | Ему холодно
+
+## guests | A2 | Пять правил гостя | Five rules for a guest | Must, mustn’t, bring, take off
+Вас пригласили в гости к русской семье? | ¿Le han invitado a casa de una familia rusa?
+Вот пять простых правил. | Aquí van cinco reglas sencillas.
+Первое: никогда не приходите с пустыми руками. | La primera: nunca vaya con las manos vacías.
+Можно принести торт, конфеты, вино или цветы. | Se puede llevar una tarta, bombones, vino o flores.
+Цветов должно быть нечётное число: три, пять или семь. | Las flores tienen que ser en número impar: tres, cinco o siete.
+Чётное число цветов носят только на кладбище. | Un número par de flores solo se lleva al cementerio.
+Второе: снимайте обувь в коридоре, вам дадут тапочки. | La segunda: quítese los zapatos en la entrada, le darán zapatillas.
+Третье: не здоровайтесь через порог, это плохая примета. | La tercera: no salude por encima del umbral, trae mala suerte.
+Четвёртое: не отказывайтесь от еды сразу, хозяйка старалась. | La cuarta: no rechace la comida enseguida, la anfitriona se ha esforzado.
+Пятое: скажите хотя бы один тост. | La quinta: haga al menos un brindis.
+Даже самый короткий тост на русском запомнят надолго. | Hasta el brindis más corto en ruso lo recordarán mucho tiempo.
+А когда вы захотите уйти, вас остановят и нальют ещё чаю. | Y cuando quiera irse, lo pararán y le servirán más té.
+? Сколько цветов можно подарить? | Пять | Четыре | Шесть
+? Что делают с обувью? | Снимают в коридоре | Не снимают | Моют
+? Почему нельзя сразу отказываться от еды? | Хозяйка старалась | Это невкусно | Это дорого
+
+## mendeleev | A2 | Сон химика | The chemist’s dream | Past tense and case endings, with chemistry
+Дмитрий Менделеев родился в Сибири, в городе Тобольске. | Dmitri Mendeléiev nació en Siberia, en la ciudad de Tobolsk.
+Он был последним ребёнком в очень большой семье. | Era el hijo menor de una familia muy numerosa.
+В молодости он писал учебник по химии для студентов. | De joven escribía un libro de química para sus estudiantes.
+Элементов было уже больше шестидесяти, но порядка не́ было. | Ya había más de sesenta elementos, pero no había orden.
+Менделеев написал название и вес каждого элемента на карточке. | Mendeléiev escribió el nombre y el peso de cada elemento en una tarjeta.
+Он долго раскладывал эти карточки на столе, как пасьянс. | Estuvo mucho tiempo colocando esas tarjetas en la mesa, como un solitario.
+По легенде, он уснул и увидел таблицу во сне. | Según la leyenda, se durmió y vio la tabla en sueños.
+Сам он говорил, что думал о ней почти двадцать лет. | Él mismo decía que llevaba casi veinte años pensando en ella.
+Самое интересное — пустые места в таблице. | Lo más interesante son los huecos de la tabla.
+Менделеев предсказал элементы, которых ещё никто не видел. | Mendeléiev predijo elementos que nadie había visto todavía.
+Через несколько лет учёные нашли галлий, и всё совпало. | Unos años después los científicos encontraron el galio y todo encajó.
+В России эту таблицу называют таблицей Менделеева. | En Rusia esta tabla se llama la tabla de Mendeléiev.
+? Где родился Менделеев? | В Сибири | В Москве | В Петербурге
+? Что он писал на карточках? | Название и вес элементов | Пи́сьма студентам | Свои сны
+? Почему в таблице были пустые места? | Элементы ещё не нашли | Он забыл элементы | Не хватило карточек
+
+## banya | B1 | С лёгким паром! | In the banya | Doing one thing after another
+Чтобы понять Россию, надо сходить в баню. | Para entender Rusia hay que ir a la banya.
+Это не просто место, где моются. | No es solo un sitio para lavarse.
+Туда ходят с друзьями, чтобы отдохнуть и поговорить о жизни. | Se va con amigos, para descansar y hablar de la vida.
+Сначала надо раздеться, принять душ и надеть шапку. | Primero hay que desvestirse, ducharse y ponerse un gorro.
+Да, шапку: она защищает голову от жа́ра. | Sí, un gorro: protege la cabeza del calor.
+Потом все идут в парную, где температура может быть выше восьмидесяти градусов. | Luego todos entran en la sala de vapor, donde puede haber más de ochenta grados.
+Там сидят минут пять или десять, а потом выходят. | Allí se está unos cinco o diez minutos y luego se sale.
+Самые смелые прыгают в холодную воду или даже в снег. | Los más valientes saltan al agua fría o incluso a la nieve.
+Берёзовым веником бьют по спине, но это не больно, а приятно. | Con un ramo de abedul se dan golpes en la espalda, pero no duele, es agradable.
+После бани пьют чай и никуда не спешат. | Después de la banya se bebe té y nadie tiene prisa.
+Тому, кто вышел из бани, говорят: «С лёгким паром!» | A quien sale de la banya se le dice: «¡Que haya sentado bien el vapor!»
+Если вас пригласили в баню, значит, вас считают своим. | Si le han invitado a la banya, es que le consideran de los suyos.
+? Зачем надевают шапку? | Чтобы защитить голову | Чтобы было красиво | Потому что холодно
+? Что делают после парной самые смелые? | Прыгают в снег | Спят | Идут домой
+? Что говорят после бани? | «С лёгким паром!» | «Приятного аппетита!» | «Будь здоров!»
+
+## metro | B1 | Дворцы под землёй | Palaces underground | Passives, dates, big numbers
+Московское метро открыли в тысяча девятьсот тридцать пятом году́. | El metro de Moscú se inauguró en mil novecientos treinta y cinco.
+Тогда в нём было всего тринадцать станций. | Entonces solo tenía trece estaciones.
+Сегодня их больше двухсот, и новые открываются почти каждый год. | Hoy hay más de doscientas y casi todos los años se abren nuevas.
+Старые станции похожи на дворцы: мрамор, люстры, мозаика. | Las estaciones antiguas parecen palacios: mármol, lámparas, mosaicos.
+На станции «Площадь Революции» стоят бронзовые фигуры людей и животных. | En la estación «Plaza de la Revolución» hay figuras de bronce de personas y animales.
+Есть примета: перед экзаменом нужно потереть нос бронзовой собаки. | Hay una superstición: antes de un examen hay que frotar la nariz del perro de bronce.
+Поэтому нос у неё золотой и блестящий. | Por eso tiene la nariz dorada y brillante.
+Во время войны в метро прятались от бомб, там работала даже библиотека. | Durante la guerra la gente se refugiaba en el metro de las bombas, y funcionaba hasta una biblioteca.
+По голосу в вагоне можно понять, куда едет поезд. | Por la voz del vagón se puede saber hacia dónde va el tren.
+Если говорит мужчина, вы едете в центр, если женщина — из центра. | Si habla un hombre, va usted hacia el centro; si habla una mujer, sale del centro.
+Поезда приходят очень часто, поэтому бежать не нужно. | Los trenes pasan muy a menudo, así que no hace falta correr.
+Но москвичи всё равно бегут. | Pero los moscovitas corren igualmente.
+? Сколько станций было сначала? | Тринадцать | Тридцать | Двести
+? Почему нос собаки блестит? | Его трогают на удачу | Он новый | Его моют
+? Когда говорит женский голос? | Когда поезд едет из центра | Когда поезд едет в центр | Ночью
+
+## baikal | B1 | Озеро, которое похоже на море | A lake like a sea | Comparing, который
+Байкал — самое глубокое озеро на Земле. | El Baikal es el lago más profundo de la Tierra.
+Его глубина — больше полутора километров. | Tiene más de un kilómetro y medio de profundidad.
+В нём примерно пятая часть всей пресной воды́ мира. | Contiene alrededor de una quinta parte del agua dulce del mundo.
+Вода такая чистая, что дно видно на глубине сорока метров. | El agua es tan limpia que el fondo se ve a cuarenta metros.
+Местные жители называют Байкал морем и обижаются, если вы говорите «озеро». | La gente de allí llama mar al Baikal y se ofende si uno dice «lago».
+Зимой он замерзает, и по льду ездят машины. | En invierno se hiela y por el hielo circulan coches.
+Лёд прозрачный, как стекло, и иногда громко трещит. | El hielo es transparente como el cristal y a veces cruje con fuerza.
+Здесь живёт нерпа — тюлень, который живёт только в пресной воде. | Aquí vive la nerpa, una foca que solo vive en agua dulce.
+Никто точно не знает, как она сюда попала. | Nadie sabe con certeza cómo llegó hasta aquí.
+Говорят, что если искупаться в Байкале, станешь моложе. | Dicen que, si te bañas en el Baikal, rejuveneces.
+Вода даже летом очень холодная, поэтому молодеют быстро. | El agua está muy fría incluso en verano, así que se rejuvenece deprisa.
+? Почему Байкал особенный? | Он самый глубокий | Он самый тёплый | Он самый маленький
+? Что происходит зимой? | По льду ездят машины | Вода исчезает | Все купаются
+? Кто такая нерпа? | Тюлень | Рыба | Птица
+
+## neighbour | B1 | Сосед сверху | The neighbour upstairs | Aspect in a story
+Каждую ночь ровно в двенадцать сосед сверху ронял на пол ботинок. | Todas las noches, a las doce en punto, el vecino de arriba dejaba caer un zapato al suelo.
+Через минуту падал второй, и только потом становилось тихо. | Al minuto caía el segundo, y solo entonces se hacía el silencio.
+Я терпел месяц, потом поднялся к нему и вежливо всё объяснил. | Aguanté un mes; luego subí a su casa y se lo expliqué todo con educación.
+Сосед покраснел, извинился и пообещал быть тише. | El vecino se puso rojo, se disculpó y prometió hacer menos ruido.
+В ту же ночь я лёг и стал ждать. | Esa misma noche me acosté y me puse a esperar.
+В двенадцать, как всегда, упал ботинок. | A las doce, como siempre, cayó un zapato.
+Я ждал второго минуту, пять минут, полчаса. | Esperé el segundo un minuto, cinco minutos, media hora.
+Второй не падал. | El segundo no caía.
+Я не мог уснуть, смотрел в потолок и слушал тишину. | No podía dormirme, miraba al techo y escuchaba el silencio.
+В три часа ночи я не выдержал, поднялся и постучал. | A las tres de la madrugada no aguanté más, subí y llamé a la puerta.
+Сосед открыл дверь сонный и испуганный. | El vecino abrió la puerta, dormido y asustado.
+«Пожалуйста, — сказал я, — бросьте уже второй ботинок!» | «Por favor —le dije—, ¡tire ya el segundo zapato!»
+Он помолчал и ответил: «Я вспомнил про вас и поставил его тихо». | Se quedó callado y contestó: «Me acordé de usted y lo dejé con cuidado».
+? Почему рассказчик пошёл к соседу первый раз? | Его будил шум | Он потерял ботинок | Он хотел познакомиться
+? Почему он не мог уснуть? | Он ждал второй ботинок | Было жарко | Играла музыка
+? Что сделал сосед со вторым ботинком? | Тихо поставил | Бросил | Надел
+
+## scent | B1 | Как создают духи | How a perfume is made | Verbs of making, order of events
+Духи — это химия, которая притворяется магией. | Un perfume es química que se hace pasar por magia.
+Парфюмер начинает не с цветов, а с идеи. | El perfumista no empieza por las flores, sino por una idea.
+Он представляет себе место, человека или время года. | Se imagina un lugar, una persona o una estación del año.
+Потом он выбирает вещества, которые будут рассказывать эту историю. | Después elige las sustancias que contarán esa historia.
+Верхние ноты чувствуются сразу, но быстро исчезают. | Las notas de salida se perciben enseguida, pero desaparecen rápido.
+Это обычно лимон, апельсин или травы. | Suelen ser limón, naranja o hierbas.
+Ноты сердца появляются через несколько минут: роза, жасмин, сирень. | Las notas de corazón aparecen a los pocos minutos: rosa, jazmín, lila.
+Базовые ноты самые тяжёлые и живут на коже много часов. | Las notas de fondo son las más pesadas y viven en la piel muchas horas.
+Это дерево, ваниль, мускус, ладан. | Son madera, vainilla, almizcle, incienso.
+Каждую формулу проверяют десятки раз и меняют по одной капле. | Cada fórmula se prueba decenas de veces y se cambia gota a gota.
+Готовую смесь растворяют в спирте и оставляют отдыхать на несколько недель. | La mezcla lista se disuelve en alcohol y se deja reposar varias semanas.
+Нельзя спешить: духи, как и вино, должны созреть. | No hay que tener prisa: el perfume, como el vino, tiene que madurar.
+? С чего начинает парфюмер? | С идеи | С цветов | Со спирта
+? Какие ноты живут дольше всего? | Базовые | Верхние | Ноты сердца
+? Почему нельзя спешить? | Духи должны созреть | Это дорого | Нет спирта
+
+## duel | B2 | Последняя дуэль | The last duel | Participles, gerunds, complex sentences
+Александр Пушкин считается создателем современного русского языка. | A Alexandr Pushkin se le considera el creador de la lengua rusa moderna.
+Его стихи русские дети учат наизусть, ещё не умея читать. | Los niños rusos aprenden sus poemas de memoria antes de saber leer.
+Жизнь его закончилась в тридцать семь лет, на дуэли. | Su vida terminó a los treinta y siete años, en un duelo.
+Противником был французский офицер Жорж Дантес, ухаживавший за женой поэта. | El rival era el oficial francés Georges d’Anthès, que cortejaba a la mujer del poeta.
+Получив оскорбительное анонимное письмо, Пушкин решил защитить честь семьи. | Tras recibir una carta anónima insultante, Pushkin decidió defender el honor de la familia.
+Они встретились зимой у Чёрной речки, недалеко от Петербурга. | Se encontraron en invierno junto al Río Negro, cerca de San Petersburgo.
+Дантес выстрелил первым, и поэт был смертельно ранен. | D’Anthès disparó primero y el poeta quedó herido de muerte.
+Упав в снег, Пушкин всё же сумел ответить и ранил противника в руку. | Caído en la nieve, Pushkin aún pudo responder e hirió a su rival en el brazo.
+Он прожил ещё два дня, прощаясь с друзьями и книгами. | Vivió dos días más, despidiéndose de sus amigos y de sus libros.
+Перед его домом собирались толпы людей, ожидавших новостей. | Delante de su casa se juntaban multitudes que esperaban noticias.
+Боясь беспорядков, власти увезли тело ночью. | Por miedo a los disturbios, las autoridades se llevaron el cuerpo de noche.
+С тех пор в России говорят: «Кто это сделает — Пушкин?» | Desde entonces en Rusia se dice: «¿Y quién lo va a hacer? ¿Pushkin?»
+? Почему состоялась дуэль? | Пушкин защищал честь семьи | Спор из-за денег | Из-за стихов
+? Кто выстрелил первым? | Дантес | Пушкин | Никто
+? Почему тело увезли ночью? | Власти боялись беспорядков | Было холодно | Так хотел Пушкин
+
+## forget | B2 | Почему мы забываем слова́ | Why we forget words | Argument and explanation
+Немецкий психолог Герман Эббингауз провёл странный эксперимент на самом себе. | El psicólogo alemán Hermann Ebbinghaus hizo un extraño experimento consigo mismo.
+Он учил наизусть бессмысленные слоги и проверял, сколько помнит через час, день и неделю. | Aprendía de memoria sílabas sin sentido y comprobaba cuántas recordaba al cabo de una hora, un día y una semana.
+Оказалось, что большая часть исчезает в первые же часы. | Resultó que la mayor parte desaparece en las primeras horas.
+Однако каждое повторение делает память крепче, а забывание — медленнее. | Sin embargo, cada repaso hace la memoria más fuerte y el olvido, más lento.
+Главное — повторять не много, а вовремя. | Lo importante no es repasar mucho, sino a tiempo.
+Лучше всего вспоминать слово именно тогда, когда вы почти его забыли. | Lo mejor es recordar una palabra justo cuando casi se ha olvidado.
+Это неприятно, потому что кажется, будто вы ничего не знаете. | Es desagradable, porque parece que uno no sabe nada.
+На самом деле именно это усилие и есть обучение. | En realidad, justamente ese esfuerzo es aprender.
+Перечитывать список легко, но почти бесполезно. | Releer una lista es fácil, pero casi inútil.
+Поэтому не расстраивайтесь, если вчерашнее слово сегодня не вспоминается. | Por eso no se disguste si la palabra de ayer hoy no le viene.
+Забывать — это нормально, ненормально — не возвращаться. | Olvidar es normal; lo que no es normal es no volver.
+? Когда мы забываем больше всего? | В первые часы | Через год | Никогда
+? Когда лучше повторять слово? | Когда почти забыли | Сразу десять раз | Перед сном
+? Что почти бесполезно? | Перечитывать список | Вспоминать | Повторять вовремя
+
+## smell | B2 | Запах, который открывает дверь | The smell that opens a door | Abstract words and long sentences
+Иногда достаточно одного вдоха, чтобы вернуться на двадцать лет назад. | A veces basta una inspiración para volver veinte años atrás.
+Запах мандаринов — и вы снова ребёнок, стоящий у новогодней ёлки. | El olor de las mandarinas, y vuelve a ser un niño delante del árbol de Año Nuevo.
+Учёные объясняют это строением мозга. | Los científicos lo explican por la estructura del cerebro.
+Сигнал от запаха почти сразу попадает туда, где живут эмоции и воспоминания. | La señal del olor llega casi enseguida al lugar donde viven las emociones y los recuerdos.
+Зрению и слуху приходится идти более длинной дорогой. | La vista y el oído tienen que recorrer un camino más largo.
+Поэтому картинку мы узнаём, а запах — переживаем. | Por eso una imagen la reconocemos y un olor lo vivimos.
+При этом описать запах словами удивительно трудно. | Al mismo tiempo, describir un olor con palabras es asombrosamente difícil.
+Мы говорим «пахнет морем», «пахнет дождём», то есть называем источник, а не сам запах. | Decimos «huele a mar», «huele a lluvia», es decir, nombramos la fuente y no el olor en sí.
+Хороший парфюмер пользуется этим, создавая истории без единого сло́ва. | Un buen perfumista se aprovecha de ello y crea historias sin una sola palabra.
+Может быть, именно поэтому любимые духи так трудно подарить другому. | Quizá por eso cuesta tanto regalarle a otro el perfume preferido.
+Ведь вместе с ними мы отдаём кусочек собственной памяти. | Al fin y al cabo, con él entregamos un trocito de nuestra propia memoria.
+? Почему запах так быстро вызывает эмоции? | Сигнал сразу идёт к эмоциям | Запах сильнее света | Мы часто нюхаем
+? Как мы обычно описываем запах? | Называем источник | Рисуем | Молчим
+? Почему трудно подарить любимые духи? | В них наша память | Они дорогие | Они быстро кончаются

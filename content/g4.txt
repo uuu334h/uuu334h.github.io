@@ -1,0 +1,591 @@
+## partit | A2 | Cases | Some tea, some bread | Чаю, хлеба
+R A portion of something goes in the genitive: выпить воды́, купить хлеба. The whole thing stays accusative: выпить всю воду. Tea has its own form: чаю.
+C gen
+S Spanish says “un poco de” or nothing. Russian puts the thing in the genitive when you mean some of it.
+x Купи хлеба! Дай мне воды́! | ¡Compra pan! ¡Dame agua!
+q Налей мне, пожалуйста, {вода>воды́}. | Échame agua, por favor.
+S Чай has a special form for a portion: чаю. It is what a host will ask you.
+x Хотите чаю? | ¿Quiere té?
+q Хочешь {чай>чаю}? | ¿Quieres té?
+S The same genitive follows words of quantity: кусок, бутылка, килограмм, немного, стакан.
+x кусок хлеба, бутылка вина́ | un trozo de pan, una botella de vino
+q Дайте килограмм {сахар>сахара}. | Deme un kilo de azúcar.
+-* Дай мне немного {деньги>денег}. | Dame un poco de dinero.
+-* Съешь ещё {суп>супа}! | ¡Come más sopa!
+-* Мы купили бутылку {вино>вина́}. | Compramos una botella de vino.
+- Выпей {молоко>молока}! | ¡Bebe leche!
+- Можно мне кусок {пирог>пирога}? | ¿Me das un trozo de pastel?
+- Он выпил стакан {сок>сока}. | Se bebió un vaso de zumo.
+- Купи {мясо>мяса} и рыбы. | Compra carne y pescado.
+- Ещё немного {салат>салата}? | ¿Un poco más de ensalada?
+- Мне, пожалуйста, полкило {сыр>сыра}. | Medio kilo de queso, por favor.
+
+## cond | B1 | Building sentences | Would | Бы
+R Not real: past tense + бы, and бы in both halves of the “if”. Real future: если + future.
+S Russian has one “would”. Add бы to the past tense. It covers iría and habría ido alike.
+x Я бы поехал в Россию. | Iría a Rusia.
+q Я бы {=выпил|пью|выпью} кофе. | Me tomaría un café.
+S When the “if” isn’t real, both halves take бы.
+x Если бы у меня было время, я бы учился больше. | Si tuviera tiempo, estudiaría más.
+q Если бы я {знать>знал}, я бы сказал. | Si lo supiera, lo diría.
+S It also makes requests polite: я хотел бы, вы не могли бы.
+x Я хотел бы заказать столик. | Querría reservar una mesa.
+q Вы не {мочь>могли́} бы мне помочь? | ¿Podría ayudarme?
+-* Если бы он {прийти>пришёл}, мы бы поговорили. | Si viniera, hablaríamos.
+-* Я {=хотел бы|хочу бы|хотеть бы} заказать такси. | Querría pedir un taxi.
+-* Если завтра {=будет|было бы|был} тепло, пойдём на пляж. | Si mañana hace buen tiempo, iremos a la playa.
+- На твоём месте я бы {=позвонил|позвоню|звоню} ей. | En tu lugar, la llamaría.
+- Если бы у меня {быть>были} деньги, я бы купил эту машину. | Si tuviera dinero, compraría este coche.
+- Что бы ты {сделать>сделал} на моём месте? | ¿Qué harías en mi lugar?
+- Без тебя я бы не {=сдал|сдам|сдаю} экзамен. | Sin ti no habría aprobado el examen.
+- Если бы не дождь, мы бы {пойти>пошли} гулять. | De no ser por la lluvia, habríamos salido a pasear.
+
+## chtoby | B1 | Building sentences | I want you to… | Чтобы
+R Same person: хочу + infinitive. Another person: хочу, чтобы + past form. Aim: чтобы + infinitive.
+S Where Spanish needs the subjunctive (quiero que vengas), Russian uses чтобы with the past form.
+x Я хочу уйти. Я хочу, чтобы ты ушёл. | Quiero irme. Quiero que te vayas.
+q Мама хочет, чтобы я {стать>стал} врачом. | Mamá quiere que sea médico.
+S The same after просить, сказать in the sense of “tell someone to”, важно, нужно.
+x Важно, чтобы все поняли. | Es importante que todos lo entiendan.
+q Скажи ей, чтобы она {прийти>пришла} завтра. | Dile que venga mañana.
+S For an aim with the same subject, чтобы takes the infinitive. That is “para”.
+x Я учу русский, чтобы говорить с друзьями. | Aprendo ruso para hablar con mis amigos.
+q Я пришёл, чтобы {=помочь|помог|помогу} тебе. | He venido para ayudarte.
+-* Я хочу, {=чтобы|что|если} вы мне помогли. | Quiero que me ayude.
+-* Он сказал, {=что|чтобы|если} уже поел. | Dijo que ya había comido.
+-* Попроси его, чтобы он {купить>купил} хлеб. | Pídele que compre pan.
+- Я хочу, чтобы ты меня {понять>понял}. | Quiero que me entiendas.
+- Нужно, чтобы врач его {посмотреть>посмотрел}. | Hace falta que lo vea un médico.
+- Мы хотим {=поехать|чтобы поехали|поехали} в горы. | Queremos ir a la montaña.
+- Я позвонил, чтобы {=узнать|узнал|узнаю} новости. | Llamé para saber las noticias.
+- Мне важно, чтобы тебе {=было|будет|есть} интересно. | Me importa que te interese.
+- Он говорит, {=что|чтобы|хотя} любит тебя. | Dice que te quiere.
+
+## indef | B1 | Building sentences | Someone or anyone | Кто-то, кто-нибудь
+R -то: one that exists but you can’t name (кто-то звонил). -нибудь: any one, in questions, orders and the future (позвони кому-нибудь).
+S -то is for something real that you can’t or won’t name.
+x Кто-то звонит в дверь. | Alguien llama a la puerta.
+q Смотри, {=кто-то|кто-нибудь} стои́т у двери! | ¡Mira, hay alguien en la puerta!
+S -нибудь is open: any one will do. It lives in questions, requests and plans.
+x Купи что-нибудь вкусное! | ¡Compra algo rico!
+q Ты хочешь {=что-нибудь|что-то} выпить? | ¿Quieres beber algo?
+S The case ending goes before the hyphen: кого-то, кому-нибудь, с кем-то.
+x Она с кем-то говорит. | Está hablando con alguien.
+q Спроси {кто-нибудь>кого-нибудь}, где метро. | Pregunta a alguien dónde está el metro.
+-* {=Кто-то|Кто-нибудь} оставил здесь сумку. | Alguien se ha dejado aquí un bolso.
+-* Расскажи {=что-нибудь|что-то} интересное! | ¡Cuenta algo interesante!
+-* Есть {=какие-нибудь|какие-то} вопросы? | ¿Hay alguna pregunta?
+- Он {=почему-то|почему-нибудь} не пришёл. | Por alguna razón no vino.
+- Я {=где-то|где-нибудь} видел этого человека. | He visto a este hombre en alguna parte.
+- {=Когда-нибудь|Когда-то} я буду свободно говорить по-русски. | Algún día hablaré ruso con soltura.
+- {=Когда-то|Когда-нибудь} здесь была́ деревня. | En otro tiempo hubo aquí un pueblo.
+- Давай {=куда-нибудь|куда-то} поедем летом. | Vayamos a algún sitio en verano.
+- Она с {кто-то>кем-то} говорит по телефону. | Está hablando con alguien por teléfono.
+
+## li | B1 | Building sentences | Whether, and “he said that” | Ли, он сказал, что…
+R “Whether”: key word + ли, never если. Reported speech keeps the tense of the original words. Reported orders: чтобы + past form.
+S In “no sé si vendrá” the si isn’t если. Put the key word first and ли right after it.
+x Я не знаю, придёт ли он. | No sé si vendrá.
+q Спроси, {=есть ли|если есть|есть если} у них хлеб. | Pregunta si tienen pan.
+S Reported speech keeps the tense the person used. “Я живу в Риме” becomes Она сказала, что живёт в Риме. Spanish shifts to vivía, Russian doesn’t.
+x Она сказала, что живёт в Риме. | Dijo que vivía en Roma.
+q Он сказал: «Я работаю в банке». Он сказал, что {=работает|работать|работал бы} в банке. | Dijo que trabajaba en un banco.
+S Reported orders take чтобы with the past form.
+x Врач сказал, чтобы я больше спал. | El médico me dijo que durmiera más.
+q Мама сказала, чтобы я {купить>купил} молоко. | Mamá me dijo que comprara leche.
+-* Я не знаю, {=придёт ли|если придёт|придёт если} Анна. | No sé si vendrá Anna.
+-* Она спросила, {=говорю ли|если говорю|чтобы говорю} я по-русски. | Preguntó si yo hablaba ruso.
+-* Он сказал, что {=придёт|прийти|пришёл бы} завтра. | Dijo que vendría mañana.
+- Узнай, {=открыт ли|если открыт|открыт если} музей. | Averigua si está abierto el museo.
+- Я не помню, {=закрыл ли|если закрыл|закрыл если} я дверь. | No recuerdo si cerré la puerta.
+- Он спросил, {=где|куда|если} я живу. | Preguntó dónde vivía.
+- Она ответила, что {=не знает|не знать|не знала бы}. | Contestó que no lo sabía.
+- Врач сказал, {=чтобы|что|если} я не курил. | El médico me dijo que no fumara.
+
+## motion4 | B1 | Verbs of motion | Up to, across, past | Под-, от-, до-, за-, пере-, про-
+R под- up to (к) · от- away (от) · до- as far as (до) · за- drop in (к, в) · пере- across (через) · про- past, through (мимо, через)
+S Most prefixes come with their own small word: подойти к, отойти от, дойти до.
+x Он подошёл к окну. Она отошла от двери. | Se acercó a la ventana. Se apartó de la puerta.
+q Она подошла {=к|до|от} столу. | Se acercó a la mesa.
+S До- is reaching the goal. За- is dropping by on the way.
+x Как дойти до метро? По дороге я зашёл в магазин. | ¿Cómo se llega al metro? De camino pasé por la tienda.
+q Скажите, как {=дойти|зайти|отойти} до вокзала? | Perdone, ¿cómo se llega a la estación?
+S Пере- crosses. Про- goes past or through.
+x Мы перешли улицу. Автобус проехал мимо. | Cruzamos la calle. El autobús pasó de largo.
+q Здесь нельзя {=переходить|доходить|заходить} улицу. | Aquí no se puede cruzar la calle.
+-* По дороге домой я {=зашёл|дошёл|перешёл} в аптеку. | De camino a casa pasé por la farmacia.
+-* Осторожно, {=отойдите|подойдите|дойдите} от окна́! | ¡Cuidado, apártense de la ventana!
+-* Автобус {=проехал|доехал|заехал} мимо остановки. | El autobús pasó de largo la parada.
+- {=Подойдите|Дойдите|Перейдите} к доске, пожалуйста. | Acérquese a la pizarra, por favor.
+- Мы {=дошли|подошли|зашли} до дома за десять минут. | Llegamos a casa en diez minutos.
+- Давай {=зайдём|перейдём|отойдём} к Анне! | ¡Vamos a pasar por casa de Anna!
+- Машина {=подъехала|отъехала|переехала} к дому и остановилась. | El coche llegó hasta la casa y se paró.
+- Они {=переехали|проехали|доехали} в новую квартиру. | Se han mudado a un piso nuevo.
+- Извините, можно {=пройти|перейти|дойти}? | Perdone, ¿me deja pasar?
+
+## prefverb | B1 | Verbs | Small prefixes, big difference | Приставки
+R по- a little while · пере- again · до- to the end · за- start, or note down · под- sign, from below · раз- apart · вы- out, fully
+S A prefix changes the meaning of any verb, and the same prefixes come back everywhere.
+x поспать, перечитать, доесть, заплакать | dormir un rato, releer, acabarse la comida, echarse a llorar
+q Я немного {=поспал|доспал|переспал} и пошёл на работу. | Dormí un rato y me fui al trabajo.
+S One verb, many relatives. Писать alone gives you these.
+t написать | escribir
+t записать | anotar, grabar
+t переписать | volver a escribir
+t подписать | firmar
+t описать | describir
+q Здесь много ошибок, надо всё {=переписать|записать|подписать}. | Aquí hay muchos errores, hay que reescribirlo todo.
+S До- takes it to the end, за- starts it, раз- breaks it apart.
+x Дочитай книгу! Чашка разбилась. | ¡Termina el libro! La taza se rompió.
+q Она прочитала письмо и {=заплакала|доплакала|переплакала}. | Leyó la carta y se echó a llorar.
+-* Он {=дочитал|почитал|зачитал} книгу до конца. | Leyó el libro hasta el final.
+-* Я люблю эту книгу, я {=перечитал|дочитал|начитал} её три раза. | Me encanta este libro, lo he releído tres veces.
+-* {=Запишите|Распишите|Подпишите} мой телефон. | Apunte mi teléfono.
+- {=Подпишите|Опишите|Запишите} документ здесь, пожалуйста. | Firme el documento aquí, por favor.
+- Дети {=поиграли|доиграли|выиграли} час и пошли домой. | Los niños jugaron una hora y se fueron a casa.
+- {=Опишите|Подпишите|Допишите} вашу комнату. | Describa su habitación.
+- Чашка упала и {=разбилась|забилась|добилась}. | La taza se cayó y se rompió.
+- Сначала {=доешь|заешь|переешь} суп, потом пойдёшь гулять. | Primero acábate la sopa y luego sales.
+
+## shortadj | B1 | Nouns and adjectives | Glad, ready, right | Рад, готов, прав
+R он —, она -а, они -ы, only with “to be”. похож на + acc · согласен с + ins · уверен в + prep · доволен + ins · готов к + dat
+S A set of everyday words has a short form with no -ый: рад, готов, прав, занят, болен, похож, согласен, уверен, доволен.
+x Он рад, она рада, мы рады. | Él se alegra, ella se alegra, nos alegramos.
+q Анна, ты {готов>готова}? | Anna, ¿estás lista?
+S Each has its small word: похож на, согласен с, уверен в, готов к. Доволен takes the bare instrumental.
+x Он похож на отца. Я с вами согласен. | Se parece a su padre. Estoy de acuerdo con usted.
+q Она похожа на {мама>маму}. | Se parece a su madre.
+S “Tener razón” is быть правым in short form: я прав, она права́, вы пра́вы.
+x Вы пра́вы. | Tiene usted razón.
+q Анна {прав>права́}: уже поздно. | Anna tiene razón: ya es tarde.
+-* Мы очень {рад>рады} вас видеть. | Nos alegramos mucho de verle.
+-* Она сегодня {занят>занята}. | Hoy ella está ocupada.
+-* Вы {уверен>уверены}? | ¿Está usted seguro?
+- Мы {готов>готовы} к экзамену. | Estamos preparados para el examen.
+- Сестра {болен>больна} и лежит до́ма. | Mi hermana está enferma en casa.
+- Учитель доволен {студент>студентом}. | El profesor está contento con el estudiante.
+- Эти туфли мне {=малы́|маленький|мало}. | Estos zapatos me quedan pequeños.
+- Они {согласен>согласны} с нами. | Están de acuerdo con nosotros.
+- Вы {знаком>знакомы} с моим братом? | ¿Conoce usted a mi hermano?
+
+## negpron | B1 | Building sentences | Nothing to do, no one to ask | Нечего, некому, некогда
+R Stressed не́ + infinitive, person in the dative: мне нечего делать. Past: было. Unstressed ни goes with не + verb: я ничего не делаю.
+S “No tengo nada que hacer” is мне нечего делать. The person is in the dative and the verb stays in the infinitive.
+x Мне нечего делать. | No tengo nada que hacer.
+q Мне {=нечего|ничего|нечему} сказать. | No tengo nada que decir.
+S With people: некому, некого, не́ с кем.
+x Ему не́ с кем поговорить. | No tiene con quién hablar.
+q Ему {=некому|никому|некого} позвонить. | No tiene a quién llamar.
+S Некогда is “no tengo tiempo”, негде “no hay dónde”, некуда “no hay adónde”.
+x Извини, мне некогда. | Perdona, no tengo tiempo.
+q Здесь {=негде|нигде|никуда} сесть. | Aquí no hay dónde sentarse.
+-* Извини, мне сейчас {=некогда|никогда|негде}. | Perdona, ahora no tengo tiempo.
+-* Мне было {=нечего|ничего|нечему} делать. | No tenía nada que hacer.
+-* Я {=никогда|некогда|негде} там не́ был. | Nunca he estado allí.
+- Сегодня выходной, нам {=некуда|никуда|негде} спешить. | Hoy es festivo, no tenemos prisa.
+- Детям {=негде|нигде|никуда} играть. | Los niños no tienen dónde jugar.
+- Ей {=не́ с кем|ни с кем|с никем} пойти в кино. | No tiene con quién ir al cine.
+- Он {=ни с кем|не́ с кем|с никем} не говорит. | No habla con nadie.
+- {=Не́ за что|Ни за что|Не за чем}! | ¡De nada!
+
+## comp2 | B1 | Nouns and adjectives | The sooner, the better | Чем раньше, тем лучше
+R чем + comparative, тем + comparative · как можно + comparative = as … as possible · гораздо, намного = much · всё + comparative = more and more · в два раза = twice as
+S “Cuanto más…, más…” is чем…, тем…
+x Чем больше читаешь, тем больше знаешь. | Cuanto más lees, más sabes.
+q Чем раньше, {=тем|чем|как} лучше. | Cuanto antes, mejor.
+S “Lo antes posible” is как можно plus the comparative.
+x Приходи как можно раньше! | ¡Ven lo antes posible!
+q Пишите как можно {часто>чаще}! | ¡Escriban lo más a menudo posible!
+S To make it stronger: гораздо or намного. For “cada vez más” put всё before the comparative.
+x Она говорит всё лучше. | Habla cada vez mejor.
+q Становится {=всё|очень|более} холоднее. | Hace cada vez más frío.
+-* Этот фильм {=гораздо|очень|много} интереснее. | Esta película es mucho más interesante.
+-* Чем {=дальше|далеко|далёкий} в лес, тем больше дров. | Cuanto más te metes, más se complica. (refrán)
+-* Мой телефон в два {=раза|раз|разов} дешевле. | Mi teléfono es la mitad de caro.
+- Чем больше я его знаю, {=тем|чем|то} больше он мне нравится. | Cuanto más lo conozco, más me gusta.
+- Сделай это как можно {быстро>быстрее}. | Hazlo lo más rápido posible.
+- Это {=более|больше|самый} серьёзная проблема. | Es un problema más serio.
+- С каждым днём он говорит {=всё лучше|более лучше|очень лучше}. | Cada día habla mejor.
+- Москва в четыре раза {большой>больше} Мадрида. | Moscú es cuatro veces más grande que Madrid.
+
+## cause | B1 | Building sentences | Because of, thanks to | Из-за, благодаря, от
+R из-за + genitive: a cause that got in the way. благодаря + dative: a cause that helped. от + genitive: tears, cold, joy. по + dative: по ошибке, по привычке.
+S Из-за blames, благодаря thanks. Watch the case: из-за takes the genitive, благодаря the dative.
+x Мы опоздали из-за дождя. Благодаря вам я всё понял. | Llegamos tarde por la lluvia. Gracias a usted lo entendí todo.
+q {=Из-за|Благодаря|Для} снега поезд опоздал. | Por culpa de la nieve el tren llegó tarde.
+S От names what makes the body react.
+x Она заплакала от радости. | Lloró de alegría.
+q Он дрожал {=от|по|благодаря} холода. | Temblaba de frío.
+S По lives in fixed phrases: по ошибке, по привычке, по причине.
+x Я взял твою сумку по ошибке. | Cogí tu bolso por error.
+q Я взял твой телефон {=по|от|из} ошибке. | Cogí tu teléfono por error.
+-* Из-за {болезнь>болезни} он не пришёл. | No vino por la enfermedad.
+-* Благодаря {учитель>учителю} я полюбил химию. | Gracias a mi profesor me aficioné a la química.
+-* Из-за {ты>тебя} мы опоздали! | ¡Hemos llegado tarde por tu culpa!
+- {=Благодаря|Из-за|От} твоей помощи я сдал экзамен. | Gracias a tu ayuda aprobé el examen.
+- Она засмеялась {=от|по|из-за} счастья. | Se echó a reír de felicidad.
+- Он не пришёл, {=потому что|из-за|благодаря} болел. | No vino porque estaba enfermo.
+- По {какой>какой} причине вы опоздали? | ¿Por qué motivo ha llegado tarde?
+- Матч отменили {=из-за|благодаря|по} погоды. | Suspendieron el partido por el tiempo.
+
+## verbgov | B1 | Verbs | Verbs with a case of their own | Бояться чего? Помогать кому?
+R + genitive: бояться, желать, добиться · + dative: помогать, советовать, доверять, завидовать, радоваться · + instrumental: заниматься, увлекаться, пользоваться, владеть, болеть, управлять
+S Fear, wishes and achievements take the genitive. That is why toasts sound the way they do.
+x Желаю вам счастья! Я боюсь собак. | ¡Le deseo felicidad! Me dan miedo los perros.
+q Желаю тебе {успех>успеха}! | ¡Te deseo éxito!
+S Trust, envy, joy and advice take the dative.
+x Я тебе доверяю. | Confío en ti.
+q Дети радуются {подарок>подарку}. | Los niños se alegran del regalo.
+S Using, mastering, running and falling ill take the instrumental.
+x Он владеет русским языком. Она болеет гриппом. | Domina el ruso. Tiene gripe.
+q Она увлекается {фотография>фотографией}. | Le apasiona la fotografía.
+-* Не бойся {темнота>темноты}! | ¡No tengas miedo de la oscuridad!
+-* Он пользуется {интернет>интернетом} каждый день. | Usa internet todos los días.
+-* Я завидую {брат>брату}. | Tengo envidia de mi hermano.
+- Я не доверяю {реклама>рекламе}. | No me fío de la publicidad.
+- Приятного {аппетит>аппетита}! | ¡Que aproveche!
+- Кто управляет {компания>компанией}? | ¿Quién dirige la empresa?
+- Мы добились {победа>победы}. | Conseguimos la victoria.
+- Он хорошо владеет {язык>языком}. | Domina bien el idioma.
+- Посоветуйте {мы>нам} хороший ресторан. | Recomiéndenos un buen restaurante.
+
+## verbprep | B1 | Verbs | Verbs with a small word of their own | Зависеть от, верить в
+R зависеть от · отказаться от + gen · скучать по + dat · верить в, влюбиться в, отвечать на, надеяться на, выйти замуж за + acc · смеяться над + ins · жениться на, участвовать в + prep
+S These you learn as a block, as in Spanish depender de or soñar con. The small word brings the case.
+x Всё зависит от погоды. | Todo depende del tiempo.
+q Всё зависит от {ты>тебя}. | Todo depende de ti.
+S Getting married has two verbs. A man: жениться на + prepositional. A woman: выйти замуж за + accusative.
+x Он женился на Анне. Она вышла замуж за Ивана. | Se casó con Anna. Se casó con Iván.
+q Она вышла замуж {=за|с|на} врача. | Se casó con un médico.
+S Believing, falling in love, hoping and answering go with the accusative.
+x Я верю в тебя. Ответь на вопрос! | Creo en ti. ¡Contesta a la pregunta!
+q Она влюбилась в {актёр>актёра}. | Se enamoró de un actor.
+-* Он женился на {Анна>Анне}. | Se casó con Anna.
+-* Ответьте, пожалуйста, {=на|в|к} вопрос. | Conteste a la pregunta, por favor.
+-* Я скучаю по {дом>дому}. | Echo de menos mi casa.
+- Не смейся {=над|на|с} ним! | ¡No te rías de él!
+- Мы надеемся на {победа>победу}. | Esperamos la victoria.
+- Он участвовал в {конкурс>конкурсе}. | Participó en un concurso.
+- Обратите внимание на {картина>картину} справа. | Fíjense en el cuadro de la derecha.
+- Я отказался от {десерт>десерта}. | Renuncié al postre.
+- Я очень скучаю {=по|от|за} тебе. | Te echo mucho de menos.
+
+## numdecl | B1 | Numbers and time | Numbers change too | Около пяти, с двумя
+R 2–4: двух, двум, двумя; трёх, трём, тремя. 5–30: -и, -и, -ью. 40, 90, 100: -а. The noun takes the same case.
+S Outside the nominative and accusative, numbers have endings and the noun matches. The order is nominative, genitive, dative, instrumental, prepositional.
+t два | двух | двум | двумя | о двух
+t три | трёх | трём | тремя | о трёх
+t пять | пяти | пяти | пятью | о пяти
+t сто | ста | ста | ста | о ста
+q Я живу с {два>двумя} друзьями. | Vivo con dos amigos.
+S You need the genitive all the time for hours: с девяти до пяти, около шести, после восьми.
+x Работаем с девяти до шести. | Abrimos de nueve a seis.
+q Сейчас около {пять>пяти} часов. | Son cerca de las cinco.
+S “More than” and “less than” also take the genitive: больше ста человек.
+x Здесь больше ста человек. | Aquí hay más de cien personas.
+q Ему больше {сорок>сорока} лет. | Tiene más de cuarenta años.
+-* Она говорит на {три>трёх} языках. | Habla tres idiomas.
+-* До {десять>десяти} часов я занят. | Hasta las diez estoy ocupado.
+-* Он приехал с {три>тремя} чемоданами. | Llegó con tres maletas.
+- Приходи после {восемь>восьми}! | ¡Ven después de las ocho!
+- Больше {сто>ста} человек ждали на улице. | Más de cien personas esperaban en la calle.
+- В {два>двух} километрах отсюда есть озеро. | A dos kilómetros de aquí hay un lago.
+- Я позвонил {пять>пяти} друзьям. | Llamé a cinco amigos.
+- Осталось не больше {двадцать>двадцати} минут. | No quedan más de veinte minutos.
+- Магазин открыт с {девять>девяти} до пяти. | La tienda abre de nueve a cinco.
+
+## collect | B1 | Numbers and time | Both, one and a half, three of us | Оба, полтора, трое
+R оба with he and it, обе with she, + genitive singular · двое, трое + genitive plural for men, children and paired things · полтора with he and it, полторы with she
+S Both: оба брата, обе сестры́.
+x Оба брата живут в Мадриде. | Los dos hermanos viven en Madrid.
+q {=Обе|Оба|Двое} сестры́ — врачи. | Las dos hermanas son médicas.
+S Двое, трое, четверо count people as a group: у них двое детей, нас было трое.
+x Нас было трое. | Éramos tres.
+q У них {=двое|две|обе} детей. | Tienen dos hijos.
+S One and a half: полтора часа, полторы минуты.
+x Я ждал полтора часа. | Esperé una hora y media.
+q Мы ждали {=полторы|полтора|половину} минуты. | Esperamos un minuto y medio.
+-* {=Оба|Обе|Двое} студента сдали экзамен. | Los dos estudiantes aprobaron el examen.
+-* Нас было {=трое|три|тройка}. | Éramos tres.
+-* Фильм идёт {=полтора|полторы|половина} часа. | La película dura hora y media.
+- Половина {студент>студентов} не пришла. | La mitad de los estudiantes no vino.
+- Большинство {люди>людей} так думает. | La mayoría de la gente piensa así.
+- Принимайте лекарство два {=раза|раз|разов} в день. | Tome la medicina dos veces al día.
+- Я купил {=двое|два|оба} джинсов. | He comprado dos vaqueros.
+- Мне нравятся {=обе|оба|двое} книги. | Me gustan los dos libros.
+
+## names | B1 | Nouns and adjectives | First name, patronymic, surname | Имя, отчество, фамилия
+R Polite: name + patronymic + вы. Men’s surnames in -ов, -ев, -ин: noun endings, but -ым in the instrumental. Women’s: -у in the accusative, -ой in the rest.
+S Doctors, teachers and older people are addressed by name and patronymic: Анна Ивановна. The patronymic comes from the father’s name.
+x Здравствуйте, Анна Ивановна! | Buenos días, Anna Ivánovna.
+q Отец Анны — Пётр. Её зовут Анна {=Петровна|Петрович|Пётр}. | El padre de Anna es Piotr. Ella se llama Anna Petrovna.
+S Family and friends use short names: Александр and Александра → Саша, Мария → Маша, Дмитрий → Дима, Екатерина → Катя, Михаил → Миша.
+x Мария, можно Маша. | María, o Masha si prefiere.
+q Михаила друзья зовут {=Миша|Маша|Катя}. | A Mijaíl sus amigos lo llaman Misha.
+S Surnames change with the case.
+t Иванов | Иванова | Иванову | Ивановым | об Иванове
+t Иванова | Ивановой | Ивановой | Ивановой | об Ивановой
+q Я люблю стихи {Пушкин>Пушкина}. | Me gustan los poemas de Pushkin.
+-* Это роман {Достоевский>Достоевского}. | Es una novela de Dostoyevski.
+-* Мы говорили с {Иванов>Ивановым}. | Hablamos con Ivanov.
+-* Вы знакомы с Анной {Петровна>Петровной}? | ¿Conoce usted a Anna Petrovna?
+- Я читаю {Чехов>Чехова}. | Estoy leyendo a Chéjov.
+- Позовите, пожалуйста, {Ольга>Ольгу} Николаевну. | Que se ponga Olga Nikoláyevna, por favor.
+- Это фильм о {Гагарин>Гагарине}. | Es una película sobre Gagarin.
+- Подарок для Ивана {Петрович>Петровича}. | Un regalo para Iván Petróvich.
+- Александру до́ма зовут {=Саша|Маша|Даша}. | A Alexandra en casa la llaman Sasha.
+
+## recip | B1 | Building sentences | Each other, by myself | Друг друга, сам, один
+R друг друга: only the second word changes, and the small word goes in the middle (друг с другом). сам, сама, сами = by oneself, in person. один, одна, одни = alone.
+S “El uno al otro” is друг друга. The first друг never changes.
+x Они любят друг друга. | Se quieren.
+q Они помогают друг {друг>другу}. | Se ayudan.
+S A preposition goes in the middle.
+x Мы говорим друг с другом. | Hablamos el uno con el otro.
+q Они не могут жить друг без {друг>друга}. | No pueden vivir el uno sin el otro.
+S Сам means without help. Один means with nobody around.
+x Я сделал это сам. Он живёт один. | Lo hice yo solo. Vive solo.
+q Анна всё сделала {сам>сама}. | Anna lo hizo todo ella sola.
+-* Вы знаете друг {друг>друга}? | ¿Se conocen?
+-* Мы часто думаем друг о {друг>друге}. | Pensamos a menudo el uno en el otro.
+-* Мама до́ма {один>одна}. | Mamá está sola en casa.
+- Дети сделали уроки {сам>сами}. | Los niños hicieron los deberes ellos solos.
+- Мы давно не видели друг {друг>друга}. | Hace mucho que no nos vemos.
+- Я {сам>сам} не знаю. | Ni yo mismo lo sé.
+- Они сидят друг против {друг>друга}. | Están sentados uno enfrente del otro.
+- Мы остались {один>одни}. | Nos quedamos solos.
+
+## timecl | B1 | Building sentences | Before, after, until, since | Прежде чем, пока не, как только
+R пока = while · пока не + perfective = until · прежде чем, перед тем как + infinitive = before · после того как = after · как только = as soon as · с тех пор как = since
+S Until needs an extra не, which Spanish also has in “hasta que no venga”.
+x Подожди, пока я не приду. | Espera hasta que llegue.
+q Не уходи, {=пока не|пока|когда} закончишь. | No te vayas hasta que termines.
+S Before doing something: прежде чем or перед тем как, with an infinitive when the subject is the same.
+x Прежде чем ответить, подумай. | Antes de contestar, piensa.
+q Перед тем как {=лечь|лёг|ляжет} спать, он читает. | Antes de acostarse, lee.
+S After: после того как. As soon as: как только. Since: с тех пор как.
+x Как только я приеду, я позвоню. | En cuanto llegue, llamaré.
+q {=Как только|Пока|Прежде чем} я узнаю, я тебе напишу. | En cuanto lo sepa, te escribo.
+-* {=Пока|Пока не|Прежде чем} мама готовила, дети играли. | Mientras mamá cocinaba, los niños jugaban.
+-* {=После того как|Прежде чем|Пока не} мы поужинали, мы пошли гулять. | Después de cenar fuimos a pasear.
+-* С тех {=пор|пора|время} как он уехал, мы не виделись. | Desde que se fue no nos hemos visto.
+- {=Прежде чем|После того как|Как только} уйти, выключи свет. | Antes de irte, apaga la luz.
+- Мы ждали, {=пока|как только|после того как} не кончился дождь. | Esperamos hasta que dejó de llover.
+- После того как он {уехать>уехал}, стало тихо. | Después de que se fuera, se hizo el silencio.
+- Как только {=освобожусь|освобождался|освободиться}, позвоню. | En cuanto quede libre, llamo.
+
+## parenth | B1 | Building sentences | In my opinion, by the way | По-моему, кстати, наверное
+R These sit between commas and change nothing else: по-моему, наверное, может быть, кажется, конечно, кстати, к сожалению, к счастью, например, честно говоря.
+S They buy you time when you speak, and they make you sound natural.
+x По-моему, он прав. Кстати, как твой брат? | En mi opinión, tiene razón. Por cierto, ¿qué tal tu hermano?
+q {=По-моему|Моему|Я мнение}, это хорошая идея. | En mi opinión, es una buena idea.
+S How sure are you? Конечно is certain, наверное is likely, может быть is open, кажется is “parece”.
+x Он, наверное, ещё спит. | Seguramente todavía está durmiendo.
+q {=Может быть|Могу быть|Мочь быть}, завтра будет дождь. | Quizá mañana llueva.
+S Good and bad news: к счастью, к сожалению.
+x К сожалению, билетов нет. | Por desgracia, no hay entradas.
+q {=К сожалению|К счастью|Кстати}, я не могу прийти. | Por desgracia, no puedo ir.
+-* {=К счастью|К сожалению|Например}, все живы. | Por suerte, todos están vivos.
+-* {=Честно говоря|Честно говорить|Честный говорит}, мне не понравилось. | Sinceramente, no me gustó.
+-* Она, {=кажется|казаться|кажусь}, работает в банке. | Creo que trabaja en un banco.
+- {=Кстати|Конечно|К счастью}, как твой брат? | Por cierto, ¿qué tal tu hermano?
+- Я люблю фрукты, {=например|наверное|однако} яблоки. | Me gusta la fruta, por ejemplo las manzanas.
+- Во-первых, это дорого. {=Во-вторых|Второй|Вторая}, далеко. | En primer lugar, es caro. En segundo lugar, está lejos.
+- {=Конечно|Конечный|Кончено}, приходи! | ¡Claro, ven!
+
+## impers2 | B1 | Verbs | I managed, I had to, I feel like | Удалось, пришлось, хочется
+R Person in the dative: удалось (managed), пришлось / придётся (had to / will have to), хочется (feel like), повезло (was lucky), не хватает + genitive (lack), не спится (can’t sleep).
+S Many things in Russian just happen to you. The person goes into the dative and the verb stays in the it-form.
+x Мне удалось купить билет. | Conseguí comprar una entrada.
+q {Он>Ему} не удалось сдать экзамен. | No consiguió aprobar el examen.
+S Пришлось is “no hubo más remedio”.
+x Нам пришлось ждать. | No tuvimos más remedio que esperar.
+q Завтра мне {=придётся|пришлось|приду} рано встать. | Mañana no tendré más remedio que madrugar.
+S Хочется is softer than хочу. Не хватает is “hacer falta” and takes the genitive.
+x Мне хочется спать. Мне не хватает времени. | Me apetece dormir. Me falta tiempo.
+q Мне не хватает {деньги>денег}. | Me falta dinero.
+-* {Я>Мне} хочется спать. | Tengo ganas de dormir.
+-* Нам {=пришлось|пришли|придут} ждать два часа. | Tuvimos que esperar dos horas.
+-* Тебе {=повезло|повёз|везти}! | ¡Has tenido suerte!
+- Мне не {=спится|спит|спать}. | No consigo dormirme.
+- {Она>Ей} кажется, что все спят. | Le parece que todos duermen.
+- Мне не {=хватает|хватаю|хватать} терпения. | Me falta paciencia.
+- {Мы>Нам} пришлось вызвать врача. | Tuvimos que llamar al médico.
+- {Вы>Вам} удалось поговорить с ним? | ¿Consiguió hablar con él?
+
+## asp5 | B1 | Verbs | Did it and undid it | Открывал и открыл
+R Past perfective: the result is still there. Past imperfective: the result is gone, or you only ask whether it ever happened.
+S Кто-то открыл окно: it is open now. Кто-то открывал окно: it was open and it is closed again.
+x Здесь холодно: кто-то открыл окно. | Hace frío: alguien ha abierto la ventana.
+q Ко мне вчера {=приходил|пришёл} брат, но он уже уехал. | Ayer vino a verme mi hermano, pero ya se ha ido.
+S “Have you ever…” is imperfective.
+x Ты читал Чехова? | ¿Has leído a Chéjov?
+q Вы когда-нибудь {=ели|съели} пельмени? | ¿Ha comido alguna vez pelmeni?
+S Not yet, though you should: не + perfective. Never at all: не + imperfective.
+x Я ещё не сделал задание. Я никогда не пробовал борщ. | Todavía no he hecho la tarea. Nunca he probado el borsch.
+q Я ещё не {=прочитал|читал} до конца, осталось десять страниц. | Todavía no lo he leído hasta el final, me quedan diez páginas.
+-* Кто {=взял|брал} мой зонт? Его нет! | ¿Quién ha cogido mi paraguas? ¡No está!
+-* Я {=брал|взял} эту книгу в библиотеке, но уже вернул. | Saqué este libro de la biblioteca, pero ya lo devolví.
+-* Ты когда-нибудь {=смотрел|посмотрел} «Соля́рис»? | ¿Has visto alguna vez «Solaris»?
+- К тебе утром {=приходила|пришла} Анна, но тебя не было. | Esta mañana vino Anna a verte, pero no estabas.
+- Здесь холодно: кто-то {=открыл|открывал} окно. Закрой его! | Hace frío: alguien ha abierto la ventana. ¡Ciérrala!
+- Я никогда не {=пробовал|попробовал} икру. | Nunca he probado el caviar.
+- Он {=опоздал|опаздывал} на поезд и ждёт следующий. | Ha perdido el tren y está esperando el siguiente.
+- Ты когда-нибудь {=был|будешь} в Сибири? | ¿Has estado alguna vez en Siberia?
+
+## passive | B1 | Verbs | How it’s done, what they say | Строится, продаётся, говорят
+R Spanish “se”: thing + verb in -ся (дом строится), or just the они form with no subject (здесь говорят по-испански).
+S “Aquí se habla español” is the они form without они.
+x Здесь говорят по-испански. | Aquí se habla español.
+q {=Говорят|Говорит|Говорить}, что зима будет холодная. | Dicen que el invierno será frío.
+S When the thing is the subject, add -ся to an imperfective verb.
+x Здесь строится новая школа. | Aquí se está construyendo un colegio nuevo.
+q Где {продаваться>продаются} билеты? | ¿Dónde se venden las entradas?
+S The same они form reports what people did to you: меня попросили, нам сказали.
+x Меня попросили подождать. | Me pidieron que esperara.
+q Нам {=сказали|сказал|сказать} ждать здесь. | Nos dijeron que esperáramos aquí.
+-* Как {писаться>пишется} это слово? | ¿Cómo se escribe esta palabra?
+-* Здесь {говорить>говорят} по-русски. | Aquí se habla ruso.
+-* Хлеб {продаваться>продаётся} в каждом магазине. | El pan se vende en todas las tiendas.
+- Как это {называться>называется} по-русски? | ¿Cómo se llama esto en ruso?
+- Дверь не {открываться>открывается}. | La puerta no se abre.
+- Это слово часто {использоваться>используется}. | Esta palabra se usa a menudo.
+- В этом доме не {курить>курят}. | En esta casa no se fuma.
+- Меня {=пригласили|пригласил|пригласить} на день рождения. | Me han invitado a un cumpleaños.
+
+## partpas | B1 | Verbs | Made, opened, written | Сделан, открыт, написан
+R Short form: сделан, сделана, сделано, сделаны. Endings -н (написан, построен) or -т (открыт, занят). By whom: instrumental. Past был, future будет.
+S Signs and news run on this form. It says the thing is done: “está hecho”.
+x Магазин закрыт. Работа сделана. | La tienda está cerrada. El trabajo está hecho.
+q Музей {открыть>открыт} с десяти. | El museo está abierto desde las diez.
+S It agrees with the thing: дверь закрыта, окно закрыто, места заняты.
+x Все места заняты. | Todos los asientos están ocupados.
+q Дверь {закрыть>закрыта}. | La puerta está cerrada.
+S Who did it goes into the instrumental.
+x Роман написан Толстым. | La novela fue escrita por Tolstói.
+q Дом построен {архитектор>архитектором} из Мадрида. | La casa fue construida por un arquitecto de Madrid.
+-* Письмо {написать>написано} по-русски. | La carta está escrita en ruso.
+-* Все билеты {продать>проданы}. | Todas las entradas están vendidas.
+-* Курить {запретить>запрещено}. | Prohibido fumar.
+- Эта церковь {построить>построена} в прошлом веке. | Esta iglesia fue construida el siglo pasado.
+- Книга {перевести>переведена} на испанский. | El libro está traducido al español.
+- Работа {сделать>сделана}! | ¡El trabajo está hecho!
+- Это место {занять>занято}? | ¿Está ocupado este sitio?
+- Паспорт был {забыть>забыт} до́ма. | El pasaporte se quedó olvidado en casa.
+
+## partact | B1 | Verbs | Participles you will read | Читающий, читавший
+R -ущий/-ющий, -ащий/-ящий = who is doing. -вший, -ший = who did. They agree with the noun like adjectives. Mostly written, rarely spoken.
+S Books and news replace который with one long adjective. Человек, который читает becomes человек, читающий.
+x человек, читающий газету | una persona que lee el periódico
+q Студент, {=читающий|читавший|читаемый} сейчас книгу, — мой брат. | El estudiante que ahora está leyendo un libro es mi hermano.
+S With the past: -вший after a vowel, -ший after a consonant.
+x женщина, жившая здесь | la mujer que vivía aquí
+q Человек, {=позвонивший|звонящий|позвонивши} вчера, был врач. | La persona que llamó ayer era médico.
+S Several have become ordinary words: следующий, будущий, настоящий, текущий, бывший, учащийся.
+x следующая остановка, настоящий друг, бывшая жена | próxima parada, verdadero amigo, exmujer
+q Это моя {=бывшая|будучи|бывать} школа. | Es mi antiguo colegio.
+-* На {следующий>следующей} неделе у меня отпуск. | La semana que viene tengo vacaciones.
+-* Он {=настоящий|стоящий|наставший} друг. | Es un verdadero amigo.
+-* Девушка, {=говорящая|говорившая|говорят} сейчас по телефону, — моя сестра. | La chica que ahora habla por teléfono es mi hermana.
+- Люди, {=живущие|жившие|живут} здесь сейчас, очень добрые. | La gente que vive aquí ahora es muy buena.
+- Мой {будущий>будущий} муж — врач. | Mi futuro marido es médico.
+- Поезд, {=прибывающий|прибыл|прибыть} на первый путь, идёт в Москву. | El tren que entra por la vía uno va a Moscú.
+- Писатель, {=написавший|пишущий|написанный} эту книгу, умер в прошлом году́. | El escritor que escribió este libro murió el año pasado.
+
+## gerund | B1 | Verbs | While doing, having done | Читая, прочитав
+R Imperfective -я/-а (читая, говоря) = while doing. Perfective -в, -вшись (прочитав, вернувшись) = having done. Both halves share one subject.
+S The imperfective one matches the Spanish gerundio: leyendo.
+x Он завтракает, читая газету. | Desayuna leyendo el periódico.
+q Он шёл по улице, {слушать>слушая} музыку. | Iba por la calle escuchando música.
+S The perfective one says what was finished first.
+x Сделав уроки, он пошёл гулять. | Hechos los deberes, salió a pasear.
+q {Прочитать>Прочитав} письмо, она заплакала. | Al terminar de leer la carta, se echó a llorar.
+S Verbs in -ся end in -сь: улыбаясь, вернувшись.
+x Вернувшись домой, она легла́ спать. | Al volver a casa, se acostó.
+q Она говорила, {улыбаться>улыбаясь}. | Hablaba sonriendo.
+-* Он ушёл, ничего не {сказать>сказав}. | Se fue sin decir nada.
+-* {Жить>Живя} в Москве, он выучил русский. | Viviendo en Moscú aprendió ruso.
+-* {Закончить>Закончив} работу, мы пошли ужинать. | Al terminar el trabajo, fuimos a cenar.
+- Честно {говорить>говоря}, я устал. | Sinceramente, estoy cansado.
+- {Возвращаться>Возвращаясь} домой, я встретил друга. | Volviendo a casa me encontré con un amigo.
+- Нельзя переходить улицу, не {посмотреть>посмотрев} налево. | No se puede cruzar la calle sin mirar a la izquierda.
+- {Вернуться>Вернувшись} из отпуска, он нашёл новую работу. | Al volver de vacaciones encontró un trabajo nuevo.
+
+## wordbuild | B1 | Words | Words from words | Словообразование
+R -ость quality · -ение, -ание action · -тель, -ник, -ист person · -ский, -ный adjective · не- opposite · без- without
+S Russian builds families from one root. Learn the pieces and you can guess words you have never seen.
+x учить, учитель, ученик, учебник, учёба | enseñar, profesor, alumno, libro de texto, estudios
+q Человек, который пишет книги, — {=писатель|письмо|запись}. | La persona que escribe libros es un escritor.
+S -ость makes a quality out of an adjective, like -dad in Spanish. All of these words are she.
+x молодой → молодость, новый → новость | joven → juventud, nuevo → noticia
+q возможный — {=возможность|возможно|можно} | posibilidad
+S -ение and -ание make an action out of a verb, like -ción.
+x решить → решение, объяснить → объяснение | decidir → decisión, explicar → explicación
+q изменить — {=изменение|измерение|имение} | cambio
+-* преподавать — {=преподаватель|преподавание|предатель} | profesor de universidad
+-* опасный — {=опасность|опасно|безопасный} | peligro
+-* объяснять — {=объяснение|объявление|ясный} | explicación
+- без работы — {=безработный|работник|рабочий} | desempleado
+- вкус — {=вкусный|вкусно|кушать} | rico, sabroso
+- Испания — {=испанский|испанец|испанка} | español (adjetivo)
+- безопасный — {=безопасность|опасность|безопасно} | seguridad
+- читать — {=читатель|чтение|учитель} | lector
+- красивый — {=красота|красный|краска} | belleza
+
+## dimin | B1 | Words | Little and dear | Домик, чаёк, минуточка
+R -ик, -ок, -ка, -очка, -енька, -ушка make things small or dear: домик, котик, ручка, мамочка, бабушка.
+S Like -ito in Spanish: small, or just friendly. You will hear it with children, in shops and at the table.
+x Подождите минуточку! Хотите супчику? | ¡Espere un minutito! ¿Quiere un poquito de sopa?
+q Подождите {=минуточку|минутой|минут}, пожалуйста! | ¡Espere un minutito, por favor!
+S Some became words of their own.
+x рука → ручка, стол → столик, звезда → звёздочка | mano → boli, mesa → mesita, estrella → estrellita
+q дом — {=домик|домой|домашний} | casita
+S “A drop of tea” is чайку́, from чаёк.
+x Выпьем чайку́? | ¿Nos tomamos un tecito?
+q Хотите {=чайку́|ча́йник|ча́йка}? | ¿Quiere un tecito?
+-* кот — {=котик|котлета|кошка} | gatito
+-* сестра — {=сестрёнка|сёстры|медсестра} | hermanita
+-* собака — {=собачка|собачий|собаки} | perrito
+- мама — {=мамочка|мамин|мамонт} | mamaíta
+- брат — {=братик|братья|братство} | hermanito
+- город — {=городок|городской|огород} | ciudad pequeña
+- солнце — {=солнышко|солнечный|соль} | solecito
+- цветок — {=цветочек|цветной|светлый} | florecita
+
+## particles | B1 | Building sentences | Little words that set the tone | Же, ведь, разве, -ка
+R же insists · ведь “after all” · разве, неужели “really?” · -ка softens an order · даже even · просто just · тот же the same
+S These words carry the tone that Spanish puts in the voice: ¡si ya te lo dije!
+x Я же тебе говорил! | ¡Si ya te lo dije!
+q Где {=же|ли|бы} мои ключи? | ¿Pero dónde están mis llaves?
+S Разве and неужели show surprise. Неужели is stronger.
+x Разве ты не знаешь? Неужели это правда? | ¿Es que no lo sabes? ¿De verdad es cierto?
+q {=Неужели|Ведь|Пусть} уже шесть часов? | ¿De verdad son ya las seis?
+S Ведь reminds someone of what they already know. -ка makes an order friendly.
+x Ты ведь врач! Покажи-ка руку. | ¡Pero si eres médico! A ver, enséñame la mano.
+q Не спорь, я {=ведь|разве|ли} врач. | No discutas, que soy médico.
+-* Он {=даже|ли|разве} не позвонил. | Ni siquiera llamó.
+-* {=Разве|Даже|Пусть} ты не голодный? | ¿Es que no tienes hambre?
+-* Я {=же|ли|пусть} просил тебя помолчать! | ¡Si te pedí que te callaras!
+- Всё хорошо, я {=просто|разве|ли} устал. | Todo va bien, solo estoy cansado.
+- Это тот {=же|ли|бы} фильм, что и вчера. | Es la misma película que ayer.
+- {=Только|Ли|Бы} он может нам помочь. | Solo él puede ayudarnos.
+- {=Давай-ка|Давай-то|Давай-ли} выпьем чаю! | ¡Venga, vamos a tomar un té!
+
+## wordorder | B1 | Building sentences | The news comes last | Порядок слов
+R Start with what you both know. End with the new part. The answer to the question goes last.
+S Endings carry the grammar, so word order is free to carry the point. What is new goes to the end.
+x Кто приехал? — Приехал Иван. Когда он приехал? — Он приехал вчера. | ¿Quién ha venido? — Ha venido Iván. ¿Cuándo vino? — Vino ayer.
+q Кто звонил? — {=Звонила Анна|Анна звонила}. | ¿Quién ha llamado? — Ha llamado Anna.
+S When something new appears, the verb comes first, as in Spanish: ha llegado la primavera.
+x Пришла весна. На столе лежала книга. | Ha llegado la primavera. En la mesa había un libro.
+q Однажды {=пришёл человек|человек пришёл}. | Un día llegó un hombre.
+S A word in -о stands before the verb. The language stands after it.
+x Она хорошо говорит по-русски. | Habla bien ruso.
+q Он {=хорошо говорит|говорит хорошо} по-русски. | Habla bien ruso.
+-* Что ты купил? — {=Я купил хлеб|Хлеб купил я}. | ¿Qué has comprado? — He comprado pan.
+-* Кто это сделал? — {=Это сделал я|Я сделал это}. | ¿Quién lo ha hecho? — Lo he hecho yo.
+-* Где живёт Анна? — {=Анна живёт в Риме|В Риме живёт Анна}. | ¿Dónde vive Anna? — Anna vive en Roma.
+- Кто живёт в этом доме? — {=В этом доме живёт врач|Врач живёт в этом доме}. | ¿Quién vive en esta casa? — En esta casa vive un médico.
+- Когда ты родился? — {=Я родился в мае|В мае родился я}. | ¿Cuándo naciste? — Nací en mayo.
+- Кому ты подарил книгу? — {=Я подарил книгу брату|Брату я подарил книгу}. | ¿A quién le regalaste el libro? — Se lo regalé a mi hermano.
+- {=Жил-был царь|Царь жил-был}. | Érase una vez un zar.

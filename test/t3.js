@@ -1,0 +1,9 @@
+const {open}=require('./lib');const fs=require('fs');const DARK=process.argv[2]==='dark';
+(async()=>{const s=JSON.parse(fs.readFileSync('/tmp/claude-0/s/891800786319/scratchpad/test/state.json','utf8'));const t=Date.now()/864e5;
+ s.log={};const K=i=>{const d=new Date(Date.now()-i*864e5);return d.toISOString().slice(0,10)};[1,2,4,5,6,8,9,11,12,13,15].forEach((i,j)=>s.log[K(i)]={s:[620,900,300,1500,640,700,800,260,900,1200,600][j],q:40,r:[38,35,30,39,36,31,35,30,38,36,33][j],n:3,l:['words','drill']});
+ for(const k in s.w)s.w[k]=[Math.random()*40+1,5,t-3,t+(Math.random()*6-2),3,0,0];
+ s.err=[{t:Date.now(),k:'o',u:'inssg',q:'с друг',a:'с дру́гом',w:'After с the word goes in the instrumental.'}];
+ const T=await open({dark:DARK,init:"try{if(!sessionStorage.getItem('x')){sessionStorage.setItem('x',1);localStorage.setItem('russian-diary-1',"+JSON.stringify(JSON.stringify(s))+")}}catch(e){}"});const{p,errs}=T;const S='/tmp/claude-0/s/891800786319/scratchpad/shots/'+(DARK?'p-d-':'p-l-');
+ await p.setViewportSize({width:390,height:1500});
+ for(const r of ['today','grammar','u-accadj','sheets','gym','words','read','more','speak','plan','progress','library','why','fix','setup','credits']){await p.evaluate(h=>{location.hash=h},r);await p.waitForTimeout(700);await p.screenshot({path:S+r+'.png'});const o=await p.evaluate(()=>{const v=document.querySelector('#view');const bad=[...v.querySelectorAll('*')].filter(e=>{const r=e.getBoundingClientRect();return r.right>391&&r.width>0&&!e.closest('.tw')&&!e.closest('.seg')}).slice(0,3).map(e=>e.tagName+'.'+e.className+' '+(e.textContent||'').slice(0,30));return{sw:v.scrollWidth,cw:v.clientWidth,h:v.scrollHeight,bad}});if(o.sw>o.cw||o.bad.length)console.log(r,JSON.stringify(o))}
+ console.log('errors',errs);await T.close()})().catch(e=>{console.error(e);process.exit(1)})

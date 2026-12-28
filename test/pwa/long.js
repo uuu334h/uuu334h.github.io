@@ -1,0 +1,2 @@
+const {open,OUT}=require('./lib');const fs=require('fs');(async()=>{const st=fs.readFileSync(__dirname+'/state2.json','utf8');const x=await open({vp:{width:390,height:2300},init:`{const s=${st};s.p.paper='white';s.g={};localStorage.setItem('bukvar-1',JSON.stringify(s))}`});const p=x.p;
+for(const r of process.argv.slice(2)){await p.evaluate(r=>{location.hash=r},r);await p.waitForTimeout(400);const h=await p.evaluate(()=>document.querySelector('main').scrollHeight);await p.screenshot({path:OUT+'L-'+r+'.png'});console.log(r,h)}console.log(x.errs);await x.close()})();
